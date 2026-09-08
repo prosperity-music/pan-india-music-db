@@ -1,0 +1,62 @@
+{
+  "movie": "Dasara",
+  "movie_slug": "dasara",
+  "year": 2026,
+  "languages": [
+    "telugu",
+    "tamil",
+    "hindi",
+    "kannada",
+    "malayalam"
+  ],
+  "songs": [
+    {
+      "slug": "chamkeela_angeelesi",
+      "canonical_title": "Chamkeela Angeelesi",
+      "approx_duration_sec": 203,
+      "contributed_by": "iamprajwal.in",
+      "versions": {
+        "telugu": {
+          "title": "Chamkeela Angeelesi",
+          "id": "QHVEB37G",
+          "duration_sec": 203,
+          "singers": "Santhosh Narayanan, Ram Miriyala, Dhee",
+          "album": "Dasara (Telugu)",
+          "canvas_url": "https://canvaz.scdn.co/upload/licensor/6cAcgFr3UdaqHyuPxE9NMZ/video/d668064a62cb4defaab10dbd856036ac.cnvs.mp4"
+        },
+        "tamil": {
+          "title": "Mainaru Vetti Katti",
+          "id": "A67_73GO",
+          "duration_sec": 203,
+          "singers": "Santhosh Narayanan, Anirudh Ravichander, Dhee",
+          "album": "Dasara (Tamil)",
+          "canvas_url": "https://canvaz.scdn.co/upload/licensor/6cAcgFr3UdaqHyuPxE9NMZ/video/d668064a62cb4defaab10dbd856036ac.cnvs.mp4"
+        },
+        "hindi": {
+          "title": "Chamkeeli Bushirt Mein",
+          "id": "aSUPf1lV",
+          "duration_sec": 203,
+          "singers": "Santhosh Narayanan, Amrit Ramnath, Sarthak Kalyani, Amira Gill",
+          "album": "Dasara (Hindi)",
+          "canvas_url": "https://canvaz.scdn.co/upload/licensor/6cAcgFr3UdaqHyuPxE9NMZ/video/d668064a62cb4defaab10dbd856036ac.cnvs.mp4"
+        },
+        "kannada": {
+          "title": "Hoovina Angi Thottu",
+          "id": "gVOnrC6x",
+          "duration_sec": 203,
+          "singers": "Santhosh Narayanan, Amrit Ramnath, Amira Gill",
+          "album": "Dasara (Kannada)",
+          "canvas_url": "https://canvaz.scdn.co/upload/licensor/6cAcgFr3UdaqHyuPxE9NMZ/video/d668064a62cb4defaab10dbd856036ac.cnvs.mp4"
+        },
+        "malayalam": {
+          "title": "Pala Palaa Minnerunne",
+          "id": "9mwu-78U",
+          "duration_sec": 203,
+          "singers": "Santhosh Narayanan, Aparna Harikumar, Santosh Hariharan",
+          "album": "Dasara (Malayalam)",
+          "canvas_url": "https://canvaz.scdn.co/upload/licensor/6cAcgFr3UdaqHyuPxE9NMZ/video/d668064a62cb4defaab10dbd856036ac.cnvs.mp4"
+        }
+      }
+    }
+  ]
+}
