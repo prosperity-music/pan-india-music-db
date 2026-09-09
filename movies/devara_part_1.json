@@ -51,6 +51,50 @@
           "album": "Devara Part 1 - Malayalam"
         }
       }
+    },
+    {
+      "slug": "ayudha_pooja",
+      "canonical_title": "Ayudha Pooja -",
+      "approx_duration_sec": 174,
+      "contributed_by": "iampratik.in",
+      "versions": {
+        "hindi": {
+          "title": "Ayudha Pooja - Hindi",
+          "id": "UIOfJm5d",
+          "duration_sec": 174,
+          "singers": "Anirudh Ravichander, Kaala Bhairava, Manoj Muntashir",
+          "album": "Devara Part 1 - Hindi"
+        },
+        "telugu": {
+          "title": "Ayudha Pooja - Telugu",
+          "id": "LZPFlH4E",
+          "duration_sec": 174,
+          "singers": "Anirudh Ravichander, Kaala Bhairava, Ramajogayya Sastry",
+          "album": "Devara Part 1 - Telugu"
+        },
+        "tamil": {
+          "title": "Ayudha Pooja - Tamil",
+          "id": "5Y497wKo",
+          "duration_sec": 174,
+          "singers": "Anirudh Ravichander, Kaala Bhairava, Pa Vijay",
+          "album": "Devara Part 1 - Tamil"
+        },
+        "kannada": {
+          "title": "Ayudha Pooja - Kannada",
+          "id": "mgZJh2B-",
+          "duration_sec": 174,
+          "singers": "Anirudh Ravichander, Kaala Bhairava, Varadaraj Chikkaballapura",
+          "album": "Devara Part 1 - Kannada"
+        },
+        "malayalam": {
+          "title": "Ayudha Pooja - Malayalam",
+          "id": "bHAqxmpu",
+          "duration_sec": 174,
+          "singers": "Anirudh Ravichander, Kaala Bhairava, Mankombu Gopalakrishnan",
+          "album": "Devara Part 1 - Malayalam"
+        }
+      }
     }
-  ]
+  ],
+  "updated_at": "2026-09-09T21:09:48.249Z"
 }
