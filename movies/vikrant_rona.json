@@ -1,0 +1,57 @@
+{
+  "movie": "Vikrant Rona",
+  "movie_slug": "vikrant_rona",
+  "year": 2026,
+  "languages": [
+    "hindi",
+    "kannada",
+    "tamil",
+    "telugu",
+    "malayalam"
+  ],
+  "songs": [
+    {
+      "slug": "ra_ra_rakkamma",
+      "canonical_title": "Ra Ra Rakkamma",
+      "approx_duration_sec": 218,
+      "contributed_by": "pratik",
+      "versions": {
+        "hindi": {
+          "title": "Ra Ra Rakkamma",
+          "id": "m_6bXbj8",
+          "duration_sec": 218,
+          "singers": "Nakash Aziz, Sunidhi Chauhan, Sukhwinder Singh, B. Ajaneesh Loknath",
+          "album": "Vikrant Rona (Hindi)"
+        },
+        "kannada": {
+          "title": "Ra Ra Rakkamma",
+          "id": "bDUVabXZ",
+          "duration_sec": 218,
+          "singers": "Nakash Aziz, Sunidhi Chauhan",
+          "album": "Vikrant Rona (Kannada)"
+        },
+        "tamil": {
+          "title": "Ra Ra Rakkamma",
+          "id": "6Toayr3u",
+          "duration_sec": 218,
+          "singers": "Nakash Aziz, Sunidhi Chauhan",
+          "album": "Vikrant Rona (Tamil)"
+        },
+        "telugu": {
+          "title": "Ra Ra Rakkamma",
+          "id": "aG4zpzze",
+          "duration_sec": 218,
+          "singers": "Nakash Aziz, Mangli",
+          "album": "Vikrant Rona (Telugu)"
+        },
+        "malayalam": {
+          "title": "Ra Ra Rakkamma",
+          "id": "XM_Of4d6",
+          "duration_sec": 218,
+          "singers": "Tippu, Bhadra Rajin",
+          "album": "Vikrant Rona (Malayalam)"
+        }
+      }
+    }
+  ]
+}
