@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Toxic: A Fairy Tale for Grown-Ups",
     "movie_slug":  "toxic",
     "year":  2026,
@@ -22,7 +22,10 @@
                                                      "duration_sec":  257,
                                                      "singers":  "Vishal Mishra, Raj Shekhar",
                                                      "album":  "Toxic (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "h1kihH0l8iQ"
+                                                     "yt_id":  "h1kihH0l8iQ",
+                                                     "alt_ids":  [
+                                                                     "uj3x9G0o"
+                                                                 ]
                                                  },
                                        "kannada":  {
                                                        "title":  "Tabaahi",
@@ -30,14 +33,21 @@
                                                        "duration_sec":  257,
                                                        "singers":  "Vishal Mishra, Yogaraj Bhat",
                                                        "album":  "Toxic - Kannada (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "h1kihH0l8iQ"
+                                                       "yt_id":  "h1kihH0l8iQ",
+                                                       "alt_ids":  [
+                                                                       "EFYRFfLp"
+                                                                   ]
                                                    },
                                        "malayalam":  {
                                                          "title":  "Tabaahi",
                                                          "id":  "fiGI7uu4",
                                                          "duration_sec":  257,
                                                          "singers":  "Vishal Mishra, Rafeeq Ahamed",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "h1kihH0l8iQ",
+                                                         "alt_ids":  [
+                                                                         "kTINunAX"
+                                                                     ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Tabaahi",
@@ -45,7 +55,10 @@
                                                      "duration_sec":  257,
                                                      "singers":  "Vishal Mishra, Vignesh Shivan",
                                                      "album":  "Toxic - Tamil (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "h1kihH0l8iQ"
+                                                     "yt_id":  "h1kihH0l8iQ",
+                                                     "alt_ids":  [
+                                                                     "JOkDEWUY"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Tabaahi",
@@ -53,7 +66,10 @@
                                                       "duration_sec":  257,
                                                       "singers":  "Vishal Mishra, Ramajogayya Sastry",
                                                       "album":  "Toxic - Telugu (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "h1kihH0l8iQ"
+                                                      "yt_id":  "h1kihH0l8iQ",
+                                                      "alt_ids":  [
+                                                                      "ASlgOPlm"
+                                                                  ]
                                                   }
                                    }
                   },
@@ -68,7 +84,10 @@
                                                      "duration_sec":  245,
                                                      "singers":  "Tanishk Bagchi, Arslan Nizami, Faheem Abdullah, Siddharth Basrur",
                                                      "album":  "Toxic (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "emiyi5m3Idg"
+                                                     "yt_id":  "emiyi5m3Idg",
+                                                     "alt_ids":  [
+                                                                     "rmySsjdk"
+                                                                 ]
                                                  },
                                        "kannada":  {
                                                        "title":  "Manamohaka",
@@ -76,14 +95,21 @@
                                                        "duration_sec":  245,
                                                        "singers":  "Tanishk Bagchi, Arslan Nizami, Faheem Abdullah, Siddharth Basrur",
                                                        "album":  "Toxic - Kannada (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "q_8B4MHrLsY"
+                                                       "yt_id":  "q_8B4MHrLsY",
+                                                       "alt_ids":  [
+                                                                       "uQG4mTXS"
+                                                                   ]
                                                    },
                                        "malayalam":  {
                                                          "title":  "Madhumohini",
                                                          "id":  "EtNcrgHi",
                                                          "duration_sec":  245,
                                                          "singers":  "Tanishk Bagchi, Arslan Nizami, Faheem Abdullah, Siddharth Basrur",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "VBkzI0T_ktU",
+                                                         "alt_ids":  [
+                                                                         "kqmRkit2"
+                                                                     ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Thadumaarudhe",
@@ -91,7 +117,10 @@
                                                      "duration_sec":  245,
                                                      "singers":  "Tanishk Bagchi, Arslan Nizami, Faheem Abdullah, Siddharth Basrur",
                                                      "album":  "Toxic - Tamil (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "eiHyeqgJVoM"
+                                                     "yt_id":  "eiHyeqgJVoM",
+                                                     "alt_ids":  [
+                                                                     "7eXplEQm"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Manasaagadhe",
@@ -99,7 +128,10 @@
                                                       "duration_sec":  245,
                                                       "singers":  "Tanishk Bagchi, Arslan Nizami, Faheem Abdullah, Siddharth Basrur",
                                                       "album":  "Toxic - Telugu (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "-r0uVFBGC3E"
+                                                      "yt_id":  "-r0uVFBGC3E",
+                                                      "alt_ids":  [
+                                                                      "i_vSRvFF"
+                                                                  ]
                                                   }
                                    }
                   },
@@ -129,7 +161,8 @@
                                                          "id":  "01Zt4P5A",
                                                          "duration_sec":  320,
                                                          "singers":  "Vishal Mishra, Rafeeq Ahamed",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "mv_o7UOxgQI"
                                                      },
                                        "tamil":  {
                                                      "title":  "Vitupogaadha",
@@ -175,7 +208,8 @@
                                                          "id":  "_tE5Dftq",
                                                          "duration_sec":  171,
                                                          "singers":  "Vishal Mishra, Jonita Gandhi, Rajeev Govindan",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "Tf_jSJFQj2A"
                                                      },
                                        "tamil":  {
                                                      "title":  "Oh Raya",
@@ -221,7 +255,8 @@
                                                          "id":  "y1T9woCy",
                                                          "duration_sec":  162,
                                                          "singers":  "Ravi Basrur, Vishal Mishra, Santhosh, Airaa Udupi",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "CUdJ-n2l1Hk"
                                                      },
                                        "tamil":  {
                                                      "title":  "His Aura Hits You",
@@ -267,7 +302,8 @@
                                                          "id":  "nnfWdXOg",
                                                          "duration_sec":  248,
                                                          "singers":  "Vishal Mishra",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "XGnxAIcb2pY"
                                                      },
                                        "tamil":  {
                                                      "title":  "Peek A Boo",
@@ -328,7 +364,8 @@
                                                          "id":  "VJla1W3s",
                                                          "duration_sec":  150,
                                                          "singers":  "Vishal Mishra, Rafeeq Ahamed",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "MLDv2EYqn3s"
                                                      },
                                        "tamil":  {
                                                      "title":  "Vitupogaadha (Soul Version)",
@@ -374,7 +411,8 @@
                                                          "id":  "PAkC7lv6",
                                                          "duration_sec":  155,
                                                          "singers":  "Ravi Basrur, Diana Ankudinova, Airaa Udupi",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "xeeBlH9VTwA"
                                                      },
                                        "tamil":  {
                                                      "title":  "Father \u0026 Son - Theme Music",
@@ -420,7 +458,8 @@
                                                          "id":  "Gue4cntN",
                                                          "duration_sec":  98,
                                                          "singers":  "Ravi Basrur",
-                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)"
+                                                         "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
+                                                         "yt_id":  "WZUiu14jmB8"
                                                      },
                                        "tamil":  {
                                                      "title":  "Blood On Blood - Theme Music",
