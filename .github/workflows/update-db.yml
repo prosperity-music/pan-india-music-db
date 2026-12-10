@@ -1,0 +1,32 @@
+name: Build Pan-India Music DB Bundle
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "movies/*.json"
+      - "scripts/build_bundle.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build db.min.json
+        run: python scripts/build_bundle.py
+      - name: Commit updated db.min.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add db.min.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: rebuild db.min.json"
+            git push
+          fi
