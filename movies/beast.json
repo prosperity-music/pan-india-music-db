@@ -123,7 +123,8 @@
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander",
                                                      "album":  "Beast",
-                                                     "yt_id":  "KhznoYzO84g"
+                                                     "yt_id":  "KhznoYzO84g",
+                                                     "alt_yt_ids":  ["m87B0ulgN64"]
                                                  },
                                        "hindi":  {
                                                      "title":  "Beast Mode",
@@ -131,7 +132,8 @@
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra",
                                                      "album":  "Beast",
-                                                     "yt_id":  "iXYbjihYDVM"
+                                                     "yt_id":  "iXYbjihYDVM",
+                                                     "alt_yt_ids":  ["bpsqvPSNfEw"]
                                                  },
                                        "telugu":  {
                                                       "title":  "Beast Mode",
@@ -139,7 +141,8 @@
                                                       "duration_sec":  220,
                                                       "singers":  "Anirudh Ravichander, Sreerama Chandra",
                                                       "album":  "Beast",
-                                                      "yt_id":  "_T2QBX8Mz6g"
+                                                      "yt_id":  "_T2QBX8Mz6g",
+                                                      "alt_yt_ids":  ["eNNp46VeRWQ"]
                                                   }
                                    }
                   },
