@@ -120,6 +120,7 @@
                                        "tamil":  {
                                                      "title":  "Beast Mode",
                                                      "id":  "qh5Ntdtc",
+                                                     "alt_ids":  ["k-gZOaho"],
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander",
                                                      "album":  "Beast",
@@ -129,6 +130,7 @@
                                        "hindi":  {
                                                      "title":  "Beast Mode",
                                                      "id":  "E8RH_SgE",
+                                                     "alt_ids":  ["U45iUoBl"],
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra",
                                                      "album":  "Beast",
@@ -138,6 +140,7 @@
                                        "telugu":  {
                                                       "title":  "Beast Mode",
                                                       "id":  "DdaVkFDX",
+                                                      "alt_ids":  ["qgoKc7xF"],
                                                       "duration_sec":  220,
                                                       "singers":  "Anirudh Ravichander, Sreerama Chandra",
                                                       "album":  "Beast",
