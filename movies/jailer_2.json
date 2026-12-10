@@ -19,6 +19,7 @@
                                        "hindi":  {
                                                      "title":  "Ala Bolelo",
                                                      "id":  "sacKgVcm",
+                                                     "alt_ids":  ["M-4aspTU"],
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao, Deepthi Suresh",
                                                      "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
@@ -42,6 +43,7 @@
                                        "tamil":  {
                                                      "title":  "Ala Bolelo",
                                                      "id":  "ofkIhrUs",
+                                                     "alt_ids":  ["3h6F8ui8"],
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Arunraja Kamaraj",
                                                      "album":  "Jailer 2",
@@ -50,6 +52,7 @@
                                        "telugu":  {
                                                       "title":  "Ala Bolelo",
                                                       "id":  "tlGEeeYS",
+                                                      "alt_ids":  ["-D0EECa0"],
                                                       "duration_sec":  240,
                                                       "singers":  "Anirudh Ravichander, Deepthi Suresh, Srinivasa Mouli",
                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
