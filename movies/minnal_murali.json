@@ -21,7 +21,8 @@
                                                      "id":  "zGe1ci9g",
                                                      "duration_sec":  132,
                                                      "singers":  "Nihar Shembekar",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "QbRtTn-x1fU"
                                                  },
                                        "kannada":  {
                                                        "title":  "Benki Jwaale",
@@ -36,7 +37,11 @@
                                                          "id":  "owrHRlcJ",
                                                          "duration_sec":  132,
                                                          "singers":  "Marthyan, Sushin Shyam",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "OseRyhyJkf8",
+                                                         "alt_yt_ids":  [
+                                                                            "kDKyHNrEjd0"
+                                                                        ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Thee Minnal",
@@ -66,7 +71,8 @@
                                                      "id":  "wRHqeffa",
                                                      "duration_sec":  323,
                                                      "singers":  "Aanandi Joshi, Sameer Vijayan",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "sekgONd05Sg"
                                                  },
                                        "kannada":  {
                                                        "title":  "Usire",
@@ -81,7 +87,11 @@
                                                          "id":  "5SboKYdp",
                                                          "duration_sec":  327,
                                                          "singers":  "Narayani Gopan, Mithun Jayaraj",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "Fd7-FybJlbs",
+                                                         "alt_yt_ids":  [
+                                                                            "Dor5wduf14w"
+                                                                        ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Thaniye",
@@ -111,7 +121,8 @@
                                                      "id":  "oKQw6hRY",
                                                      "duration_sec":  97,
                                                      "singers":  "Rajiv Sunderesan, Sushin Shyam",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "4jJV5r-ZGtw"
                                                  },
                                        "kannada":  {
                                                        "title":  "Kugraamave",
@@ -126,7 +137,11 @@
                                                          "id":  "xFcfJ5nq",
                                                          "duration_sec":  98,
                                                          "singers":  "Vipin Raveendran, Sushin Shyam",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "E5jIaox0iUc",
+                                                         "alt_yt_ids":  [
+                                                                            "oSdoCEizBj4"
+                                                                        ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Kugramame",
@@ -156,7 +171,8 @@
                                                      "id":  "Hw11H7F9",
                                                      "duration_sec":  214,
                                                      "singers":  "Zeenia Roy, Shaan Rahman",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "gyH6trYrl5U"
                                                  },
                                        "kannada":  {
                                                        "title":  "Ukkina Kaigala",
@@ -171,7 +187,11 @@
                                                          "id":  "pmMWJcs2",
                                                          "duration_sec":  216,
                                                          "singers":  "Swetha Ashok, Shaan Rahman",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "hhRaUsEv9YU",
+                                                         "alt_yt_ids":  [
+                                                                            "8dfomA8ydzY"
+                                                                        ]
                                                      },
                                        "tamil":  {
                                                      "title":  "Thurumbaai Maariya",
@@ -201,7 +221,19 @@
                                                      "id":  "fyresEKK",
                                                      "duration_sec":  227,
                                                      "singers":  "Nihar, Isheeta, Shaan Rahman",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "SO-gmrG5WMk"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Aaromal",
+                                                         "id":  "ATXbStk4",
+                                                         "duration_sec":  244,
+                                                         "singers":  "Nithya Mammen, Sooraj Santhosh",
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "-FZI6mAwCf4",
+                                                         "alt_yt_ids":  [
+                                                                            "EOM1i9LnhD0"
+                                                                        ]
                                                  },
                                        "kannada":  {
                                                        "title":  "Amabarada Taareye",
@@ -239,7 +271,8 @@
                                                      "id":  "YC66wHRj",
                                                      "duration_sec":  209,
                                                      "singers":  "Sameer Vijaykumar, Sushin Shyam",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "2vyFSuyESYM"
                                                  },
                                        "kannada":  {
                                                        "title":  "Irulu",
@@ -254,7 +287,8 @@
                                                          "id":  "Y0QVpn4f",
                                                          "duration_sec":  209,
                                                          "singers":  "Pradeep Kumar, Sushin Shyam",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "QUO5jWjZtbs"
                                                      },
                                        "tamil":  {
                                                      "title":  "Kaalai",
@@ -284,7 +318,8 @@
                                                      "id":  "r3-yZKJE",
                                                      "duration_sec":  109,
                                                      "singers":  "Sameer Vijaykumar, Shaan Rahman",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "SOSoKbVWsOs"
                                                  },
                                        "kannada":  {
                                                        "title":  "Banthayya Banthu",
@@ -299,7 +334,8 @@
                                                          "id":  "UCGoSvJv",
                                                          "duration_sec":  109,
                                                          "singers":  "M.G. Sreekumar, Shaan Rahman",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "z3l9BfvpDFI"
                                                      },
                                        "tamil":  {
                                                      "title":  "Joliththu Thaaragaigal",
@@ -329,7 +365,8 @@
                                                      "id":  "kWdJPcP8",
                                                      "duration_sec":  140,
                                                      "singers":  "Lata Balan, Reshmi Unni, Sushin Shyam",
-                                                     "album":  "Minnal Murali"
+                                                     "album":  "Minnal Murali",
+                                                     "yt_id":  "iTu7z-KHxP0"
                                                  },
                                        "kannada":  {
                                                        "title":  "Tribal Song",
@@ -344,7 +381,8 @@
                                                          "id":  "E8Ui9gqC",
                                                          "duration_sec":  140,
                                                          "singers":  "Lata Balan, Reshmi Unni, Sushin Shyam",
-                                                         "album":  "Minnal Murali"
+                                                         "album":  "Minnal Murali",
+                                                         "yt_id":  "VTEZKXGGPB0"
                                                      },
                                        "tamil":  {
                                                      "title":  "Tribal Song",
@@ -362,20 +400,6 @@
                                                       "album":  "Minnal Murali",
                                                       "yt_id":  "v9U05_-igKI"
                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "aaromal",
-                      "canonical_title":  "Aaromal",
-                      "approx_duration_sec":  244,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Aaromal",
-                                                         "id":  "ATXbStk4",
-                                                         "duration_sec":  244,
-                                                         "singers":  "Nithya Mammen, Sooraj Santhosh",
-                                                         "album":  "Minnal Murali"
-                                                     }
                                    }
                   }
               ]
