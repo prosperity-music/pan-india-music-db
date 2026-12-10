@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Jailer 2",
     "movie_slug":  "jailer_2",
     "year":  2026,
@@ -19,7 +19,9 @@
                                        "hindi":  {
                                                      "title":  "Ala Bolelo",
                                                      "id":  "sacKgVcm",
-                                                     "alt_ids":  ["M-4aspTU"],
+                                                     "alt_ids":  [
+                                                                     "M-4aspTU"
+                                                                 ],
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao, Deepthi Suresh",
                                                      "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
@@ -30,7 +32,8 @@
                                                        "id":  "tfz1SCfH",
                                                        "duration_sec":  240,
                                                        "singers":  "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "hd2dRrIDT0Y"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Ala Bolelo",
@@ -43,7 +46,9 @@
                                        "tamil":  {
                                                      "title":  "Ala Bolelo",
                                                      "id":  "ofkIhrUs",
-                                                     "alt_ids":  ["3h6F8ui8"],
+                                                     "alt_ids":  [
+                                                                     "3h6F8ui8"
+                                                                 ],
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Arunraja Kamaraj",
                                                      "album":  "Jailer 2",
@@ -52,7 +57,9 @@
                                        "telugu":  {
                                                       "title":  "Ala Bolelo",
                                                       "id":  "tlGEeeYS",
-                                                      "alt_ids":  ["-D0EECa0"],
+                                                      "alt_ids":  [
+                                                                      "-D0EECa0"
+                                                                  ],
                                                       "duration_sec":  240,
                                                       "singers":  "Anirudh Ravichander, Deepthi Suresh, Srinivasa Mouli",
                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
@@ -78,7 +85,8 @@
                                                        "id":  "QIaaAomj",
                                                        "duration_sec":  217,
                                                        "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "se2DOdP0ht4"
                                                    },
                                        "malayalam":  {
                                                          "title":  "One Sun One Moon",
@@ -124,7 +132,8 @@
                                                        "id":  "h2nMuD_r",
                                                        "duration_sec":  264,
                                                        "singers":  "Anirudh Ravichander, Swaraag Keerthan",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "vtrme3PgCbY"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Poya Kalame",
@@ -170,7 +179,8 @@
                                                        "id":  "8KewNqA9",
                                                        "duration_sec":  152,
                                                        "singers":  "Anirudh Ravichander, Asura",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "-jpl7n39GCg"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Veramaari",
@@ -216,7 +226,8 @@
                                                        "id":  "ayAVh5Lp",
                                                        "duration_sec":  107,
                                                        "singers":  "Anirudh Ravichander, M.S Krsna",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "FOjRY3UJn7M"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Jailer 2 Theme",
@@ -262,7 +273,8 @@
                                                        "id":  "4M_ILvKH",
                                                        "duration_sec":  254,
                                                        "singers":  "Anirudh Ravichander, Deepthi Suresh, Nagarjun Sharma",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "1uMQjN7PQew"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Bindaas",
@@ -308,7 +320,8 @@
                                                        "id":  "EQzn5R_o",
                                                        "duration_sec":  160,
                                                        "singers":  "Asura, Anirudh Ravichander",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "jAXZo8IMzeA"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Killadi Gang",
@@ -354,7 +367,8 @@
                                                        "id":  "aWd-0dKC",
                                                        "duration_sec":  175,
                                                        "singers":  "Anirudh Ravichander, Vinayak",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "YZniIWRMavo"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Shaitaan",
@@ -400,7 +414,8 @@
                                                        "id":  "J76xNyrZ",
                                                        "duration_sec":  204,
                                                        "singers":  "Anirudh Ravichander, Sri Krishna, Nanda Kishore, Sahithi Chaganti",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "aDZoefnkqc0"
                                                    },
                                        "malayalam":  {
                                                          "title":  "One Name",
@@ -446,7 +461,8 @@
                                                        "id":  "-YNZ6XR5",
                                                        "duration_sec":  72,
                                                        "singers":  "Anirudh Ravichander",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "HbAhD3ZRhyk"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Dileep Theme (Instrumental)",
@@ -492,7 +508,8 @@
                                                        "id":  "csOef2-o",
                                                        "duration_sec":  178,
                                                        "singers":  "Anirudh Ravichander, Ritesh G Rao",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "f-S2SV2_HOo"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Dil Haareya",
@@ -538,7 +555,8 @@
                                                        "id":  "8g23Cf02",
                                                        "duration_sec":  94,
                                                        "singers":  "Anirudh Ravichander, Lokeshwar Edara",
-                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)"
+                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
+                                                       "yt_id":  "YQfumgN4_E4"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Hukum Reloaded",
