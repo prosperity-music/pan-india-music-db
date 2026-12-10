@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Chandralekha",
     "movie_slug":  "chandralekha",
     "year":  1948,
@@ -13,20 +13,16 @@
                       "canonical_title":  "Balan Karunai Purivan",
                       "approx_duration_sec":  116,
                       "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Balan Karunai Purivan",
-                                                     "id":  "OVCtD1jF",
-                                                     "duration_sec":  116,
-                                                     "singers":  "T. R. Rajkumari",
-                                                     "album":  "Chandralekha"
-                                                 },
                                        "tamil":  {
                                                      "title":  "Balan Karunai Purivan",
                                                      "id":  "OVCtD1jF",
                                                      "duration_sec":  116,
                                                      "singers":  "T. R. Rajkumari",
                                                      "album":  "Chandralekha",
-                                                     "yt_id":  "KEIDyq0wJ1I"
+                                                     "yt_id":  "TvI9rKhs6RY",
+                                                     "alt_yt_ids":  [
+                                                                        "KEIDyq0wJ1I"
+                                                                    ]
                                                  }
                                    }
                   },
@@ -40,14 +36,11 @@
                                                      "id":  "_9DXuCFP",
                                                      "duration_sec":  184,
                                                      "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Sajana Re Aaja Re",
-                                                     "id":  "_9DXuCFP",
-                                                     "duration_sec":  184,
-                                                     "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "xXEEQl57ndI",
+                                                     "alt_ids":  [
+                                                                     "QN5xiQ6m"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -61,14 +54,11 @@
                                                      "id":  "amM-sscu",
                                                      "duration_sec":  189,
                                                      "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Man Bhavan Sawan Aaya",
-                                                     "id":  "amM-sscu",
-                                                     "duration_sec":  189,
-                                                     "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "LLsq1HKCpF4",
+                                                     "alt_ids":  [
+                                                                     "9JBxOLxg"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -77,19 +67,13 @@
                       "canonical_title":  "Aasaiyaga Pesi Pesi",
                       "approx_duration_sec":  201,
                       "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aasaiyaga Pesi Pesi",
-                                                     "id":  "o6EH4sR2",
-                                                     "duration_sec":  201,
-                                                     "singers":  "N. S. Krishnan, T. A. Madhuram",
-                                                     "album":  "Chandralekha"
-                                                 },
                                        "tamil":  {
                                                      "title":  "Aasaiyaga Pesi Pesi",
                                                      "id":  "o6EH4sR2",
                                                      "duration_sec":  201,
                                                      "singers":  "N. S. Krishnan, T. A. Madhuram",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "_-a6TCdOnFc"
                                                  }
                                    }
                   },
@@ -98,19 +82,13 @@
                       "canonical_title":  "Aynilo Pakkiriyama",
                       "approx_duration_sec":  200,
                       "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Aynilo Pakkiriyama",
-                                                     "id":  "NLUVxf-Y",
-                                                     "duration_sec":  200,
-                                                     "singers":  "N. S. Krishnan, T. A. Madhuram",
-                                                     "album":  "Chandralekha"
-                                                 },
                                        "tamil":  {
                                                      "title":  "Aynilo Pakkiriyama",
                                                      "id":  "NLUVxf-Y",
                                                      "duration_sec":  200,
                                                      "singers":  "N. S. Krishnan, T. A. Madhuram",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "wh1cfl2iT6M"
                                                  }
                                    }
                   },
@@ -124,14 +102,11 @@
                                                      "id":  "v1CS6PqA",
                                                      "duration_sec":  201,
                                                      "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "O Chand Mere",
-                                                     "id":  "v1CS6PqA",
-                                                     "duration_sec":  201,
-                                                     "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "HREyO7PQmD8",
+                                                     "alt_ids":  [
+                                                                     "hCcFM_oM"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -145,14 +120,11 @@
                                                      "id":  "klV_djzT",
                                                      "duration_sec":  153,
                                                      "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Maai Re Main To Madhuban Mein",
-                                                     "id":  "klV_djzT",
-                                                     "duration_sec":  153,
-                                                     "singers":  "Uma Devi",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "lRP_996oF_c",
+                                                     "alt_ids":  [
+                                                                     "avhgNkJ6"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -166,14 +138,11 @@
                                                      "id":  "4hUDZ-8p",
                                                      "duration_sec":  187,
                                                      "singers":  "Uma Devi, Motibai",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Sanjh Ki Bela",
-                                                     "id":  "4hUDZ-8p",
-                                                     "duration_sec":  187,
-                                                     "singers":  "Uma Devi, Motibai",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "CGlvkFOrHDw",
+                                                     "alt_ids":  [
+                                                                     "eenmo0zR"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -187,14 +156,10 @@
                                                      "id":  "0Sko3Aga",
                                                      "duration_sec":  84,
                                                      "singers":  "Uma Devi, Motibai",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Bichhade Dil Aaj Mile",
-                                                     "id":  "0Sko3Aga",
-                                                     "duration_sec":  84,
-                                                     "singers":  "Uma Devi, Motibai",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "alt_ids":  [
+                                                                     "-PH1qGGw"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -208,14 +173,10 @@
                                                      "id":  "hMgwvEmA",
                                                      "duration_sec":  172,
                                                      "singers":  "S. Rajeshwar Rao",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Mat Gaa Re Mat Gaa",
-                                                     "id":  "hMgwvEmA",
-                                                     "duration_sec":  172,
-                                                     "singers":  "S. Rajeshwar Rao",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "alt_ids":  [
+                                                                     "mjbchDsD"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -229,14 +190,11 @@
                                                      "id":  "zhX0bnxT",
                                                      "duration_sec":  161,
                                                      "singers":  "Zohrabai Ambalawali, Motibai",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Mera Husn Lootne Aaya Albela",
-                                                     "id":  "zhX0bnxT",
-                                                     "duration_sec":  161,
-                                                     "singers":  "Zohrabai Ambalawali, Motibai",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "yt_id":  "cjzT1swEuj8",
+                                                     "alt_ids":  [
+                                                                     "HQHGF2Xy"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -250,14 +208,10 @@
                                                      "id":  "MqBQSlU1",
                                                      "duration_sec":  208,
                                                      "singers":  "Geeta Dutt",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Nache Ghoda Nache",
-                                                     "id":  "MqBQSlU1",
-                                                     "duration_sec":  208,
-                                                     "singers":  "Geeta Dutt",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "alt_ids":  [
+                                                                     "zzwFgIx1"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -271,14 +225,10 @@
                                                      "id":  "QcQyJJNl",
                                                      "duration_sec":  178,
                                                      "singers":  "Bharat Vyas",
-                                                     "album":  "Chandralekha"
-                                                 },
-                                       "tamil":  {
-                                                     "title":  "Nadiya Kinare Ram",
-                                                     "id":  "QcQyJJNl",
-                                                     "duration_sec":  178,
-                                                     "singers":  "Bharat Vyas",
-                                                     "album":  "Chandralekha"
+                                                     "album":  "Chandralekha",
+                                                     "alt_ids":  [
+                                                                     "hHEUIcfd"
+                                                                 ]
                                                  }
                                    }
                   }
