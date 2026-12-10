@@ -1,153 +1,146 @@
 ﻿{
-    "movie":  "Virupaksha",
-    "movie_slug":  "virupaksha",
-    "year":  2023,
-    "music_director":  "B. Ajaneesh Loknath",
-    "languages":  [
-                      "telugu",
-                      "tamil",
-                      "kannada",
-                      "malayalam",
-                      "hindi"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "nachavule_nachavule",
-                      "canonical_title":  "Nachavule Nachavule",
-                      "approx_duration_sec":  222,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Nachavule Nachavule",
-                                                      "id":  "ndNfpBrY",
-                                                      "duration_sec":  222,
-                                                      "singers":  "B. Ajaneesh Loknath, Karthik",
-                                                      "album":  "Virupaksha",
-                                                      "yt_id":  "TUGfWIO_fFI"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Sollamale Sollamale",
-                                                     "id":  "qw42RWQs",
-                                                     "duration_sec":  224,
-                                                     "singers":  "B. Ajaneesh Loknath, Sai Vignesh",
-                                                     "album":  "Virupaksha (Tamil)",
-                                                     "yt_id":  "_JB5fNXmwtE"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Neelambale Neelambale",
-                                                         "id":  "pKFjijJu",
-                                                         "duration_sec":  225,
-                                                         "singers":  "B. Ajaneesh Loknath, Sreekanth Hariharan",
-                                                         "album":  "Virupaksha (Malayalam)",
-                                                         "yt_id":  "cU_ETswQLhQ"
-                                                     },
-                                       "hindi":  {
-                                                     "title":  "Kamaal Se Kamaal Ye (From \"Virupaksha (Hindi)\")",
-                                                     "id":  "X08jndGI",
-                                                     "duration_sec":  222,
-                                                     "singers":  "B. Ajaneesh Loknath, Vaibhav Joshi, Shashwat Singh",
-                                                     "album":  "Kamaal Se Kamaal Ye (From \"Virupaksha (Hindi)\")"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "kalallo",
-                      "canonical_title":  "Kalallo",
-                      "approx_duration_sec":  224,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Kalallo",
-                                                      "id":  "yQXiJ1Sc",
-                                                      "duration_sec":  224,
-                                                      "singers":  "B. Ajaneesh Loknath, Anurag Kulkarni, Madhushree",
-                                                      "album":  "Virupaksha",
-                                                      "yt_id":  "nnXWe4-tp3M"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Nila Nila Nerupil",
-                                                     "id":  "eloVtMvg",
-                                                     "duration_sec":  229,
-                                                     "singers":  "B. Ajaneesh Loknath, Kapil Kapilan, Harshika Devanathan",
-                                                     "album":  "Virupaksha (Tamil)",
-                                                     "yt_id":  "Qqt1NzyydEY"
-                                                 },
-                                       "malayalam":  {
-                                                         "title":  "Manassine Mayakkiyirukannil",
-                                                         "id":  "oheI0v9d",
-                                                         "duration_sec":  229,
-                                                         "singers":  "B. Ajaneesh Loknath, Kapil Kapilan, Merin Gregory",
-                                                         "album":  "Virupaksha (Malayalam)",
-                                                         "yt_id":  "PTVcFSOfVlo"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "ragile_jwaale",
-                      "canonical_title":  "Ragile Jwaale",
-                      "approx_duration_sec":  288,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Ragile Jwaale",
-                                                      "id":  "R-wLhhjW",
-                                                      "duration_sec":  288,
-                                                      "singers":  "B. Ajaneesh Loknath",
-                                                      "album":  "Virupaksha",
-                                                      "yt_id":  "EpQpPB1kG1g"
-                                                  },
-                                       "tamil":  {
-                                                     "title":  "Eriyum Theeye",
-                                                     "id":  "GZjBDl2I",
-                                                     "duration_sec":  287,
-                                                     "singers":  "B. Ajaneesh Loknath, Deepak Blue",
-                                                     "album":  "Virupaksha (Tamil)",
-                                                     "yt_id":  "Nl8mD9ArHGU"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Agni Jwaale",
-                                                       "id":  "pPTyjHd0",
-                                                       "duration_sec":  292,
-                                                       "singers":  "B. Ajaneesh Loknath, Pancham Jeeva",
-                                                       "album":  "Virupaksha (Kannada)",
-                                                       "yt_id":  "ggDcQ-dcVdo"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kanaka Jwaale",
-                                                         "id":  "_atyk1iw",
-                                                         "duration_sec":  292,
-                                                         "singers":  "B. Ajaneesh Loknath, Deepak Blue",
-                                                         "album":  "Virupaksha (Malayalam)",
-                                                         "yt_id":  "O5r3bytGHf0"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "onde_sala",
-                      "canonical_title":  "Onde Sala",
-                      "approx_duration_sec":  232,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Onde Sala",
-                                                       "id":  "6-jrxtDU",
-                                                       "duration_sec":  232,
-                                                       "singers":  "B. Ajaneesh Loknath, Pancham Jeeva",
-                                                       "album":  "Virupaksha (Kannada)",
-                                                       "yt_id":  "Kb4uW06LzxI"
-                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "kanasali",
-                      "canonical_title":  "Kanasali",
-                      "approx_duration_sec":  231,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Kanasali",
-                                                       "id":  "AG5hwIG-",
-                                                       "duration_sec":  231,
-                                                       "singers":  "B. Ajaneesh Loknath, Pancham Jeeva, Harshika Devanathan",
-                                                       "album":  "Virupaksha (Kannada)",
-                                                       "yt_id":  "6MV5cEahz7k"
-                                                   }
-                                   }
-                  }
-              ]
+    "movie": "Virupaksha",
+    "movie_slug": "virupaksha",
+    "year": 2023,
+    "music_director": "B. Ajaneesh Loknath",
+    "languages": [
+        "telugu",
+        "tamil",
+        "kannada",
+        "malayalam",
+        "hindi"
+    ],
+    "songs": [
+        {
+            "slug": "nachavule_nachavule",
+            "canonical_title": "Nachavule Nachavule",
+            "approx_duration_sec": 222,
+            "versions": {
+                "telugu": {
+                    "title": "Nachavule Nachavule",
+                    "id": "ndNfpBrY",
+                    "alt_ids": [
+                        "5V5Ajhrb"
+                    ],
+                    "duration_sec": 222,
+                    "singers": "B. Ajaneesh Loknath, Karthik",
+                    "album": "Virupaksha",
+                    "yt_id": "TUGfWIO_fFI"
+                },
+                "tamil": {
+                    "title": "Sollamale Sollamale",
+                    "id": "qw42RWQs",
+                    "duration_sec": 224,
+                    "singers": "B. Ajaneesh Loknath, Sai Vignesh",
+                    "album": "Virupaksha (Tamil)",
+                    "yt_id": "_JB5fNXmwtE"
+                },
+                "kannada": {
+                    "title": "Onde Sala",
+                    "id": "6-jrxtDU",
+                    "duration_sec": 232,
+                    "singers": "B. Ajaneesh Loknath, Pancham Jeeva",
+                    "album": "Virupaksha (Kannada)",
+                    "yt_id": "Kb4uW06LzxI"
+                },
+                "malayalam": {
+                    "title": "Neelambale Neelambale",
+                    "id": "pKFjijJu",
+                    "duration_sec": 225,
+                    "singers": "B. Ajaneesh Loknath, Sreekanth Hariharan",
+                    "album": "Virupaksha (Malayalam)",
+                    "yt_id": "cU_ETswQLhQ"
+                },
+                "hindi": {
+                    "title": "Kamaal Se Kamaal Ye (From \"Virupaksha (Hindi)\")",
+                    "id": "X08jndGI",
+                    "duration_sec": 222,
+                    "singers": "B. Ajaneesh Loknath, Vaibhav Joshi, Shashwat Singh",
+                    "album": "Kamaal Se Kamaal Ye (From \"Virupaksha (Hindi)\")",
+                    "yt_id": "x4XGshZ53jY"
+                }
+            }
+        },
+        {
+            "slug": "kalallo",
+            "canonical_title": "Kalallo",
+            "approx_duration_sec": 224,
+            "versions": {
+                "telugu": {
+                    "title": "Kalallo",
+                    "id": "yQXiJ1Sc",
+                    "alt_ids": [
+                        "YA8zF7mW"
+                    ],
+                    "duration_sec": 224,
+                    "singers": "B. Ajaneesh Loknath, Anurag Kulkarni, Madhushree",
+                    "album": "Virupaksha",
+                    "yt_id": "nnXWe4-tp3M"
+                },
+                "tamil": {
+                    "title": "Nila Nila Nerupil",
+                    "id": "eloVtMvg",
+                    "duration_sec": 229,
+                    "singers": "B. Ajaneesh Loknath, Kapil Kapilan, Harshika Devanathan",
+                    "album": "Virupaksha (Tamil)",
+                    "yt_id": "Qqt1NzyydEY"
+                },
+                "kannada": {
+                    "title": "Kanasali",
+                    "id": "AG5hwIG-",
+                    "duration_sec": 231,
+                    "singers": "B. Ajaneesh Loknath, Pancham Jeeva, Harshika Devanathan",
+                    "album": "Virupaksha (Kannada)",
+                    "yt_id": "6MV5cEahz7k"
+                },
+                "malayalam": {
+                    "title": "Manassine Mayakkiyirukannil",
+                    "id": "oheI0v9d",
+                    "duration_sec": 229,
+                    "singers": "B. Ajaneesh Loknath, Kapil Kapilan, Merin Gregory",
+                    "album": "Virupaksha (Malayalam)",
+                    "yt_id": "PTVcFSOfVlo"
+                }
+            }
+        },
+        {
+            "slug": "ragile_jwaale",
+            "canonical_title": "Ragile Jwaale",
+            "approx_duration_sec": 288,
+            "versions": {
+                "telugu": {
+                    "title": "Ragile Jwaale",
+                    "id": "R-wLhhjW",
+                    "duration_sec": 288,
+                    "singers": "B. Ajaneesh Loknath",
+                    "album": "Virupaksha",
+                    "yt_id": "EpQpPB1kG1g"
+                },
+                "tamil": {
+                    "title": "Eriyum Theeye",
+                    "id": "GZjBDl2I",
+                    "duration_sec": 287,
+                    "singers": "B. Ajaneesh Loknath, Deepak Blue",
+                    "album": "Virupaksha (Tamil)",
+                    "yt_id": "Nl8mD9ArHGU"
+                },
+                "kannada": {
+                    "title": "Agni Jwaale",
+                    "id": "pPTyjHd0",
+                    "duration_sec": 292,
+                    "singers": "B. Ajaneesh Loknath, Pancham Jeeva",
+                    "album": "Virupaksha (Kannada)",
+                    "yt_id": "ggDcQ-dcVdo"
+                },
+                "malayalam": {
+                    "title": "Kanaka Jwaale",
+                    "id": "_atyk1iw",
+                    "duration_sec": 292,
+                    "singers": "B. Ajaneesh Loknath, Deepak Blue",
+                    "album": "Virupaksha (Malayalam)",
+                    "yt_id": "O5r3bytGHf0"
+                }
+            }
+        }
+    ]
 }
