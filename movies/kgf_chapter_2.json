@@ -321,6 +321,53 @@
                                                                         ]
                                                      }
                                    }
+                  },
+                  {
+                      "slug":  "teaser_theme",
+                      "canonical_title":  "Teaser Theme",
+                      "approx_duration_sec":  136,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Teaser Theme (From \"KGF Chapter 2 - Kannada\")",
+                                                       "id":  "",
+                                                       "duration_sec":  136,
+                                                       "singers":  "Ravi Basrur",
+                                                       "album":  "KGF Chapter 2 - Kannada",
+                                                       "yt_id":  "kHR_35yn8lI"
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Teaser Theme (From \"KGF Chapter 2 - Hindi\")",
+                                                     "id":  "",
+                                                     "duration_sec":  136,
+                                                     "singers":  "Ravi Basrur",
+                                                     "album":  "KGF Chapter 2 - Hindi",
+                                                     "yt_id":  "ZTvnBFQiGUI"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Teaser Theme (From \"KGF Chapter 2 - Telugu\")",
+                                                      "id":  "",
+                                                      "duration_sec":  136,
+                                                      "singers":  "Ravi Basrur",
+                                                      "album":  "KGF Chapter 2 - Telugu",
+                                                      "yt_id":  "Y8jLoVf-6H0"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Teaser Theme (From \"KGF Chapter 2 - Tamil\")",
+                                                     "id":  "",
+                                                     "duration_sec":  136,
+                                                     "singers":  "Ravi Basrur",
+                                                     "album":  "KGF Chapter 2 - Tamil",
+                                                     "yt_id":  "jlhFM15-PQc"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Teaser Theme (From \"KGF Chapter 2 - Malayalam\")",
+                                                         "id":  "",
+                                                         "duration_sec":  136,
+                                                         "singers":  "Ravi Basrur",
+                                                         "album":  "KGF Chapter 2 - Malayalam",
+                                                         "yt_id":  "0Qa42aV0uk0"
+                                                     }
+                                   }
                   }
               ]
 }
