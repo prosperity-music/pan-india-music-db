@@ -7,7 +7,8 @@
                       "tamil",
                       "hindi",
                       "telugu",
-                      "kannada"
+                      "kannada",
+                      "malayalam"
                   ],
     "songs":  [
                   {
@@ -22,6 +23,7 @@
                                                      "duration_sec":  279,
                                                      "singers":  "Anirudh Ravichander, Jonita Gandhi",
                                                      "album":  "Beast",
+                                                     "yt_id":  "Pk-95l1rTLA",
                                                      "yt_id":  "VHZAzK8KQ1I"
                                                  },
                                        "hindi":  {
@@ -29,7 +31,8 @@
                                                      "id":  "NfzuKBrb",
                                                      "duration_sec":  279,
                                                      "singers":  "Anirudh Ravichander, Jonita Gandhi",
-                                                     "album":  "Beast"
+                                                     "album":  "Beast",
+                                                     "yt_id":  "Pk-95l1rTLA"
                                                  },
                                        "telugu":  {
                                                       "title":  "Halamithi Habibo",
@@ -45,9 +48,17 @@
                                                        "duration_sec":  281,
                                                        "singers":  "Dinker kalvala, Jonita Gandhi, Varadaraj Chikkaballapura",
                                                        "album":  "Beast",
-                                                       "yt_id":  "KUN5Uf9mObQ",
+                                                       "yt_id":  "-fhS8wjsITQ",
                                                        "alt_yt_ids":  ["ugiGBeYGojw"]
-                                                   }
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Halamithi Habibo",
+                                                         "id":  "ewRXo3up",
+                                                         "duration_sec":  281,
+                                                         "singers":  "Dinker kalvala, Jonita Gandhi, Deepak Ram",
+                                                         "album":  "Beast",
+                                                         "yt_id":  "MYLb_SwNqNk"
+                                                     }
                                    }
                   },
                   {
@@ -68,7 +79,8 @@
                                                      "id":  "ouTxBBZQ",
                                                      "duration_sec":  208,
                                                      "singers":  "Nakash Aziz, Anirudh Ravichander",
-                                                     "album":  "Beast"
+                                                     "album":  "Beast",
+                                                     "yt_id":  "gZCujhZ6jnY"
                                                  },
                                        "telugu":  {
                                                       "title":  "Jollyo Gymkhana",
@@ -84,8 +96,16 @@
                                                        "duration_sec":  194,
                                                        "singers":  "Nakash Aziz, Varadaraj Chikkaballapura",
                                                        "album":  "Beast",
-                                                       "yt_id":  "Ga-yO3gQZNg"
-                                                   }
+                                                       "yt_id":  "UVV9LuOo9fA"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Jollyo Gymkhana",
+                                                         "id":  "x9FP3gl5",
+                                                         "duration_sec":  194,
+                                                         "singers":  "Deepak Ram, Dinker kalvala, Jonita Gandhi",
+                                                         "album":  "Beast",
+                                                         "yt_id":  "Ga-yO3gQZNg"
+                                                     }
                                    }
                   },
                   {
@@ -106,7 +126,8 @@
                                                      "id":  "E8RH_SgE",
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra",
-                                                     "album":  "Beast"
+                                                     "album":  "Beast",
+                                                     "yt_id":  "iXYbjihYDVM"
                                                  },
                                        "telugu":  {
                                                       "title":  "Beast Mode",
