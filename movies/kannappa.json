@@ -1,830 +1,952 @@
-﻿{
-    "movie":  "Kannappa",
-    "movie_slug":  "kannappa",
-    "year":  2025,
-    "music_director":  "Stephen Devassy",
-    "languages":  [
-                      "hindi",
-                      "kannada",
-                      "malayalam",
-                      "tamil",
-                      "telugu"
-                  ],
-    "songs":  [
-                  {
-                      "slug":  "sri_kala_hasti_hindi",
-                      "canonical_title":  "Sri-Kala-Hasti - Hindi",
-                      "approx_duration_sec":  345,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sri-Kala-Hasti - Hindi",
-                                                     "id":  "75gv9-RB",
-                                                     "duration_sec":  345,
-                                                     "singers":  "Ananya Wadkar, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Sri-Kala-Hasti - Kannada",
-                                                       "id":  "ySkft8GY",
-                                                       "duration_sec":  345,
-                                                       "singers":  "Rita Thyagarajan, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Sri-Kala-Hasti - Malayalam",
-                                                         "id":  "bXaCSuLB",
-                                                         "duration_sec":  345,
-                                                         "singers":  "Chitra Arun, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Sri-Kala-Hasti - Tamil",
-                                                     "id":  "Qnegqe2y",
-                                                     "duration_sec":  345,
-                                                     "singers":  "Rita Thyagarajan, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Sri-Kala-Hasti - Telugu",
-                                                      "id":  "nUf6a_jX",
-                                                      "duration_sec":  345,
-                                                      "singers":  "Ariaana Manchu, Viviana Manchu, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "b8stj3IucUM"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "om_namah_shivaya_hindi",
-                      "canonical_title":  "Om Namah Shivaya - Hindi",
-                      "approx_duration_sec":  145,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Om Namah Shivaya - Hindi",
-                                                     "id":  "-dfphjd0",
-                                                     "duration_sec":  145,
-                                                     "singers":  "Kailash Kher, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Om Namah Shivaya - Kannada",
-                                                       "id":  "tYyaiyXF",
-                                                       "duration_sec":  145,
-                                                       "singers":  "Yazin Nizar, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Om Namah Shivaya - Malayalam",
-                                                         "id":  "1q_u9gIX",
-                                                         "duration_sec":  145,
-                                                         "singers":  "Yazin Nizar, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Om Namah Shivaya - Tamil",
-                                                     "id":  "WhIKpxjW",
-                                                     "duration_sec":  145,
-                                                     "singers":  "Yazin Nizar, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Om Namah Shivaya - Telugu",
-                                                      "id":  "Gr_Q6j2b",
-                                                      "duration_sec":  145,
-                                                      "singers":  "Shankar Mahadevan, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "tu_mere_aasman_hindi",
-                      "canonical_title":  "Tu Mere Aasman - Hindi",
-                      "approx_duration_sec":  319,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Tu Mere Aasman - Hindi",
-                                                     "id":  "lAwq564P",
-                                                     "duration_sec":  319,
-                                                     "singers":  "Shaan, Sahithi Chaganti, Pratiksha Kale, Mani Sharma, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aakasha Veedhiya - Kannada",
-                                                       "id":  "NdG-LdwH",
-                                                       "duration_sec":  319,
-                                                       "singers":  "Hesham Abdul Wahab, Saindhavi, Mani Sharma, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kaananame - Malayalam",
-                                                         "id":  "lQOkROqy",
-                                                         "duration_sec":  319,
-                                                         "singers":  "Hesham Abdul Wahab, Sony Mohan, Mani Sharma, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kanneva Arugile - Tamil",
-                                                     "id":  "Il9fOGEc",
-                                                     "duration_sec":  319,
-                                                     "singers":  "Hesham Abdul Wahab, Saindhavi, Mani Sharma, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Akasha Veedhilo - Telugu",
-                                                      "id":  "F9so53vU",
-                                                      "duration_sec":  319,
-                                                      "singers":  "Hesham Abdul Wahab, Sahithi Chaganti, Mani Sharma, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "hero_clan_entry_song_hindi",
-                      "canonical_title":  "Hero Clan Entry Song - Hindi",
-                      "approx_duration_sec":  70,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Hero Clan Entry Song - Hindi",
-                                                     "id":  "kBLnykJE",
-                                                     "duration_sec":  70,
-                                                     "singers":  "Saicharan Bhaskaruni, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Hero Clan Entry Song - Kannada",
-                                                       "id":  "Ysdx6H6w",
-                                                       "duration_sec":  70,
-                                                       "singers":  "Saicharan Bhaskaruni, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Hero Clan Entry Song - Malayalam",
-                                                         "id":  "YLjpTymy",
-                                                         "duration_sec":  70,
-                                                         "singers":  "Anand Sreeraj, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Hero Clan Entry Song - Tamil",
-                                                     "id":  "T_g16cOR",
-                                                     "duration_sec":  71,
-                                                     "singers":  "Saicharan Bhaskaruni, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Hero Clan Entry Song - Telugu",
-                                                      "id":  "2FBknjVI",
-                                                      "duration_sec":  71,
-                                                      "singers":  "Revanth, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "j0u3iPaJr1s"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "heroine_clan_entry_song_hindi",
-                      "canonical_title":  "Heroine Clan Entry Song - Hindi",
-                      "approx_duration_sec":  61,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Heroine Clan Entry Song - Hindi",
-                                                     "id":  "F8oaTXgM",
-                                                     "duration_sec":  61,
-                                                     "singers":  "Aavani Malhar, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Heroine Clan Entry Song - Kannada",
-                                                       "id":  "NTk8m6Im",
-                                                       "duration_sec":  61,
-                                                       "singers":  "Aavani Malhar, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Heroine Clan Entry Song - Malayalam",
-                                                         "id":  "qMcmA8XP",
-                                                         "duration_sec":  61,
-                                                         "singers":  "Aavani Malhar, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Heroine Clan Entry Song - Tamil",
-                                                     "id":  "kCsCFzev",
-                                                     "duration_sec":  61,
-                                                     "singers":  "Aavani Malhar, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Heroine Clan Entry Song - Telugu",
-                                                      "id":  "f2LWRjUR",
-                                                      "duration_sec":  61,
-                                                      "singers":  "Aruna Mary George, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "NKY09KLGkyQ"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kampadu_clan_entry_song_hindi",
-                      "canonical_title":  "Kampadu Clan Entry Song - Hindi",
-                      "approx_duration_sec":  61,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kampadu Clan Entry Song - Hindi",
-                                                     "id":  "wO_kzpcW",
-                                                     "duration_sec":  61,
-                                                     "singers":  "Kailash Kher, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kampadu Clan Entry Song - Kannada",
-                                                       "id":  "ebCiAeOl",
-                                                       "duration_sec":  62,
-                                                       "singers":  "Soorya Shyam Gopal, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kampadu Clan Entry Song - Malayalam",
-                                                         "id":  "NP8GdwLg",
-                                                         "duration_sec":  62,
-                                                         "singers":  "Soorya Shyam Gopal, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kampadu Clan Entry Song - Tamil",
-                                                     "id":  "CneTXyBA",
-                                                     "duration_sec":  62,
-                                                     "singers":  "Soorya Shyam Gopal, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kampadu Clan Entry Song - Telugu",
-                                                      "id":  "ddaMp3th",
-                                                      "duration_sec":  62,
-                                                      "singers":  "Ramki Velagada, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "uGCmE_1SwyU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mundudu_clan_entry_song_hindi",
-                      "canonical_title":  "Mundudu Clan Entry Song - Hindi",
-                      "approx_duration_sec":  68,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mundudu Clan Entry Song - Hindi",
-                                                     "id":  "96Q2Y9bF",
-                                                     "duration_sec":  68,
-                                                     "singers":  "Anand Sreeraj, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Mundudu Clan Entry Song - Kannada",
-                                                       "id":  "YbGDpdx6",
-                                                       "duration_sec":  68,
-                                                       "singers":  "Anand Sreeraj, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mundudu Clan Entry Song - Malayalam",
-                                                         "id":  "vv3QDRJx",
-                                                         "duration_sec":  68,
-                                                         "singers":  "Anand Sreeraj, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mundudu Clan Entry Song - Tamil",
-                                                     "id":  "hzLRyGmC",
-                                                     "duration_sec":  68,
-                                                     "singers":  "Anand Sreeraj, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mundudu Clan Entry Song - Telugu",
-                                                      "id":  "KPzcu7_s",
-                                                      "duration_sec":  69,
-                                                      "singers":  "Kareemullah, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "ozs9Ad12_tU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "chandudu_clan_entry_song_hindi",
-                      "canonical_title":  "Chandudu Clan Entry Song- Hindi",
-                      "approx_duration_sec":  63,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Chandudu Clan Entry Song- Hindi",
-                                                     "id":  "hCg4zwiq",
-                                                     "duration_sec":  63,
-                                                     "singers":  "Anand Sreeraj, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Chandudu Clan Entry Song - Kannada",
-                                                       "id":  "d4HI4KRg",
-                                                       "duration_sec":  63,
-                                                       "singers":  "Shyam Prasad, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Chandudu Clan Entry Song - Malayalam",
-                                                         "id":  "tqNSmVAO",
-                                                         "duration_sec":  63,
-                                                         "singers":  "Shyam Prasad, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Chandudu Clan Entry Song - Tamil",
-                                                     "id":  "qRG997Pj",
-                                                     "duration_sec":  63,
-                                                     "singers":  "Shyam Prasad, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Chandudu Clan Entry Song - Telugu",
-                                                      "id":  "1_m9ZpjH",
-                                                      "duration_sec":  63,
-                                                      "singers":  "Shyam Prasad, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "nNN1nIeOjBU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kirata_bit_song_hindi",
-                      "canonical_title":  "Kirata Bit Song- Hindi",
-                      "approx_duration_sec":  44,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kirata Bit Song- Hindi",
-                                                     "id":  "cOpQTNZD",
-                                                     "duration_sec":  44,
-                                                     "singers":  "Kailash Kher, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kirata Bit Song - Kannada",
-                                                       "id":  "AOW81bOK",
-                                                       "duration_sec":  44,
-                                                       "singers":  "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fathima, Parveen, Angel Mary Joseph, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kirata Bit Song - Malayalam",
-                                                         "id":  "x1Gof5qv",
-                                                         "duration_sec":  44,
-                                                         "singers":  "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fathima, Parveen, Angel Mary Joseph, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kirata Bit Song - Tamil",
-                                                     "id":  "6qEtgS9z",
-                                                     "duration_sec":  44,
-                                                     "singers":  "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fatima Parveen, Angel Mary Joseph, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kirata Bit Song - Telugu",
-                                                      "id":  "XkTBh0-v",
-                                                      "duration_sec":  44,
-                                                      "singers":  "Harshavardhan Chavali, Saicharan Bhaskaruni, Bhavani Rakesh, Pavani Vasa, Aditi Bhavaraju, Nayana Nair, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "GiUvpe_SQJI"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "rudra_entry_song_hindi",
-                      "canonical_title":  "Rudra Entry Song- HIndi",
-                      "approx_duration_sec":  77,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Rudra Entry Song- HIndi",
-                                                     "id":  "n73v6MIh",
-                                                     "duration_sec":  77,
-                                                     "singers":  "Deepak Blue, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Rudra Entry Song - Kannada",
-                                                       "id":  "T-VbhJwU",
-                                                       "duration_sec":  77,
-                                                       "singers":  "Deepak Blue, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Rudra Entry Song - Malayalam",
-                                                         "id":  "lhQbe9D_",
-                                                         "duration_sec":  77,
-                                                         "singers":  "Deepak Blue, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Rudra Entry Song - Tamil",
-                                                     "id":  "_QCdj1N2",
-                                                     "duration_sec":  77,
-                                                     "singers":  "Deepak Blue, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Rudra Entry Song - Telugu",
-                                                      "id":  "3zrqdtSs",
-                                                      "duration_sec":  77,
-                                                      "singers":  "Deepak Blue, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "lAu6qXsFVJw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "alapana",
-                      "canonical_title":  "Alapana",
-                      "approx_duration_sec":  87,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Alapana",
-                                                     "id":  "fZpLYaAC",
-                                                     "duration_sec":  87,
-                                                     "singers":  "Aruna Mary George, Stephen Devassy",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Alapana",
-                                                       "id":  "PNIdfpQp",
-                                                       "duration_sec":  87,
-                                                       "singers":  "Aruna Mary George, Stephen Devassy",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Alapana",
-                                                         "id":  "xS-Ma5gs",
-                                                         "duration_sec":  87,
-                                                         "singers":  "Aruna Mary George, Stephen Devassy",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Alapana",
-                                                     "id":  "HXrgylNA",
-                                                     "duration_sec":  87,
-                                                     "singers":  "Aruna Mary George, Stephen Devassy",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Alapana",
-                                                      "id":  "GAicge5H",
-                                                      "duration_sec":  87,
-                                                      "singers":  "Aruna Mary George, Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "-2COvsgcppU"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "love_song_hindi",
-                      "canonical_title":  "Love Song - HIndi",
-                      "approx_duration_sec":  254,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Love Song - HIndi",
-                                                     "id":  "8fXiVVLX",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Shaan, Sahithi Chaganti, Stephen Devassy, Girish Nakod",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Love Song - Kannada",
-                                                       "id":  "UduLSREU",
-                                                       "duration_sec":  254,
-                                                       "singers":  "Haricharan, Chinmayi Sripada, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Love Song - Malayalam",
-                                                         "id":  "YotXEBdQ",
-                                                         "duration_sec":  254,
-                                                         "singers":  "Najim Arshad, Aruna Mary George, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Love Song - Tamil",
-                                                     "id":  "29Cbbq9w",
-                                                     "duration_sec":  254,
-                                                     "singers":  "Haricharan, Chinmayi Sripada, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Love Song - Telugu",
-                                                      "id":  "JSfRnWEm",
-                                                      "duration_sec":  254,
-                                                      "singers":  "Revanth, Sahithi Chaganti, Sreemani, Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "_gus3YXCPLY"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "shiva_shiva_shankaraa_hindi",
-                      "canonical_title":  "Shiva Shiva Shankaraa - Hindi",
-                      "approx_duration_sec":  342,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Shiva Shiva Shankaraa - Hindi",
-                                                     "id":  "PT4t1qzq",
-                                                     "duration_sec":  342,
-                                                     "singers":  "Javed Ali, Stephen Devassy, Shekhar Astitwa",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Shiva Shiva Shankaraa - Kannada",
-                                                       "id":  "Ae8IGxf8",
-                                                       "duration_sec":  342,
-                                                       "singers":  "Madhu Balakrishnan, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Shiva Shiva Shankaraa",
-                                                         "id":  "6k_0-Buu",
-                                                         "duration_sec":  342,
-                                                         "singers":  "Madhu Balakrishnan, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam",
-                                                         "yt_id":  "ZjcNN1Uq8iw"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Shiva Shiva Shankaraa - Tamil",
-                                                     "id":  "TiqipmJf",
-                                                     "duration_sec":  342,
-                                                     "singers":  "Haricharan, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Shiva Shiva Shankaraa - Telugu",
-                                                      "id":  "yLdD2K16",
-                                                      "duration_sec":  342,
-                                                      "singers":  "Vijay Prakash, Stephen Devassy, Ramajogayya Sastry",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "VjmsqjMcHSw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sansaar_mein_hindi",
-                      "canonical_title":  "Sansaar Mein - Hindi",
-                      "approx_duration_sec":  172,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Sansaar Mein - Hindi",
-                                                     "id":  "EFN0erXa",
-                                                     "duration_sec":  172,
-                                                     "singers":  "Kailash Kher, Shekhar Astitwa",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Aa Devare - Kannada",
-                                                       "id":  "DZdRjqd2",
-                                                       "duration_sec":  172,
-                                                       "singers":  "Yazin Nizar, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Aa Devam Kannalay - Malayalam",
-                                                         "id":  "AVss_O-i",
-                                                         "duration_sec":  172,
-                                                         "singers":  "Yazin Nizar, Stephen Devassy, Siju Thuravoor",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Idhu Naal Varai Dheivangale - Tamil",
-                                                     "id":  "nmRMFsVK",
-                                                     "duration_sec":  172,
-                                                     "singers":  "Yazin Nizar, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Ye Devudu Kanaledhura - Telugu",
-                                                      "id":  "43RiH_UP",
-                                                      "duration_sec":  172,
-                                                      "singers":  "Shankar Mahadevan, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "fWTvg2MWWYw"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mother_theme",
-                      "canonical_title":  "Mother Theme",
-                      "approx_duration_sec":  61,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Mother Theme",
-                                                     "id":  "k6xIlTlg",
-                                                     "duration_sec":  61,
-                                                     "singers":  "Sindhuja Srinivasan, Stephen Devassy",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Mother Theme",
-                                                       "id":  "CLbVxmFu",
-                                                       "duration_sec":  61,
-                                                       "singers":  "Sindhuja Srinivasan, Stephen Devassy",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Mother Theme",
-                                                         "id":  "6VqhxK7c",
-                                                         "duration_sec":  61,
-                                                         "singers":  "Sindhuja Srinivasan, Stephen Devassy",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Mother Theme",
-                                                     "id":  "EMSmAc0t",
-                                                     "duration_sec":  61,
-                                                     "singers":  "Sindhuja Srinivasan, Stephen Devassy",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Mother Theme",
-                                                      "id":  "Ocdua6_k",
-                                                      "duration_sec":  61,
-                                                      "singers":  "Sindhuja Srinivasan, Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "9R2stH8zXa4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "shiva_theme",
-                      "canonical_title":  "Shiva Theme",
-                      "approx_duration_sec":  92,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Shiva Theme",
-                                                     "id":  "wf37yDvu",
-                                                     "duration_sec":  92,
-                                                     "singers":  "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Shiva Theme",
-                                                       "id":  "58yzdshq",
-                                                       "duration_sec":  92,
-                                                       "singers":  "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Shiva Theme",
-                                                         "id":  "y93dpzET",
-                                                         "duration_sec":  92,
-                                                         "singers":  "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Shiva Theme",
-                                                     "id":  "skUn-bZW",
-                                                     "duration_sec":  92,
-                                                     "singers":  "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Shiva Theme",
-                                                      "id":  "DwQ16F3o",
-                                                      "duration_sec":  92,
-                                                      "singers":  "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "Nic9mfFob_U"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "war_song_hindi",
-                      "canonical_title":  "War Song - Hindi",
-                      "approx_duration_sec":  235,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "War Song - Hindi",
-                                                     "id":  "-MREu6Yv",
-                                                     "duration_sec":  235,
-                                                     "singers":  "Anand Sreeraj, Shekhar Astitwa",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "War Song - Kannada",
-                                                       "id":  "MfK381oJ",
-                                                       "duration_sec":  235,
-                                                       "singers":  "Anand Sreeraj, Stephen Devassy, Varadaraj Chikkaballapura",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "War Song - Malayalam",
-                                                         "id":  "wq0G-Vhp",
-                                                         "duration_sec":  235,
-                                                         "singers":  "Anand Sreeraj, Stephen Devassy, Mankompu Gopalakrishnan",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "War Song - Tamil",
-                                                     "id":  "cLUJV5MS",
-                                                     "duration_sec":  234,
-                                                     "singers":  "Anand Sreeraj, Stephen Devassy, Shashank Vennelakanti",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "War Song - Telugu",
-                                                      "id":  "gXmjKvn1",
-                                                      "duration_sec":  235,
-                                                      "singers":  "Saicharan Bhaskaruni, Stephen Devassy, Suddala Ashok Teja",
-                                                      "album":  "Kannappa (Telugu)"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannappa_theme",
-                      "canonical_title":  "Kannappa Theme",
-                      "approx_duration_sec":  68,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kannappa Theme",
-                                                     "id":  "wG0rkAo5",
-                                                     "duration_sec":  68,
-                                                     "singers":  "Stephen Devassy",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kannappa Theme",
-                                                       "id":  "XzDUXueP",
-                                                       "duration_sec":  68,
-                                                       "singers":  "Stephen Devassy",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kannappa Theme",
-                                                         "id":  "--PqLzIq",
-                                                         "duration_sec":  68,
-                                                         "singers":  "Stephen Devassy",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kannappa Theme",
-                                                     "id":  "q0HJb4-f",
-                                                     "duration_sec":  68,
-                                                     "singers":  "Stephen Devassy",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kannappa Theme",
-                                                      "id":  "suVA9eLc",
-                                                      "duration_sec":  68,
-                                                      "singers":  "Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "jh_NuklzoNo"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "kannappa_theme_music_2",
-                      "canonical_title":  "Kannappa Theme Music-2",
-                      "approx_duration_sec":  89,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Kannappa Theme Music-2",
-                                                     "id":  "ND5zIvUm",
-                                                     "duration_sec":  89,
-                                                     "singers":  "Stephen Devassy",
-                                                     "album":  "Kannappa (Hindi)"
-                                                 },
-                                       "kannada":  {
-                                                       "title":  "Kannappa Theme Music-2",
-                                                       "id":  "yO6t81F_",
-                                                       "duration_sec":  89,
-                                                       "singers":  "Stephen Devassy",
-                                                       "album":  "Kannappa - Kannada"
-                                                   },
-                                       "malayalam":  {
-                                                         "title":  "Kannappa Theme Music-2",
-                                                         "id":  "pfQHXnf7",
-                                                         "duration_sec":  89,
-                                                         "singers":  "Stephen Devassy",
-                                                         "album":  "Kannappa - Malayalam"
-                                                     },
-                                       "tamil":  {
-                                                     "title":  "Kannappa Theme Music-2",
-                                                     "id":  "PrCRGGYH",
-                                                     "duration_sec":  89,
-                                                     "singers":  "Stephen Devassy",
-                                                     "album":  "Kannappa - Tamil"
-                                                 },
-                                       "telugu":  {
-                                                      "title":  "Kannappa Theme Music-2",
-                                                      "id":  "ynWNK7sy",
-                                                      "duration_sec":  89,
-                                                      "singers":  "Stephen Devassy",
-                                                      "album":  "Kannappa (Telugu)",
-                                                      "yt_id":  "kScY1v_7DO8"
-                                                  }
-                                   }
-                  }
-              ]
+{
+    "movie": "Kannappa",
+    "movie_slug": "kannappa",
+    "year": 2025,
+    "music_director": "Stephen Devassy",
+    "languages": [
+        "hindi",
+        "kannada",
+        "malayalam",
+        "tamil",
+        "telugu"
+    ],
+    "songs": [
+        {
+            "slug": "sri_kala_hasti_hindi",
+            "canonical_title": "Sri-Kala-Hasti - Hindi",
+            "approx_duration_sec": 345,
+            "versions": {
+                "hindi": {
+                    "title": "Sri-Kala-Hasti - Hindi",
+                    "id": "75gv9-RB",
+                    "duration_sec": 345,
+                    "singers": "Ananya Wadkar, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "wXC01T8Ctws",
+                    "alt_ids": [
+                        "pkKAHRbU"
+                    ]
+                },
+                "kannada": {
+                    "title": "Sri-Kala-Hasti - Kannada",
+                    "id": "ySkft8GY",
+                    "duration_sec": 345,
+                    "singers": "Rita Thyagarajan, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada",
+                    "yt_id": "i4M_6T_owhA",
+                    "alt_ids": [
+                        "p6sDgp7o"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Sri-Kala-Hasti - Malayalam",
+                    "id": "bXaCSuLB",
+                    "duration_sec": 345,
+                    "singers": "Chitra Arun, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "wIDCfNp83DM",
+                    "alt_ids": [
+                        "N5JQEIDZ"
+                    ]
+                },
+                "tamil": {
+                    "title": "Sri-Kala-Hasti - Tamil",
+                    "id": "Qnegqe2y",
+                    "duration_sec": 345,
+                    "singers": "Rita Thyagarajan, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "vLY9ePAsy-M",
+                    "alt_ids": [
+                        "cgr92ahK"
+                    ]
+                },
+                "telugu": {
+                    "title": "Sri-Kala-Hasti - Telugu",
+                    "id": "nUf6a_jX",
+                    "duration_sec": 345,
+                    "singers": "Ariaana Manchu, Viviana Manchu, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "HQreQ6ZqpJM",
+                    "alt_ids": [
+                        "zMCQImvo"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "om_namah_shivaya_hindi",
+            "canonical_title": "Om Namah Shivaya - Hindi",
+            "approx_duration_sec": 145,
+            "versions": {
+                "hindi": {
+                    "title": "Om Namah Shivaya - Hindi",
+                    "id": "-dfphjd0",
+                    "duration_sec": 145,
+                    "singers": "Kailash Kher, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "R4yh7Pbd5Gc",
+                    "alt_ids": [
+                        "SwBWJboC"
+                    ]
+                },
+                "kannada": {
+                    "title": "Om Namah Shivaya - Kannada",
+                    "id": "tYyaiyXF",
+                    "duration_sec": 145,
+                    "singers": "Yazin Nizar, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada",
+                    "yt_id": "ZzTLWbJ2c9o",
+                    "alt_ids": [
+                        "2yURMTR3"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Om Namah Shivaya - Malayalam",
+                    "id": "1q_u9gIX",
+                    "duration_sec": 145,
+                    "singers": "Yazin Nizar, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "8ECSTfFAzVk",
+                    "alt_ids": [
+                        "4iNYLfDX"
+                    ]
+                },
+                "tamil": {
+                    "title": "Om Namah Shivaya - Tamil",
+                    "id": "WhIKpxjW",
+                    "duration_sec": 145,
+                    "singers": "Yazin Nizar, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "P-oWryf7gIA",
+                    "alt_ids": [
+                        "E0R3Mwbd"
+                    ]
+                },
+                "telugu": {
+                    "title": "Om Namah Shivaya - Telugu",
+                    "id": "Gr_Q6j2b",
+                    "duration_sec": 145,
+                    "singers": "Shankar Mahadevan, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "DnAM6kAtV4Y",
+                    "alt_ids": [
+                        "ZhiOZrVn"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "tu_mere_aasman_hindi",
+            "canonical_title": "Tu Mere Aasman - Hindi",
+            "approx_duration_sec": 319,
+            "versions": {
+                "hindi": {
+                    "title": "Tu Mere Aasman - Hindi",
+                    "id": "lAwq564P",
+                    "duration_sec": 319,
+                    "singers": "Shaan, Sahithi Chaganti, Pratiksha Kale, Mani Sharma, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "ShXsksymJyE"
+                },
+                "kannada": {
+                    "title": "Aakasha Veedhiya - Kannada",
+                    "id": "NdG-LdwH",
+                    "duration_sec": 319,
+                    "singers": "Hesham Abdul Wahab, Saindhavi, Mani Sharma, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Kaananame - Malayalam",
+                    "id": "lQOkROqy",
+                    "duration_sec": 319,
+                    "singers": "Hesham Abdul Wahab, Sony Mohan, Mani Sharma, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "sK8E6Q0jP9E"
+                },
+                "tamil": {
+                    "title": "Kanneva Arugile - Tamil",
+                    "id": "Il9fOGEc",
+                    "duration_sec": 319,
+                    "singers": "Hesham Abdul Wahab, Saindhavi, Mani Sharma, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "gJcpkv4Zqq8"
+                },
+                "telugu": {
+                    "title": "Akasha Veedhilo - Telugu",
+                    "id": "F9so53vU",
+                    "duration_sec": 319,
+                    "singers": "Hesham Abdul Wahab, Sahithi Chaganti, Mani Sharma, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "ozs9Ad12_tU"
+                }
+            }
+        },
+        {
+            "slug": "hero_clan_entry_song_hindi",
+            "canonical_title": "Hero Clan Entry Song - Hindi",
+            "approx_duration_sec": 70,
+            "versions": {
+                "hindi": {
+                    "title": "Hero Clan Entry Song - Hindi",
+                    "id": "kBLnykJE",
+                    "duration_sec": 70,
+                    "singers": "Saicharan Bhaskaruni, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "ST7XTgTJIWs"
+                },
+                "kannada": {
+                    "title": "Hero Clan Entry Song - Kannada",
+                    "id": "Ysdx6H6w",
+                    "duration_sec": 70,
+                    "singers": "Saicharan Bhaskaruni, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Hero Clan Entry Song - Malayalam",
+                    "id": "YLjpTymy",
+                    "duration_sec": 70,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "D6oJjGgu_qs"
+                },
+                "tamil": {
+                    "title": "Hero Clan Entry Song - Tamil",
+                    "id": "T_g16cOR",
+                    "duration_sec": 71,
+                    "singers": "Saicharan Bhaskaruni, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "clv46EaS9Mg"
+                },
+                "telugu": {
+                    "title": "Hero Clan Entry Song - Telugu",
+                    "id": "2FBknjVI",
+                    "duration_sec": 71,
+                    "singers": "Revanth, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "F_457xFOeYo"
+                }
+            }
+        },
+        {
+            "slug": "heroine_clan_entry_song_hindi",
+            "canonical_title": "Heroine Clan Entry Song - Hindi",
+            "approx_duration_sec": 61,
+            "versions": {
+                "hindi": {
+                    "title": "Heroine Clan Entry Song - Hindi",
+                    "id": "F8oaTXgM",
+                    "duration_sec": 61,
+                    "singers": "Aavani Malhar, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "O68DXnPI20c"
+                },
+                "kannada": {
+                    "title": "Heroine Clan Entry Song - Kannada",
+                    "id": "NTk8m6Im",
+                    "duration_sec": 61,
+                    "singers": "Aavani Malhar, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Heroine Clan Entry Song - Malayalam",
+                    "id": "qMcmA8XP",
+                    "duration_sec": 61,
+                    "singers": "Aavani Malhar, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "9io5GpuqaYc"
+                },
+                "tamil": {
+                    "title": "Heroine Clan Entry Song - Tamil",
+                    "id": "kCsCFzev",
+                    "duration_sec": 61,
+                    "singers": "Aavani Malhar, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "eIqbxaDlqZE"
+                },
+                "telugu": {
+                    "title": "Heroine Clan Entry Song - Telugu",
+                    "id": "f2LWRjUR",
+                    "duration_sec": 61,
+                    "singers": "Aruna Mary George, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "GiUvpe_SQJI"
+                }
+            }
+        },
+        {
+            "slug": "kampadu_clan_entry_song_hindi",
+            "canonical_title": "Kampadu Clan Entry Song - Hindi",
+            "approx_duration_sec": 61,
+            "versions": {
+                "hindi": {
+                    "title": "Kampadu Clan Entry Song - Hindi",
+                    "id": "wO_kzpcW",
+                    "duration_sec": 61,
+                    "singers": "Kailash Kher, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "dvuhM9ZyJrU"
+                },
+                "kannada": {
+                    "title": "Kampadu Clan Entry Song - Kannada",
+                    "id": "ebCiAeOl",
+                    "duration_sec": 62,
+                    "singers": "Soorya Shyam Gopal, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Kampadu Clan Entry Song - Malayalam",
+                    "id": "NP8GdwLg",
+                    "duration_sec": 62,
+                    "singers": "Soorya Shyam Gopal, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "GPuAseMuXHM"
+                },
+                "tamil": {
+                    "title": "Kampadu Clan Entry Song - Tamil",
+                    "id": "CneTXyBA",
+                    "duration_sec": 62,
+                    "singers": "Soorya Shyam Gopal, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "-dir1t5fYRA"
+                },
+                "telugu": {
+                    "title": "Kampadu Clan Entry Song - Telugu",
+                    "id": "ddaMp3th",
+                    "duration_sec": 62,
+                    "singers": "Ramki Velagada, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "MkpgvJ4KIjw"
+                }
+            }
+        },
+        {
+            "slug": "mundudu_clan_entry_song_hindi",
+            "canonical_title": "Mundudu Clan Entry Song - Hindi",
+            "approx_duration_sec": 68,
+            "versions": {
+                "hindi": {
+                    "title": "Mundudu Clan Entry Song - Hindi",
+                    "id": "96Q2Y9bF",
+                    "duration_sec": 68,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "gbZYtsrETEc"
+                },
+                "kannada": {
+                    "title": "Mundudu Clan Entry Song - Kannada",
+                    "id": "YbGDpdx6",
+                    "duration_sec": 68,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Mundudu Clan Entry Song - Malayalam",
+                    "id": "vv3QDRJx",
+                    "duration_sec": 68,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "UGFyMq3Y_9I"
+                },
+                "tamil": {
+                    "title": "Mundudu Clan Entry Song - Tamil",
+                    "id": "hzLRyGmC",
+                    "duration_sec": 68,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "jDERctPOkPY"
+                },
+                "telugu": {
+                    "title": "Mundudu Clan Entry Song - Telugu",
+                    "id": "KPzcu7_s",
+                    "duration_sec": 69,
+                    "singers": "Kareemullah, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "N0UkQkPqUUs"
+                }
+            }
+        },
+        {
+            "slug": "chandudu_clan_entry_song_hindi",
+            "canonical_title": "Chandudu Clan Entry Song- Hindi",
+            "approx_duration_sec": 63,
+            "versions": {
+                "hindi": {
+                    "title": "Chandudu Clan Entry Song- Hindi",
+                    "id": "hCg4zwiq",
+                    "duration_sec": 63,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "TdQxVRRARBg"
+                },
+                "kannada": {
+                    "title": "Chandudu Clan Entry Song - Kannada",
+                    "id": "d4HI4KRg",
+                    "duration_sec": 63,
+                    "singers": "Shyam Prasad, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Chandudu Clan Entry Song - Malayalam",
+                    "id": "tqNSmVAO",
+                    "duration_sec": 63,
+                    "singers": "Shyam Prasad, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "SB_ZPS5JqcI"
+                },
+                "tamil": {
+                    "title": "Chandudu Clan Entry Song - Tamil",
+                    "id": "qRG997Pj",
+                    "duration_sec": 63,
+                    "singers": "Shyam Prasad, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "1Wk-TRfQAhQ"
+                },
+                "telugu": {
+                    "title": "Chandudu Clan Entry Song - Telugu",
+                    "id": "1_m9ZpjH",
+                    "duration_sec": 63,
+                    "singers": "Shyam Prasad, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "HAXnRpuMVtU"
+                }
+            }
+        },
+        {
+            "slug": "kirata_bit_song_hindi",
+            "canonical_title": "Kirata Bit Song- Hindi",
+            "approx_duration_sec": 44,
+            "versions": {
+                "hindi": {
+                    "title": "Kirata Bit Song- Hindi",
+                    "id": "cOpQTNZD",
+                    "duration_sec": 44,
+                    "singers": "Kailash Kher, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "nZzZuW0oZBI"
+                },
+                "kannada": {
+                    "title": "Kirata Bit Song - Kannada",
+                    "id": "AOW81bOK",
+                    "duration_sec": 44,
+                    "singers": "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fathima, Parveen, Angel Mary Joseph, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Kirata Bit Song - Malayalam",
+                    "id": "x1Gof5qv",
+                    "duration_sec": 44,
+                    "singers": "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fathima, Parveen, Angel Mary Joseph, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "dyh8CuC4BZY"
+                },
+                "tamil": {
+                    "title": "Kirata Bit Song - Tamil",
+                    "id": "6qEtgS9z",
+                    "duration_sec": 44,
+                    "singers": "Milan Joy, Soorya Shyam Gopal, Amal C Ajith, Bharath Sajikumar, Amithav Suresh, Aavani Malhar, Sony Mohan, Neethusha A C, Ajmal Fatima Parveen, Angel Mary Joseph, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "wPbFJ_eKnPM"
+                },
+                "telugu": {
+                    "title": "Kirata Bit Song - Telugu",
+                    "id": "XkTBh0-v",
+                    "duration_sec": 44,
+                    "singers": "Harshavardhan Chavali, Saicharan Bhaskaruni, Bhavani Rakesh, Pavani Vasa, Aditi Bhavaraju, Nayana Nair, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "DQg4g7xDrwk"
+                }
+            }
+        },
+        {
+            "slug": "rudra_entry_song_hindi",
+            "canonical_title": "Rudra Entry Song- HIndi",
+            "approx_duration_sec": 77,
+            "versions": {
+                "hindi": {
+                    "title": "Rudra Entry Song- HIndi",
+                    "id": "n73v6MIh",
+                    "duration_sec": 77,
+                    "singers": "Deepak Blue, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "JxjhJswLmN8"
+                },
+                "kannada": {
+                    "title": "Rudra Entry Song - Kannada",
+                    "id": "T-VbhJwU",
+                    "duration_sec": 77,
+                    "singers": "Deepak Blue, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Rudra Entry Song - Malayalam",
+                    "id": "lhQbe9D_",
+                    "duration_sec": 77,
+                    "singers": "Deepak Blue, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "YwZDEAk7r5k"
+                },
+                "tamil": {
+                    "title": "Rudra Entry Song - Tamil",
+                    "id": "_QCdj1N2",
+                    "duration_sec": 77,
+                    "singers": "Deepak Blue, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "RUOr4SzGwZo"
+                },
+                "telugu": {
+                    "title": "Rudra Entry Song - Telugu",
+                    "id": "3zrqdtSs",
+                    "duration_sec": 77,
+                    "singers": "Deepak Blue, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "shQJ35GHYMM"
+                }
+            }
+        },
+        {
+            "slug": "alapana",
+            "canonical_title": "Alapana",
+            "approx_duration_sec": 87,
+            "versions": {
+                "hindi": {
+                    "title": "Alapana",
+                    "id": "fZpLYaAC",
+                    "duration_sec": 87,
+                    "singers": "Aruna Mary George, Stephen Devassy",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "yu2bk-svJxw"
+                },
+                "kannada": {
+                    "title": "Alapana",
+                    "id": "PNIdfpQp",
+                    "duration_sec": 87,
+                    "singers": "Aruna Mary George, Stephen Devassy",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Alapana",
+                    "id": "xS-Ma5gs",
+                    "duration_sec": 87,
+                    "singers": "Aruna Mary George, Stephen Devassy",
+                    "album": "Kannappa - Malayalam"
+                },
+                "tamil": {
+                    "title": "Alapana",
+                    "id": "HXrgylNA",
+                    "duration_sec": 87,
+                    "singers": "Aruna Mary George, Stephen Devassy",
+                    "album": "Kannappa - Tamil"
+                },
+                "telugu": {
+                    "title": "Alapana",
+                    "id": "GAicge5H",
+                    "duration_sec": 87,
+                    "singers": "Aruna Mary George, Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "-2COvsgcppU"
+                }
+            }
+        },
+        {
+            "slug": "love_song_hindi",
+            "canonical_title": "Love Song - HIndi",
+            "approx_duration_sec": 254,
+            "versions": {
+                "hindi": {
+                    "title": "Love Song - HIndi",
+                    "id": "8fXiVVLX",
+                    "duration_sec": 254,
+                    "singers": "Shaan, Sahithi Chaganti, Stephen Devassy, Girish Nakod",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "Ah3WZICBAAA",
+                    "alt_ids": [
+                        "_CioMZRQ"
+                    ]
+                },
+                "kannada": {
+                    "title": "Love Song - Kannada",
+                    "id": "UduLSREU",
+                    "duration_sec": 254,
+                    "singers": "Haricharan, Chinmayi Sripada, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada",
+                    "yt_id": "4DYosPfKfgM",
+                    "alt_ids": [
+                        "X8Xk-vxz"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Love Song - Malayalam",
+                    "id": "YotXEBdQ",
+                    "duration_sec": 254,
+                    "singers": "Najim Arshad, Aruna Mary George, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "hZyPMJkmIG0",
+                    "alt_ids": [
+                        "RbEojIOE"
+                    ]
+                },
+                "tamil": {
+                    "title": "Love Song - Tamil",
+                    "id": "29Cbbq9w",
+                    "duration_sec": 254,
+                    "singers": "Haricharan, Chinmayi Sripada, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "GbuJ4L65C3w",
+                    "alt_ids": [
+                        "12n7jglI"
+                    ]
+                },
+                "telugu": {
+                    "title": "Love Song - Telugu",
+                    "id": "JSfRnWEm",
+                    "duration_sec": 254,
+                    "singers": "Revanth, Sahithi Chaganti, Sreemani, Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "m1x3M1pkqQg",
+                    "alt_ids": [
+                        "LSfXi2rH"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "shiva_shiva_shankaraa_hindi",
+            "canonical_title": "Shiva Shiva Shankaraa - Hindi",
+            "approx_duration_sec": 342,
+            "versions": {
+                "hindi": {
+                    "title": "Shiva Shiva Shankaraa - Hindi",
+                    "id": "PT4t1qzq",
+                    "duration_sec": 342,
+                    "singers": "Javed Ali, Stephen Devassy, Shekhar Astitwa",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "4TkkutcY8JY",
+                    "alt_ids": [
+                        "hssaqtLt"
+                    ]
+                },
+                "kannada": {
+                    "title": "Shiva Shiva Shankaraa - Kannada",
+                    "id": "Ae8IGxf8",
+                    "duration_sec": 342,
+                    "singers": "Madhu Balakrishnan, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada",
+                    "yt_id": "JQJuwdYXE7E",
+                    "alt_ids": [
+                        "5W45uvSb"
+                    ]
+                },
+                "malayalam": {
+                    "title": "Shiva Shiva Shankaraa",
+                    "id": "6k_0-Buu",
+                    "duration_sec": 342,
+                    "singers": "Madhu Balakrishnan, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "JfUJG-e8UH0",
+                    "alt_yt_ids": [
+                        "ZjcNN1Uq8iw"
+                    ],
+                    "alt_ids": [
+                        "bM8JasjC"
+                    ]
+                },
+                "tamil": {
+                    "title": "Shiva Shiva Shankaraa - Tamil",
+                    "id": "TiqipmJf",
+                    "duration_sec": 342,
+                    "singers": "Haricharan, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "w_0DvZlN5AI",
+                    "alt_ids": [
+                        "MlGSnT7-"
+                    ]
+                },
+                "telugu": {
+                    "title": "Shiva Shiva Shankaraa - Telugu",
+                    "id": "yLdD2K16",
+                    "duration_sec": 342,
+                    "singers": "Vijay Prakash, Stephen Devassy, Ramajogayya Sastry",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "b8stj3IucUM",
+                    "alt_ids": [
+                        "YjGWLy5w"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "sansaar_mein_hindi",
+            "canonical_title": "Sansaar Mein - Hindi",
+            "approx_duration_sec": 172,
+            "versions": {
+                "hindi": {
+                    "title": "Sansaar Mein - Hindi",
+                    "id": "EFN0erXa",
+                    "duration_sec": 172,
+                    "singers": "Kailash Kher, Shekhar Astitwa",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "SDjkoqe7Wr8"
+                },
+                "kannada": {
+                    "title": "Aa Devare - Kannada",
+                    "id": "DZdRjqd2",
+                    "duration_sec": 172,
+                    "singers": "Yazin Nizar, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Aa Devam Kannalay - Malayalam",
+                    "id": "AVss_O-i",
+                    "duration_sec": 172,
+                    "singers": "Yazin Nizar, Stephen Devassy, Siju Thuravoor",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "nResoPLwAqA"
+                },
+                "tamil": {
+                    "title": "Idhu Naal Varai Dheivangale - Tamil",
+                    "id": "nmRMFsVK",
+                    "duration_sec": 172,
+                    "singers": "Yazin Nizar, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "sSb7GIMfuq4"
+                },
+                "telugu": {
+                    "title": "Ye Devudu Kanaledhura - Telugu",
+                    "id": "43RiH_UP",
+                    "duration_sec": 172,
+                    "singers": "Shankar Mahadevan, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "acFgG3_VmTA"
+                }
+            }
+        },
+        {
+            "slug": "mother_theme",
+            "canonical_title": "Mother Theme",
+            "approx_duration_sec": 61,
+            "versions": {
+                "hindi": {
+                    "title": "Mother Theme",
+                    "id": "k6xIlTlg",
+                    "duration_sec": 61,
+                    "singers": "Sindhuja Srinivasan, Stephen Devassy",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "xHmDIQ-uEI4"
+                },
+                "kannada": {
+                    "title": "Mother Theme",
+                    "id": "CLbVxmFu",
+                    "duration_sec": 61,
+                    "singers": "Sindhuja Srinivasan, Stephen Devassy",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Mother Theme",
+                    "id": "6VqhxK7c",
+                    "duration_sec": 61,
+                    "singers": "Sindhuja Srinivasan, Stephen Devassy",
+                    "album": "Kannappa - Malayalam"
+                },
+                "tamil": {
+                    "title": "Mother Theme",
+                    "id": "EMSmAc0t",
+                    "duration_sec": 61,
+                    "singers": "Sindhuja Srinivasan, Stephen Devassy",
+                    "album": "Kannappa - Tamil"
+                },
+                "telugu": {
+                    "title": "Mother Theme",
+                    "id": "Ocdua6_k",
+                    "duration_sec": 61,
+                    "singers": "Sindhuja Srinivasan, Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "9R2stH8zXa4"
+                }
+            }
+        },
+        {
+            "slug": "shiva_theme",
+            "canonical_title": "Shiva Theme",
+            "approx_duration_sec": 92,
+            "versions": {
+                "hindi": {
+                    "title": "Shiva Theme",
+                    "id": "wf37yDvu",
+                    "duration_sec": 92,
+                    "singers": "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "DSwBUXZlBlY"
+                },
+                "kannada": {
+                    "title": "Shiva Theme",
+                    "id": "58yzdshq",
+                    "duration_sec": 92,
+                    "singers": "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Shiva Theme",
+                    "id": "y93dpzET",
+                    "duration_sec": 92,
+                    "singers": "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
+                    "album": "Kannappa - Malayalam"
+                },
+                "tamil": {
+                    "title": "Shiva Theme",
+                    "id": "skUn-bZW",
+                    "duration_sec": 92,
+                    "singers": "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
+                    "album": "Kannappa - Tamil"
+                },
+                "telugu": {
+                    "title": "Shiva Theme",
+                    "id": "DwQ16F3o",
+                    "duration_sec": 92,
+                    "singers": "Dasari Meghana Naidu, Sai Deva Harsha, Sudarshanam, Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "Nic9mfFob_U"
+                }
+            }
+        },
+        {
+            "slug": "war_song_hindi",
+            "canonical_title": "War Song - Hindi",
+            "approx_duration_sec": 235,
+            "versions": {
+                "hindi": {
+                    "title": "War Song - Hindi",
+                    "id": "-MREu6Yv",
+                    "duration_sec": 235,
+                    "singers": "Anand Sreeraj, Shekhar Astitwa",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "3mwEmBGmI1k"
+                },
+                "kannada": {
+                    "title": "War Song - Kannada",
+                    "id": "MfK381oJ",
+                    "duration_sec": 235,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Varadaraj Chikkaballapura",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "War Song - Malayalam",
+                    "id": "wq0G-Vhp",
+                    "duration_sec": 235,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Mankompu Gopalakrishnan",
+                    "album": "Kannappa - Malayalam",
+                    "yt_id": "ScplhFgNaT8"
+                },
+                "tamil": {
+                    "title": "War Song - Tamil",
+                    "id": "cLUJV5MS",
+                    "duration_sec": 234,
+                    "singers": "Anand Sreeraj, Stephen Devassy, Shashank Vennelakanti",
+                    "album": "Kannappa - Tamil",
+                    "yt_id": "FERGWE2y7x4"
+                },
+                "telugu": {
+                    "title": "War Song - Telugu",
+                    "id": "gXmjKvn1",
+                    "duration_sec": 235,
+                    "singers": "Saicharan Bhaskaruni, Stephen Devassy, Suddala Ashok Teja",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "B9pnQaPvT98"
+                }
+            }
+        },
+        {
+            "slug": "kannappa_theme",
+            "canonical_title": "Kannappa Theme",
+            "approx_duration_sec": 68,
+            "versions": {
+                "hindi": {
+                    "title": "Kannappa Theme",
+                    "id": "wG0rkAo5",
+                    "duration_sec": 68,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "KVT0G0Nd_r4"
+                },
+                "kannada": {
+                    "title": "Kannappa Theme",
+                    "id": "XzDUXueP",
+                    "duration_sec": 68,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Kannappa Theme",
+                    "id": "--PqLzIq",
+                    "duration_sec": 68,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Malayalam"
+                },
+                "tamil": {
+                    "title": "Kannappa Theme",
+                    "id": "q0HJb4-f",
+                    "duration_sec": 68,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Tamil"
+                },
+                "telugu": {
+                    "title": "Kannappa Theme",
+                    "id": "suVA9eLc",
+                    "duration_sec": 68,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "jh_NuklzoNo",
+                    "alt_ids": [
+                        "X12nhsrI"
+                    ]
+                }
+            }
+        },
+        {
+            "slug": "kannappa_theme_music_2",
+            "canonical_title": "Kannappa Theme Music-2",
+            "approx_duration_sec": 89,
+            "versions": {
+                "hindi": {
+                    "title": "Kannappa Theme Music-2",
+                    "id": "ND5zIvUm",
+                    "duration_sec": 89,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa (Hindi)",
+                    "yt_id": "29mMDYJOJWk"
+                },
+                "kannada": {
+                    "title": "Kannappa Theme Music-2",
+                    "id": "yO6t81F_",
+                    "duration_sec": 89,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Kannada"
+                },
+                "malayalam": {
+                    "title": "Kannappa Theme Music-2",
+                    "id": "pfQHXnf7",
+                    "duration_sec": 89,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Malayalam"
+                },
+                "tamil": {
+                    "title": "Kannappa Theme Music-2",
+                    "id": "PrCRGGYH",
+                    "duration_sec": 89,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa - Tamil"
+                },
+                "telugu": {
+                    "title": "Kannappa Theme Music-2",
+                    "id": "ynWNK7sy",
+                    "duration_sec": 89,
+                    "singers": "Stephen Devassy",
+                    "album": "Kannappa (Telugu)",
+                    "yt_id": "kScY1v_7DO8",
+                    "alt_ids": [
+                        "kxf7V7PO"
+                    ]
+                }
+            }
+        }
+    ]
 }
