@@ -31,7 +31,10 @@
                                                       "duration_sec":  266,
                                                       "singers":  "Yazin Nizar",
                                                       "album":  "Captain",
-                                                      "yt_id":  "dLvW9rvqw0Y"
+                                                      "yt_id":  "dLvW9rvqw0Y",
+                                                      "alt_yt_ids":  [
+                                                                         "aWzd0jE8Cek"
+                                                                     ]
                                                   }
                                    }
                   },
@@ -58,7 +61,10 @@
                                                       "duration_sec":  266,
                                                       "singers":  "Yazin Nizar",
                                                       "album":  "Captain",
-                                                      "yt_id":  "_FmpODh-OHY"
+                                                      "yt_id":  "_FmpODh-OHY",
+                                                      "alt_yt_ids":  [
+                                                                         "S0jmEgOsf_A"
+                                                                     ]
                                                   }
                                    }
                   },
@@ -122,7 +128,10 @@
                                                      "yt_id":  "SJTnanu6EP8",
                                                      "alt_ids":  [
                                                                      "9kMMtCHq"
-                                                                 ]
+                                                                 ],
+                                                     "alt_yt_ids":  [
+                                                                        "yoXvoxb__xQ"
+                                                                    ]
                                                  },
                                        "telugu":  {
                                                       "title":  "You Are A Fighter",
