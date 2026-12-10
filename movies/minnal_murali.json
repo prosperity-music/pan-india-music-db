@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Minnal Murali",
     "movie_slug":  "minnal_murali",
     "year":  2021,
@@ -38,7 +38,7 @@
                                                          "duration_sec":  132,
                                                          "singers":  "Marthyan, Sushin Shyam",
                                                          "album":  "Minnal Murali",
-                                                         "yt_id":  "OseRyhyJkf8",
+                                                         "yt_id":  "kDKyHNrEjd0",
                                                          "alt_yt_ids":  [
                                                                             "kDKyHNrEjd0"
                                                                         ]
@@ -49,7 +49,7 @@
                                                      "duration_sec":  132,
                                                      "singers":  "Santhosh Hariharan",
                                                      "album":  "Minnal Murali",
-                                                     "yt_id":  "OseRyhyJkf8"
+                                                     "yt_id":  "xk8BNcp45Jc"
                                                  },
                                        "telugu":  {
                                                       "title":  "Meghaallo Merupulu",
@@ -57,7 +57,7 @@
                                                       "duration_sec":  132,
                                                       "singers":  "Hymath, Sushin Shyam",
                                                       "album":  "Minnal Murali",
-                                                      "yt_id":  "OseRyhyJkf8"
+                                                      "yt_id":  "8X2GI2TUojM"
                                                   }
                                    }
                   },
@@ -234,7 +234,7 @@
                                                          "alt_yt_ids":  [
                                                                             "EOM1i9LnhD0"
                                                                         ]
-                                                 },
+                                                     },
                                        "kannada":  {
                                                        "title":  "Amabarada Taareye",
                                                        "id":  "TZP-ttgm",
@@ -280,7 +280,7 @@
                                                        "duration_sec":  209,
                                                        "singers":  "Vishak, Sushin Shyam",
                                                        "album":  "Minnal Murali",
-                                                       "yt_id":  "eZck1b6Di3o"
+                                                       "yt_id":  "gTHoUFzt1OY"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Ravil",
@@ -296,7 +296,7 @@
                                                      "duration_sec":  209,
                                                      "singers":  "Sreekanth Hariharan, Sushin Shyam",
                                                      "album":  "Minnal Murali",
-                                                     "yt_id":  "eZck1b6Di3o"
+                                                     "yt_id":  "bBtu0I9bIn8"
                                                  },
                                        "telugu":  {
                                                       "title":  "Koneti",

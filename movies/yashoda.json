@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Yashoda",
     "movie_slug":  "yashoda",
     "year":  2022,
@@ -22,7 +22,7 @@
                                                      "duration_sec":  238,
                                                      "singers":  "Sahithi Chaganti",
                                                      "album":  "Yashoda (Hindi)",
-                                                     "yt_id":  "s9wJJFTcqOo"
+                                                     "yt_id":  "MM1YIK_op0E"
                                                  },
                                        "kannada":  {
                                                        "title":  "Baby Shower",
@@ -38,7 +38,7 @@
                                                          "duration_sec":  238,
                                                          "singers":  "Gopika Poornima",
                                                          "album":  "Yashoda (Malayalam)",
-                                                         "yt_id":  "s9wJJFTcqOo"
+                                                         "yt_id":  ""
                                                      },
                                        "tamil":  {
                                                      "title":  "Baby Shower",
@@ -46,7 +46,7 @@
                                                      "duration_sec":  238,
                                                      "singers":  "Gopika Poornima",
                                                      "album":  "Yashoda (Tamil)",
-                                                     "yt_id":  "s9wJJFTcqOo"
+                                                     "yt_id":  "ycxKO24kVWI"
                                                  },
                                        "telugu":  {
                                                       "title":  "Baby Shower",

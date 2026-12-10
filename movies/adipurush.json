@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Adipurush",
     "movie_slug":  "adipurush",
     "year":  2023,
@@ -22,7 +22,7 @@
                                                      "duration_sec":  212,
                                                      "singers":  "Ajay-Atul, Manoj Muntashir",
                                                      "album":  "Adipurush",
-                                                     "yt_id":  "VJ-o8y8JqCQ"
+                                                     "yt_id":  "O82_Lrtp7NQ"
                                                  },
                                        "kannada":  {
                                                        "title":  "Jai Shri Ram",
@@ -30,7 +30,7 @@
                                                        "duration_sec":  212,
                                                        "singers":  "Ajay-Atul, V. Nagendra Prasad, Manoj Muntashir",
                                                        "album":  "Adipurush - Kannada",
-                                                       "yt_id":  "VJ-o8y8JqCQ"
+                                                       "yt_id":  "o-hHIiT4IXA"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Jai Shri Ram",
@@ -38,7 +38,7 @@
                                                          "duration_sec":  212,
                                                          "singers":  "Ajay-Atul, Mankompu Gopalakrishnan, Manoj Muntashir",
                                                          "album":  "Adipurush - Malayalam",
-                                                         "yt_id":  "VJ-o8y8JqCQ"
+                                                         "yt_id":  "60xOW3l6CQ0"
                                                      },
                                        "tamil":  {
                                                      "title":  "Jai Shri Ram",
@@ -46,7 +46,7 @@
                                                      "duration_sec":  212,
                                                      "singers":  "Ajay-Atul, G. Muralidaren, Manoj Muntashir",
                                                      "album":  "Adipurush - Tamil",
-                                                     "yt_id":  "VJ-o8y8JqCQ"
+                                                     "yt_id":  "Kz_0EOI2y78"
                                                  },
                                        "telugu":  {
                                                       "title":  "Jai Shri Ram",
@@ -54,7 +54,7 @@
                                                       "duration_sec":  212,
                                                       "singers":  "Ajay-Atul, Ramajogayya Sastry, Manoj Muntashir",
                                                       "album":  "Adipurush - Telugu",
-                                                      "yt_id":  "VJ-o8y8JqCQ"
+                                                      "yt_id":  "SUF5KKGQuFI"
                                                   }
                                    }
                   },
@@ -163,7 +163,7 @@
                                                      "duration_sec":  223,
                                                      "singers":  "Ajay-Atul, Manoj Muntashir, Sukhwinder Singh",
                                                      "album":  "Adipurush",
-                                                     "yt_id":  "ydrzUjGHi9I"
+                                                     "yt_id":  "MYtFr0KVfdg"
                                                  },
                                        "kannada":  {
                                                        "title":  "Huppa Huiya",
@@ -179,7 +179,7 @@
                                                          "duration_sec":  223,
                                                          "singers":  "Ajay-Atul, Mankompu Gopalakrishnan, Sukhwinder Singh",
                                                          "album":  "Adipurush - Malayalam",
-                                                         "yt_id":  "ydrzUjGHi9I"
+                                                         "yt_id":  ""
                                                      },
                                        "tamil":  {
                                                      "title":  "Huppa Huiya",
@@ -187,7 +187,7 @@
                                                      "duration_sec":  222,
                                                      "singers":  "Ajay-Atul, Sukhwinder Singh, Ilango Krishan",
                                                      "album":  "Adipurush - Tamil",
-                                                     "yt_id":  "ydrzUjGHi9I"
+                                                     "yt_id":  "Gs9vqAoQNHk"
                                                  },
                                        "telugu":  {
                                                       "title":  "Huppa Huiya",
@@ -195,7 +195,7 @@
                                                       "duration_sec":  223,
                                                       "singers":  "Ajay-Atul, Ramajogayya Sastry, Sukhwinder Singh",
                                                       "album":  "Adipurush - Telugu",
-                                                      "yt_id":  "ydrzUjGHi9I"
+                                                      "yt_id":  "nfD3wNdTfVY"
                                                   }
                                    }
                   },
@@ -226,7 +226,7 @@
                                                          "duration_sec":  230,
                                                          "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
                                                          "album":  "Adipurush - Malayalam",
-                                                         "yt_id":  "c38wKCoezus"
+                                                         "yt_id":  "iqPmwGWSql8"
                                                      },
                                        "tamil":  {
                                                      "title":  "Ram Sita Ram",
@@ -234,7 +234,7 @@
                                                      "duration_sec":  230,
                                                      "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
                                                      "album":  "Adipurush - Tamil",
-                                                     "yt_id":  "c38wKCoezus"
+                                                     "yt_id":  "D9JLKt7QyDA"
                                                  },
                                        "telugu":  {
                                                       "title":  "Ram Sita Ram",
@@ -242,7 +242,7 @@
                                                       "duration_sec":  230,
                                                       "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
                                                       "album":  "Adipurush - Telugu",
-                                                      "yt_id":  "c38wKCoezus"
+                                                      "yt_id":  "8nUxqcT45pA"
                                                   }
                                    }
                   }

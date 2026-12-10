@@ -33,7 +33,7 @@
                                                        "duration_sec":  257,
                                                        "singers":  "Vishal Mishra, Yogaraj Bhat",
                                                        "album":  "Toxic - Kannada (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "h1kihH0l8iQ",
+                                                       "yt_id":  "",
                                                        "alt_ids":  [
                                                                        "EFYRFfLp"
                                                                    ]
@@ -44,7 +44,7 @@
                                                          "duration_sec":  257,
                                                          "singers":  "Vishal Mishra, Rafeeq Ahamed",
                                                          "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "h1kihH0l8iQ",
+                                                         "yt_id":  "",
                                                          "alt_ids":  [
                                                                          "kTINunAX"
                                                                      ]
@@ -55,7 +55,7 @@
                                                      "duration_sec":  257,
                                                      "singers":  "Vishal Mishra, Vignesh Shivan",
                                                      "album":  "Toxic - Tamil (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "h1kihH0l8iQ",
+                                                     "yt_id":  "",
                                                      "alt_ids":  [
                                                                      "JOkDEWUY"
                                                                  ]
@@ -66,7 +66,7 @@
                                                       "duration_sec":  257,
                                                       "singers":  "Vishal Mishra, Ramajogayya Sastry",
                                                       "album":  "Toxic - Telugu (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "h1kihH0l8iQ",
+                                                      "yt_id":  "",
                                                       "alt_ids":  [
                                                                       "ASlgOPlm"
                                                                   ]
@@ -248,7 +248,7 @@
                                                        "duration_sec":  162,
                                                        "singers":  "Ravi Basrur, Vishal Mishra, Santhosh, Airaa Udupi",
                                                        "album":  "Toxic - Kannada (Original Motion Picture Soundtrack)",
-                                                       "yt_id":  "CUdJ-n2l1Hk"
+                                                       "yt_id":  ""
                                                    },
                                        "malayalam":  {
                                                          "title":  "His Aura Hits You",
@@ -256,7 +256,7 @@
                                                          "duration_sec":  162,
                                                          "singers":  "Ravi Basrur, Vishal Mishra, Santhosh, Airaa Udupi",
                                                          "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "CUdJ-n2l1Hk"
+                                                         "yt_id":  ""
                                                      },
                                        "tamil":  {
                                                      "title":  "His Aura Hits You",
@@ -264,7 +264,7 @@
                                                      "duration_sec":  162,
                                                      "singers":  "Ravi Basrur, Vishal Mishra, Santhosh, Airaa Udupi",
                                                      "album":  "Toxic - Tamil (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "CUdJ-n2l1Hk"
+                                                     "yt_id":  ""
                                                  },
                                        "telugu":  {
                                                       "title":  "His Aura Hits You",
@@ -272,7 +272,7 @@
                                                       "duration_sec":  162,
                                                       "singers":  "Ravi Basrur, Vishal Mishra, Santhosh, Airaa Udupi",
                                                       "album":  "Toxic - Telugu (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "CUdJ-n2l1Hk"
+                                                      "yt_id":  ""
                                                   }
                                    }
                   },
@@ -287,7 +287,7 @@
                                                      "duration_sec":  248,
                                                      "singers":  "Vishal Mishra",
                                                      "album":  "Toxic (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "XGnxAIcb2pY"
+                                                     "yt_id":  "IB0m7Z46MQo"
                                                  },
                                        "kannada":  {
                                                        "title":  "Peek A Boo",
@@ -303,7 +303,7 @@
                                                          "duration_sec":  248,
                                                          "singers":  "Vishal Mishra",
                                                          "album":  "Toxic - Malayalam (Original Motion Picture Soundtrack)",
-                                                         "yt_id":  "XGnxAIcb2pY"
+                                                         "yt_id":  ""
                                                      },
                                        "tamil":  {
                                                      "title":  "Peek A Boo",
@@ -311,7 +311,7 @@
                                                      "duration_sec":  248,
                                                      "singers":  "Vishal Mishra",
                                                      "album":  "Toxic - Tamil (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "XGnxAIcb2pY"
+                                                     "yt_id":  ""
                                                  },
                                        "telugu":  {
                                                       "title":  "Peek A Boo",
@@ -319,7 +319,7 @@
                                                       "duration_sec":  248,
                                                       "singers":  "Vishal Mishra",
                                                       "album":  "Toxic - Telugu (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "XGnxAIcb2pY"
+                                                      "yt_id":  ""
                                                   }
                                    }
                   },

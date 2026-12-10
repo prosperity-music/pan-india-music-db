@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "GOAT (The Greatest of All Time)",
     "movie_slug":  "goat",
     "year":  2024,
@@ -99,7 +99,7 @@
                                                      "duration_sec":  250,
                                                      "singers":  "Yuvan Shankar Raja, Vrusha Balu",
                                                      "album":  "The Greatest Of All Time - (Tamil)",
-                                                     "yt_id":  "NG0ei6rihQ8"
+                                                     "yt_id":  "Yi0JZ_8l9AA"
                                                  },
                                        "telugu":  {
                                                       "title":  "Spark",
@@ -115,7 +115,7 @@
                                                      "duration_sec":  250,
                                                      "singers":  "Yuvan Shankar Raja, Kunal Ganjawala, Vrusha Balu",
                                                      "album":  "Thalapathy Is The G.O.A.T.",
-                                                     "yt_id":  "NG0ei6rihQ8"
+                                                     "yt_id":  "3qbrfp4c9bk"
                                                  },
                                        "kannada":  {
                                                        "title":  "Spark",
@@ -138,7 +138,7 @@
                                                      "duration_sec":  212,
                                                      "singers":  "Yuvan Shankar Raja, Shenbagaraj Ganesalingam, Velu, Sam, Narayanan Ravishankar",
                                                      "album":  "The Greatest Of All Time - (Tamil)",
-                                                     "yt_id":  "IZHGcU0U_W0"
+                                                     "yt_id":  "mElU4aFcy2Q"
                                                  },
                                        "telugu":  {
                                                       "title":  "Masthie",
@@ -146,7 +146,7 @@
                                                       "duration_sec":  212,
                                                       "singers":  "Yuvan Shankar Raja, Shenbagaraj Ganesalingam, Velu, Sam, Narayanan Ravishankar",
                                                       "album":  "The Greatest Of All Time - (Telugu)",
-                                                      "yt_id":  "IZHGcU0U_W0"
+                                                      "yt_id":  "aiJekPGZXCs"
                                                   },
                                        "hindi":  {
                                                      "title":  "Aaya",
@@ -162,7 +162,7 @@
                                                        "duration_sec":  210,
                                                        "singers":  "Shibi Srinivasan",
                                                        "album":  "The Greatest Of All Time",
-                                                       "yt_id":  "IZHGcU0U_W0"
+                                                       "yt_id":  ""
                                                    }
                                    }
                   }

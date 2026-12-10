@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Sardar",
     "movie_slug":  "sardar",
     "year":  2022,
@@ -42,7 +42,7 @@
                                                      "duration_sec":  259,
                                                      "singers":  "G.V. Prakash Kumar, Nakash Aziz",
                                                      "album":  "Sardar",
-                                                     "yt_id":  "sEwdvKVSt8M"
+                                                     "yt_id":  "ML7BoWMFF3g"
                                                  },
                                        "telugu":  {
                                                       "title":  "Mere Jaan (Telugu)",
@@ -50,7 +50,7 @@
                                                       "duration_sec":  259,
                                                       "singers":  "G.V. Prakash Kumar, Nakash Aziz",
                                                       "album":  "Sardar (Telugu)",
-                                                      "yt_id":  "sEwdvKVSt8M"
+                                                      "yt_id":  "DGvdDqXcmKc"
                                                   }
                                    }
                   },

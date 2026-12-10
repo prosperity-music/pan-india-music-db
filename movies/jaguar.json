@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Jaguar",
     "movie_slug":  "jaguar",
     "year":  2016,
@@ -19,7 +19,7 @@
                                                        "duration_sec":  225,
                                                        "singers":  "Chandan Shetty",
                                                        "album":  "Jaguar (Kannada)",
-                                                       "yt_id":  "_j3vN8tWsxw"
+                                                       "yt_id":  "UsDgnV5W4qY"
                                                    },
                                        "telugu":  {
                                                       "title":  "Get Set Go Ready",
@@ -27,7 +27,7 @@
                                                       "duration_sec":  225,
                                                       "singers":  "Ranjith",
                                                       "album":  "Jaguar (Telugu)",
-                                                      "yt_id":  "_j3vN8tWsxw"
+                                                      "yt_id":  "9J_QG1BQpd4"
                                                   }
                                    }
                   },
