@@ -1,151 +1,224 @@
 ﻿{
     "movie":  "Kushi",
     "movie_slug":  "kushi",
-    "year":  2001,
-    "music_director":  "Deva / Mani Sharma",
+    "year":  2023,
+    "music_director":  "Hesham Abdul Wahab",
     "languages":  [
+                      "telugu",
+                      "hindi",
                       "tamil",
-                      "telugu"
+                      "kannada",
+                      "malayalam"
                   ],
     "songs":  [
                   {
-                      "slug":  "kattipudi_kattipudida",
-                      "canonical_title":  "Kattipudi Kattipudida (From \"Kushi\")",
-                      "approx_duration_sec":  340,
+                      "slug":  "na_roja_nuvve",
+                      "canonical_title":  "Na Roja Nuvve",
+                      "approx_duration_sec":  242,
                       "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Kattipudi Kattipudida (From \"Kushi\")",
-                                                     "id":  "VVvBKxVG",
-                                                     "duration_sec":  340,
-                                                     "singers":  "Deva, Vasundhara Das, Shankar Mahadevan, Vairamuthu",
-                                                     "album":  "Kushi"
+                                       "telugu":  {
+                                                      "title":  "Na Roja Nuvve",
+                                                      "id":  "IFMjxeIn",
+                                                      "duration_sec":  242,
+                                                      "singers":  "Hesham Abdul Wahab",
+                                                      "album":  "Kushi (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Tu Meri Roja",
+                                                     "id":  "sgvWZdqm",
+                                                     "duration_sec":  242,
+                                                     "singers":  "Hesham Abdul Wahab, Javed Ali",
+                                                     "album":  "Kushi (Hindi)"
                                                  },
-                                       "telugu":  {
-                                                      "title":  "Cheliya",
-                                                      "id":  "IawAmtuZ",
-                                                      "duration_sec":  341,
-                                                      "singers":  "Mani Sharma, Harini, Jeans Srinivas",
-                                                      "album":  "Kushi"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "macarina_macarina",
-                      "canonical_title":  "Macarina Macarina (From \"Kushi\")",
-                      "approx_duration_sec":  399,
-                      "versions":  {
                                        "tamil":  {
-                                                     "title":  "Macarina Macarina (From \"Kushi\")",
-                                                     "id":  "oCcYV38J",
-                                                     "duration_sec":  399,
-                                                     "singers":  "Deva, Devan Ekambaram, Sowmya Raoh, Vairamuthu",
-                                                     "album":  "Kushi"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "megam_karukkuthu",
-                      "canonical_title":  "Megam Karukkuthu (From \"Kushi\")",
-                      "approx_duration_sec":  363,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Megam Karukkuthu (From \"Kushi\")",
-                                                     "id":  "FEtOusv6",
-                                                     "duration_sec":  363,
-                                                     "singers":  "Deva, Vairamuthu, Harini",
-                                                     "album":  "Kushi"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "mottu_onru",
-                      "canonical_title":  "Mottu Onru (From \"Kushi\")",
-                      "approx_duration_sec":  367,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "Mottu Onru (From \"Kushi\")",
-                                                     "id":  "gcz08zNg",
-                                                     "duration_sec":  367,
-                                                     "singers":  "Deva, Hariharan, Sadhana Sargam, Vairamuthu",
-                                                     "album":  "Kushi"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "o_vennila",
-                      "canonical_title":  "O Vennila (From \"Kushi\")",
-                      "approx_duration_sec":  311,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  "O Vennila (From \"Kushi\")",
-                                                     "id":  "hAY_Zl8y",
-                                                     "duration_sec":  311,
-                                                     "singers":  "Deva, Anuradha Sriram, Unni Krishnan, Vairamuthu",
-                                                     "album":  "Kushi"
+                                                     "title":  "En Rojaa Neeye",
+                                                     "id":  "C9thZ3bZ",
+                                                     "duration_sec":  243,
+                                                     "singers":  "Hesham Abdul Wahab",
+                                                     "album":  "Kushi (Tamil)"
                                                  },
-                                       "telugu":  {
-                                                      "title":  "Holi Holi",
-                                                      "id":  "FxK5zw7_",
-                                                      "duration_sec":  312,
-                                                      "singers":  "Mani Sharma, Mano, Swarnalatha",
-                                                      "album":  "Kushi"
-                                                  }
+                                       "kannada":  {
+                                                       "title":  "Nanna Roja Neene",
+                                                       "id":  "nrj-czzy",
+                                                       "duration_sec":  243,
+                                                       "singers":  "Hesham Abdul Wahab",
+                                                       "album":  "Kushi (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "En Roja Neeye",
+                                                         "id":  "KpICXpNG",
+                                                         "duration_sec":  243,
+                                                         "singers":  "Hesham Abdul Wahab",
+                                                         "album":  "Kushi (Malayalam)"
+                                                     }
                                    }
                   },
                   {
-                      "slug":  "oru_ponnu_onnu",
-                      "canonical_title":  "Oru Ponnu Onnu (From \"Kushi\")",
-                      "approx_duration_sec":  336,
+                      "slug":  "aradhya",
+                      "canonical_title":  "Aradhya",
+                      "approx_duration_sec":  282,
                       "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Aradhya",
+                                                      "id":  "mGfJJZC7",
+                                                      "duration_sec":  282,
+                                                      "singers":  "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
+                                                      "album":  "Kushi (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Aradhya",
+                                                     "id":  "lnRVlG5O",
+                                                     "duration_sec":  282,
+                                                     "singers":  "Hesham Abdul Wahab, Jubin Nautiyal, Palak Muchhal",
+                                                     "album":  "Kushi (Hindi)"
+                                                 },
                                        "tamil":  {
-                                                     "title":  "Oru Ponnu Onnu (From \"Kushi\")",
-                                                     "id":  "PItUT4j5",
-                                                     "duration_sec":  336,
-                                                     "singers":  "Deva, Hariharan, Anuradha Sriram, Vairamuthu",
-                                                     "album":  "Kushi"
-                                                 }
+                                                     "title":  "Aradhya",
+                                                     "id":  "l131zC3u",
+                                                     "duration_sec":  282,
+                                                     "singers":  "Hesham Abdul Wahab, Sid Sriram, Chinmayi Sripaada",
+                                                     "album":  "Kushi (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Aradhya",
+                                                       "id":  "xN1NwBrY",
+                                                       "duration_sec":  281,
+                                                       "singers":  "Hesham Abdul Wahab, Haricharan, Chinmayi Sripaada",
+                                                       "album":  "Kushi (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Aradhya",
+                                                         "id":  "7FCPsPU2",
+                                                         "duration_sec":  281,
+                                                         "singers":  "Hesham Abdul Wahab, KS Harisankar, Shweta Mohan",
+                                                         "album":  "Kushi (Malayalam)"
+                                                     }
                                    }
                   },
                   {
-                      "slug":  "ye_mera_jaha",
-                      "canonical_title":  "Ye Mera Jaha",
-                      "approx_duration_sec":  314,
+                      "slug":  "kushi_title_song",
+                      "canonical_title":  "Kushi Title Song",
+                      "approx_duration_sec":  210,
                       "versions":  {
                                        "telugu":  {
-                                                      "title":  "Ye Mera Jaha",
-                                                      "id":  "q3XGzD_-",
-                                                      "duration_sec":  314,
-                                                      "singers":  "Mani Sharma, KK",
-                                                      "album":  "Kushi"
-                                                  }
+                                                      "title":  "Kushi Title Song",
+                                                      "id":  "QvefEcFv",
+                                                      "duration_sec":  210,
+                                                      "singers":  "Hesham Abdul Wahab",
+                                                      "album":  "Kushi (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Kushi Title Song",
+                                                     "id":  "eSuJm7vf",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Hesham Abdul Wahab",
+                                                     "album":  "Kushi (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Kushi Title Song",
+                                                     "id":  "i9EUJS5U",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
+                                                     "album":  "Kushi (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Kushi Title Song",
+                                                       "id":  "UXEIocKo",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
+                                                       "album":  "Kushi (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kushi Title Song",
+                                                         "id":  "e_oK1jIx",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Hesham Abdul Wahab, Anurag Kulkarni",
+                                                         "album":  "Kushi (Malayalam)"
+                                                     }
                                    }
                   },
                   {
-                      "slug":  "ammaye",
-                      "canonical_title":  "Ammaye",
-                      "approx_duration_sec":  292,
+                      "slug":  "yedhaki_oka_gaayam",
+                      "canonical_title":  "Yedhaki Oka Gaayam",
+                      "approx_duration_sec":  230,
                       "versions":  {
                                        "telugu":  {
-                                                      "title":  "Ammaye",
-                                                      "id":  "xG2lASvi",
-                                                      "duration_sec":  292,
-                                                      "singers":  "Mani Sharma, Udit Narayan, Kavita Krishnamurthy",
-                                                      "album":  "Kushi"
-                                                  }
+                                                      "title":  "Yedhaki Oka Gaayam",
+                                                      "id":  "RZ7LTEKc",
+                                                      "duration_sec":  230,
+                                                      "singers":  "Hesham Abdul Wahab, Divya S. Menon",
+                                                      "album":  "Kushi (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Sabr-E-Dil Toote",
+                                                     "id":  "wqd8y_Jx",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Hesham Abdul Wahab, Vishal Mishra, Gayatri Asokan",
+                                                     "album":  "Kushi (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vizhi Edhiril Thaeyum",
+                                                     "id":  "LZsHFYyB",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Hesham Abdul Wahab, Haricharan, Padmaja Srinivasan",
+                                                     "album":  "Kushi (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Hrudayavidu Maounaa",
+                                                       "id":  "X9tYt8LS",
+                                                       "duration_sec":  230,
+                                                       "singers":  "Hesham Abdul Wahab, Haricharan, Bhavana Isvi",
+                                                       "album":  "Kushi (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Vijanamoru Theeram",
+                                                         "id":  "GCSM8upp",
+                                                         "duration_sec":  230,
+                                                         "singers":  "Hesham Abdul Wahab, KS Harisankar, Divya S. Menon",
+                                                         "album":  "Kushi (Malayalam)"
+                                                     }
                                    }
                   },
                   {
-                      "slug":  "premante",
-                      "canonical_title":  "Premante",
-                      "approx_duration_sec":  374,
+                      "slug":  "osi_pellama",
+                      "canonical_title":  "Osi Pellama",
+                      "approx_duration_sec":  218,
                       "versions":  {
                                        "telugu":  {
-                                                      "title":  "Premante",
-                                                      "id":  "qhzBGONr",
-                                                      "duration_sec":  374,
-                                                      "singers":  "Mani Sharma, Kalpana, Devan Ekambaram, Samatha Fernander",
-                                                      "album":  "Kushi"
-                                                  }
+                                                      "title":  "Osi Pellama",
+                                                      "id":  "Rck2OvuQ",
+                                                      "duration_sec":  218,
+                                                      "singers":  "Hesham Abdul Wahab, Rahul Sipligunj, Saketh Komanduri",
+                                                      "album":  "Kushi (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Meri Jaane Man",
+                                                     "id":  "860LqQP3",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Hesham Abdul Wahab, Nakash Aziz",
+                                                     "album":  "Kushi (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "En Ponnamma",
+                                                     "id":  "5k_SoKy6",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Hesham Abdul Wahab, Vijay Prakash",
+                                                     "album":  "Kushi (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "He..Hendati",
+                                                       "id":  "lwHiFoij",
+                                                       "duration_sec":  218,
+                                                       "singers":  "Hesham Abdul Wahab, Vijay Prakash",
+                                                       "album":  "Kushi (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Oru Pennithaa",
+                                                         "id":  "mqIlSMC_",
+                                                         "duration_sec":  218,
+                                                         "singers":  "Hesham Abdul Wahab, Vipin Xavier, Anwar Sadath",
+                                                         "album":  "Kushi (Malayalam)"
+                                                     }
                                    }
                   }
               ]

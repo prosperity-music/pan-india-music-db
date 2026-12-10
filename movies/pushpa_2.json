@@ -1,100 +1,261 @@
-{
-  "movie": "Pushpa 2 The Rule - (Telugu)",
-  "movie_slug": "pushpa_2",
-  "year": 2026,
-  "languages": [
-    "telugu",
-    "hindi",
-    "tamil",
-    "malayalam",
-    "kannada",
-    "bengali"
-  ],
-  "songs": {
-    "0": {
-      "slug": "peelings_telugu_",
-      "canonical_title": "Peelings (Telugu)",
-      "approx_duration_sec": 247,
-      "versions": {
-        "telugu": {
-          "title": "Peelings (Telugu)",
-          "id": "fxuoxZ18",
-          "duration_sec": 247,
-          "singers": "Javed Ali, Madhubanti Bagchi",
-          "album": "Pushpa 2 The Rule - (Telugu)"
-        },
-        "hindi": {
-          "title": "Peelings",
-          "id": "ya00FZxH",
-          "duration_sec": 247,
-          "singers": "Devi Sri Prasad, Javed Ali, Madhubanti Bagchi, Raqueeb Alam, Siju Thuravoor",
-          "album": "Pushpa 2 The Rule"
-        },
-        "tamil": {
-          "title": "Peelings (From \"Pushpa 2 The Rule\")",
-          "id": "3E2O_F3e",
-          "duration_sec": 247,
-          "singers": "Senthil Ganesh, Rajalakshmi, Devi Sri Prasad",
-          "album": "Peelings (From \"Pushpa 2 The Rule\") (Tamil)"
-        },
-        "malayalam": {
-          "title": "Peelings (Malayalam)",
-          "id": "zbvXqs1N",
-          "duration_sec": 247,
-          "singers": "Pranavam Sasi, Sithara Krishnakumar",
-          "album": "Pushpa 2 The Rule - (Malayalam)"
-        }
-      }
-    },
-    "1": {
-      "slug": "peelings",
-      "canonical_title": "Peelings",
-      "approx_duration_sec": 247,
-      "versions": {
-        "hindi": {
-          "title": "Peelings",
-          "id": "ya00FZxH",
-          "duration_sec": 247,
-          "singers": "Devi Sri Prasad, Javed Ali, Madhubanti Bagchi, Raqueeb Alam, Siju Thuravoor",
-          "album": "Pushpa 2 The Rule"
-        },
-        "telugu": {
-          "title": "Peelings (Telugu)",
-          "id": "fxuoxZ18",
-          "duration_sec": 247,
-          "singers": "Devi Sri Prasad, Shankarr Babu Kandukoori, Laxmi Dasa, Chandrabose, Siju Thuravoor",
-          "album": "Pushpa 2 The Rule - (Telugu)"
-        },
-        "malayalam": {
-          "title": "Peelings (Malayalam)",
-          "id": "zbvXqs1N",
-          "duration_sec": 247,
-          "singers": "Pranavam Sasi, Sithara Krishnakumar",
-          "album": "Pushpa 2 The Rule - (Malayalam)"
-        },
-        "tamil": {
-          "title": "Peelings (From \"Pushpa 2 The Rule\")",
-          "id": "3E2O_F3e",
-          "duration_sec": 247,
-          "singers": "Senthil Ganesh, Rajalakshmi, Devi Sri Prasad",
-          "album": "Peelings (From \"Pushpa 2 The Rule\") (Tamil)"
-        },
-        "kannada": {
-          "title": "Peelings (Kannada)",
-          "id": "k5eyes-E",
-          "duration_sec": 247,
-          "singers": "Santhosh, Amala Chebolu",
-          "album": "Pushpa 2 The Rule - (Kannada)"
-        },
-        "bengali": {
-          "title": "Peelings (Bengali)",
-          "id": "llkgInYO",
-          "duration_sec": 247,
-          "singers": "Timir Biswas, Arpita Chakraborty",
-          "album": "Pushpa 2 The Rule - (Bengali)"
-        }
-      }
-    }
-  },
-  "updated_at": "2026-09-05T13:10:39.154Z"
+﻿{
+    "movie":  "Pushpa 2: The Rule",
+    "movie_slug":  "pushpa_2",
+    "year":  2024,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "telugu",
+                      "hindi",
+                      "tamil",
+                      "kannada",
+                      "malayalam",
+                      "bengali"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "pushpa_pushpa_telugu",
+                      "canonical_title":  "Pushpa Pushpa (Telugu)",
+                      "approx_duration_sec":  256,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Pushpa Pushpa (Telugu)",
+                                                      "id":  "iGlEUFsg",
+                                                      "duration_sec":  256,
+                                                      "singers":  "Devi Sri Prasad, Nakash Aziz, Deepak Blue, Chandrabose",
+                                                      "album":  "Pushpa 2 The Rule - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Pushpa Pushpa",
+                                                     "id":  "LqNlPCT2",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Devi Sri Prasad, Mika Singh, Nakash Aziz, Raqueeb Alam",
+                                                     "album":  "Pushpa 2 The Rule"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Pushpa Pushpa (Tamil)",
+                                                     "id":  "YM4OYyi5",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Nakash Aziz, Deepak Blue",
+                                                     "album":  "Pushpa 2 The Rule - (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Pushpa Pushpa (Kannada)",
+                                                       "id":  "BCBQPEJ8",
+                                                       "duration_sec":  256,
+                                                       "singers":  "Vijay Prakash",
+                                                       "album":  "Pushpa 2 The Rule - (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Pushpa Pushpa (Malayalam)",
+                                                         "id":  "CK0Ljmmd",
+                                                         "duration_sec":  256,
+                                                         "singers":  "Ranjith",
+                                                         "album":  "Pushpa 2 The Rule - (Malayalam)"
+                                                     },
+                                       "bengali":  {
+                                                       "title":  "Pushpa Pushpa (Bengali)",
+                                                       "id":  "GADmdG0l",
+                                                       "duration_sec":  256,
+                                                       "singers":  "Timir Biswas",
+                                                       "album":  "Pushpa 2 The Rule - (Bengali)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "sooseki",
+                      "canonical_title":  "Sooseki",
+                      "approx_duration_sec":  260,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sooseki",
+                                                      "id":  "n-FFiSnx",
+                                                      "duration_sec":  260,
+                                                      "singers":  "Devi Sri Prasad, Shreya Ghoshal, Chandrabose",
+                                                      "album":  "Pushpa 2 The Rule - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Angaaron",
+                                                     "id":  "wtvPJMD4",
+                                                     "duration_sec":  260,
+                                                     "singers":  "Devi Sri Prasad, Shreya Ghoshal, Raqueeb Alam",
+                                                     "album":  "Pushpa 2 The Rule"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Soodaana",
+                                                     "id":  "zPkT9WXV",
+                                                     "duration_sec":  260,
+                                                     "singers":  "Shreya Ghoshal",
+                                                     "album":  "Pushpa 2 The Rule - (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Nodoka",
+                                                       "id":  "otuTcjRw",
+                                                       "duration_sec":  260,
+                                                       "singers":  "Shreya Ghoshal",
+                                                       "album":  "Pushpa 2 The Rule - (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kandaalo",
+                                                         "id":  "kte-lljT",
+                                                         "duration_sec":  260,
+                                                         "singers":  "Shreya Ghoshal",
+                                                         "album":  "Pushpa 2 The Rule - (Malayalam)"
+                                                     },
+                                       "bengali":  {
+                                                       "title":  "Aaguner",
+                                                       "id":  "3hQHQD3D",
+                                                       "duration_sec":  260,
+                                                       "singers":  "Shreya Ghoshal",
+                                                       "album":  "Pushpa 2 The Rule - (Bengali)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "kissik_telugu",
+                      "canonical_title":  "Kissik (Telugu)",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Kissik (Telugu)",
+                                                      "id":  "FizlHbXH",
+                                                      "duration_sec":  248,
+                                                      "singers":  "Devi Sri Prasad, Sublahshini, Chandrabose",
+                                                      "album":  "Pushpa 2 The Rule - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Kissik",
+                                                     "id":  "l8yktBTp",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Devi Sri Prasad, Lothika, Sublahshini, Raqueeb Alam",
+                                                     "album":  "Pushpa 2 The Rule"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Kissik (Tamil)",
+                                                     "id":  "ogaxVzVd",
+                                                     "duration_sec":  247,
+                                                     "singers":  "Sublahshini",
+                                                     "album":  "Pushpa 2 The Rule - (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Kissik (Kannada)",
+                                                       "id":  "tnUYk6mM",
+                                                       "duration_sec":  248,
+                                                       "singers":  "Sublahshini",
+                                                       "album":  "Pushpa 2 The Rule - (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kissik (Malayalam)",
+                                                         "id":  "HxAY27Fp",
+                                                         "duration_sec":  248,
+                                                         "singers":  "Priya Jerson",
+                                                         "album":  "Pushpa 2 The Rule - (Malayalam)"
+                                                     },
+                                       "bengali":  {
+                                                       "title":  "Kissik (Bengali)",
+                                                       "id":  "LKxEWuuS",
+                                                       "duration_sec":  248,
+                                                       "singers":  "Ujjaini Mukherjee",
+                                                       "album":  "Pushpa 2 The Rule - (Bengali)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "peelings_telugu",
+                      "canonical_title":  "Peelings (Telugu)",
+                      "approx_duration_sec":  247,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Peelings (Telugu)",
+                                                      "id":  "fxuoxZ18",
+                                                      "duration_sec":  247,
+                                                      "singers":  "Devi Sri Prasad, Shankarr Babu Kandukoori, Laxmi Dasa, Chandrabose, Siju Thuravoor",
+                                                      "album":  "Pushpa 2 The Rule - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Peelings",
+                                                     "id":  "ya00FZxH",
+                                                     "duration_sec":  247,
+                                                     "singers":  "Devi Sri Prasad, Javed Ali, Madhubanti Bagchi, Raqueeb Alam, Siju Thuravoor",
+                                                     "album":  "Pushpa 2 The Rule"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Peelings (Tamil)",
+                                                     "id":  "Y4873DWQ",
+                                                     "duration_sec":  247,
+                                                     "singers":  "Senthil Ganesh, Rajalakshmi",
+                                                     "album":  "Pushpa 2 The Rule - (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Peelings (Kannada)",
+                                                       "id":  "k5eyes-E",
+                                                       "duration_sec":  247,
+                                                       "singers":  "Santhosh, Amala Chebolu",
+                                                       "album":  "Pushpa 2 The Rule - (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Peelings (Malayalam)",
+                                                         "id":  "zbvXqs1N",
+                                                         "duration_sec":  247,
+                                                         "singers":  "Pranavam Sasi, Sithara Krishnakumar",
+                                                         "album":  "Pushpa 2 The Rule - (Malayalam)"
+                                                     },
+                                       "bengali":  {
+                                                       "title":  "Peelings (Bengali)",
+                                                       "id":  "llkgInYO",
+                                                       "duration_sec":  247,
+                                                       "singers":  "Timir Biswas, Arpita Chakraborty",
+                                                       "album":  "Pushpa 2 The Rule - (Bengali)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "gango_renuka_thalli",
+                      "canonical_title":  "Gango Renuka Thalli",
+                      "approx_duration_sec":  208,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Gango Renuka Thalli",
+                                                      "id":  "JQguFStJ",
+                                                      "duration_sec":  208,
+                                                      "singers":  "Devi Sri Prasad, Mahalingam, Chandrabose",
+                                                      "album":  "Pushpa 2 The Rule - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Kaali Mahaa Kaali",
+                                                     "id":  "EFDNwdYA",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Devi Sri Prasad, Kailash Kher, Raqueeb Alam",
+                                                     "album":  "Pushpa 2 The Rule"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Ganga Gangamma Thaaye",
+                                                     "id":  "VRLaLyTK",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Mahalingam",
+                                                     "album":  "Pushpa 2 The Rule - (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Gange Renuka  Thaaye",
+                                                       "id":  "AJKrACcp",
+                                                       "duration_sec":  208,
+                                                       "singers":  "Santhosh",
+                                                       "album":  "Pushpa 2 The Rule - (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kaali Karaali Devi",
+                                                         "id":  "ppm5JVsR",
+                                                         "duration_sec":  208,
+                                                         "singers":  "Sannidhanandan",
+                                                         "album":  "Pushpa 2 The Rule - (Malayalam)"
+                                                     },
+                                       "bengali":  {
+                                                       "title":  "Maa Je Re Shey Maa Kaali",
+                                                       "id":  "FysYiJdr",
+                                                       "duration_sec":  208,
+                                                       "singers":  "Timir Biswas",
+                                                       "album":  "Pushpa 2 The Rule - (Bengali)"
+                                                   }
+                                   }
+                  }
+              ]
 }

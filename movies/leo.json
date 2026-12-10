@@ -1,62 +1,309 @@
-{
-  "movie": "Leo",
-  "movie_slug": "leo",
-  "year": 2026,
-  "languages": [
-    "hindi",
-    "tamil",
-    "malayalam",
-    "kannada",
-    "telugu"
-  ],
-  "songs": [
-    {
-      "slug": "lokiverse_2_0",
-      "canonical_title": "Lokiverse 2.0",
-      "approx_duration_sec": 114,
-      "contributed_by": "iamprajwal.in",
-      "versions": {
-        "hindi": {
-          "title": "Lokiverse 2.0",
-          "id": "miHdeSEg",
-          "duration_sec": 114,
-          "singers": "Anirudh Ravichander",
-          "album": "Leo (Hindi)",
-          "canvas_url": "https://canvaz.scdn.co/upload/licensor/5bSw7fRotCnRCcO9br14W5/video/2c776fa3612546c2a4ddb779c3dd2245.cnvs.mp4"
-        },
-        "tamil": {
-          "title": "Lokiverse 2.0",
-          "id": "U9fFGPDn",
-          "duration_sec": 114,
-          "singers": "Anirudh Ravichander",
-          "album": "Leo",
-          "canvas_url": "https://canvaz.scdn.co/upload/licensor/5bSw7fRotCnRCcO9br14W5/video/2c776fa3612546c2a4ddb779c3dd2245.cnvs.mp4"
-        },
-        "malayalam": {
-          "title": "Lokiverse 2.0",
-          "id": "esW2973B",
-          "duration_sec": 114,
-          "singers": "Anirudh Ravichander",
-          "album": "Leo (Malayalam)",
-          "canvas_url": "https://canvaz.scdn.co/upload/licensor/5bSw7fRotCnRCcO9br14W5/video/2c776fa3612546c2a4ddb779c3dd2245.cnvs.mp4"
-        },
-        "kannada": {
-          "title": "Lokiverse 2.0",
-          "id": "qCUYh-dX",
-          "duration_sec": 114,
-          "singers": "Anirudh Ravichander",
-          "album": "Leo (Kannada)",
-          "canvas_url": "https://canvaz.scdn.co/upload/licensor/5bSw7fRotCnRCcO9br14W5/video/2c776fa3612546c2a4ddb779c3dd2245.cnvs.mp4"
-        },
-        "telugu": {
-          "title": "Lokiverse 2.0",
-          "id": "xAr8IETR",
-          "duration_sec": 114,
-          "singers": "Anirudh Ravichander",
-          "album": "Leo (Telugu)",
-          "canvas_url": "https://canvaz.scdn.co/upload/licensor/5bSw7fRotCnRCcO9br14W5/video/2c776fa3612546c2a4ddb779c3dd2245.cnvs.mp4"
-        }
-      }
-    }
-  ]
+﻿{
+    "movie":  "Leo",
+    "movie_slug":  "leo",
+    "year":  2023,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "bloody_sweet",
+                      "canonical_title":  "Bloody Sweet",
+                      "approx_duration_sec":  168,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Bloody Sweet",
+                                                     "id":  "SUZqcywV",
+                                                     "duration_sec":  168,
+                                                     "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Bloody Sweet",
+                                                       "id":  "zSAb0kck",
+                                                       "duration_sec":  168,
+                                                       "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Bloody Sweet",
+                                                         "id":  "Ib0230ZQ",
+                                                         "duration_sec":  168,
+                                                         "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Bloody Sweet",
+                                                     "id":  "hUlH4Al9",
+                                                     "duration_sec":  168,
+                                                     "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Bloody Sweet",
+                                                      "id":  "CQrLLTwO",
+                                                      "duration_sec":  168,
+                                                      "singers":  "Anirudh Ravichander, Siddharth Basrur, Heisenberg",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ready_chal",
+                      "canonical_title":  "Ready Chal",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ready Chal",
+                                                     "id":  "HA7vOAP4",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Anirudh Ravichander, Revanth, Roll Rida, Ritesh G Rao",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Naa Ready",
+                                                       "id":  "I5QDFZq2",
+                                                       "duration_sec":  248,
+                                                       "singers":  "Anirudh Ravichander, Revanth, Roll Rida, Ritesh G Rao",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Njan Ready",
+                                                         "id":  "01fmMYSQ",
+                                                         "duration_sec":  248,
+                                                         "singers":  "Anirudh Ravichander, Revanth, Arjun Vijay",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Naa Ready",
+                                                     "id":  "ahQg3u9E",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Vijay, Anirudh Ravichander, Asal Kolaar, Vishnu Edavan",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ney Ready",
+                                                      "id":  "496PxYK0",
+                                                      "duration_sec":  248,
+                                                      "singers":  "Anirudh Ravichander, Revanth, Roll Rida, Ritesh G Rao",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "glimpse_of_antony_das",
+                      "canonical_title":  "Glimpse of Antony Das",
+                      "approx_duration_sec":  40,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Glimpse of Antony Das",
+                                                     "id":  "8dViWq8p",
+                                                     "duration_sec":  40,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Glimpse of Antony Das",
+                                                       "id":  "ctotxCaJ",
+                                                       "duration_sec":  40,
+                                                       "singers":  "Anirudh Ravichander",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Glimpse of Antony Das",
+                                                         "id":  "haB5Cl49",
+                                                         "duration_sec":  40,
+                                                         "singers":  "Anirudh Ravichander",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Glimpse of Antony Das",
+                                                     "id":  "CKZeOl3X",
+                                                     "duration_sec":  40,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Glimpse of Antony Das",
+                                                      "id":  "YGtX6K9b",
+                                                      "duration_sec":  40,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tera_hi_jaadu_hai",
+                      "canonical_title":  "Tera Hi Jaadu Hai",
+                      "approx_duration_sec":  214,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tera Hi Jaadu Hai",
+                                                     "id":  "CGkw56KN",
+                                                     "duration_sec":  214,
+                                                     "singers":  "Anirudh Ravichander, Raqueeb Alam, J.V. Sudhanshu, Priya Mali",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Preethiya Aayudha",
+                                                       "id":  "wF6OUxuM",
+                                                       "duration_sec":  214,
+                                                       "singers":  "Anirudh Ravichander, J.V. Sudhanshu, Priya Mali",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Anbezhum Ayudham",
+                                                         "id":  "sbVXkwcb",
+                                                         "duration_sec":  214,
+                                                         "singers":  "Anirudh Ravichander, J.V. Sudhanshu, Priya Mali",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Anbenum",
+                                                     "id":  "ROEJCnaT",
+                                                     "duration_sec":  214,
+                                                     "singers":  "Anirudh Ravichander, Lothika",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Prema Oh Ayudham",
+                                                      "id":  "b4kZMf0m",
+                                                      "duration_sec":  214,
+                                                      "singers":  "Anirudh Ravichander, J.V. Sudhanshu, Priya Mali",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "glimpse_of_harold_das",
+                      "canonical_title":  "Glimpse of Harold Das",
+                      "approx_duration_sec":  42,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Glimpse of Harold Das",
+                                                     "id":  "Q_3dkqcP",
+                                                     "duration_sec":  42,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Glimpse of Harold Das",
+                                                       "id":  "OpzYP_R0",
+                                                       "duration_sec":  42,
+                                                       "singers":  "Anirudh Ravichander",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Glimpse of Harold Das",
+                                                         "id":  "IuzQdSw1",
+                                                         "duration_sec":  42,
+                                                         "singers":  "Anirudh Ravichander",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Glimpse of Harold Das",
+                                                     "id":  "9ToP9ZNz",
+                                                     "duration_sec":  42,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Glimpse of Harold Das",
+                                                      "id":  "VV4uWYul",
+                                                      "duration_sec":  42,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "badass",
+                      "canonical_title":  "Badass",
+                      "approx_duration_sec":  230,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Badass",
+                                                     "id":  "zqbvBYlZ",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Anirudh Ravichander, Raqueeb Alam, Hanuman",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Badass",
+                                                       "id":  "Mth2xd4q",
+                                                       "duration_sec":  230,
+                                                       "singers":  "Anirudh Ravichander, Sri Krishna, Sai Charan",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Badass",
+                                                         "id":  "BgmrcrEp",
+                                                         "duration_sec":  230,
+                                                         "singers":  "Anirudh Ravichander, Sri Krishna, Sai Charan",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Badass",
+                                                     "id":  "lkaNaSDX",
+                                                     "duration_sec":  229,
+                                                     "singers":  "Anirudh Ravichander, Vishnu Edavan",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Badass",
+                                                      "id":  "Ow2_pgPe",
+                                                      "duration_sec":  230,
+                                                      "singers":  "Anirudh Ravichander, Sri Krishna, Sai Charan, Srinivasa Mouli",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "lokiverse_2_0",
+                      "canonical_title":  "Lokiverse 2.0",
+                      "approx_duration_sec":  114,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Lokiverse 2.0",
+                                                     "id":  "miHdeSEg",
+                                                     "duration_sec":  114,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Lokiverse 2.0",
+                                                       "id":  "qCUYh-dX",
+                                                       "duration_sec":  114,
+                                                       "singers":  "Anirudh Ravichander",
+                                                       "album":  "Leo (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Lokiverse 2.0",
+                                                         "id":  "esW2973B",
+                                                         "duration_sec":  114,
+                                                         "singers":  "Anirudh Ravichander",
+                                                         "album":  "Leo (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Lokiverse 2.0",
+                                                     "id":  "U9fFGPDn",
+                                                     "duration_sec":  114,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Leo"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Lokiverse 2.0",
+                                                      "id":  "xAr8IETR",
+                                                      "duration_sec":  114,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Leo (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
 }

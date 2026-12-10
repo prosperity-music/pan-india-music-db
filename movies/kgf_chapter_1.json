@@ -1,25 +1,316 @@
-{
-  "movie": "K.G.F: Chapter 1",
-  "movie_slug": "kgf_chapter_1",
-  "year": 2018,
-  "music_director": "Ravi Basrur",
-  "languages": [
-    "hindi"
-  ],
-  "songs": [
-    {
-      "slug": "gali_gali_from_kgf_chapter_1",
-      "canonical_title": "Gali Gali (From \"Kgf Chapter 1\")",
-      "approx_duration_sec": 174,
-      "versions": {
-        "hindi": {
-          "title": "Gali Gali (From \"Kgf Chapter 1\")",
-          "id": "AkiHZmaY",
-          "duration_sec": 174,
-          "singers": "",
-          "album": "Gali Gali (From &quot;Kgf Chapter 1&quot;)"
-        }
-      }
-    }
-  ]
+﻿{
+    "movie":  "K.G.F: Chapter 1",
+    "movie_slug":  "kgf_chapter_1",
+    "year":  2018,
+    "music_director":  "Ravi Basrur",
+    "languages":  [
+                      "kannada",
+                      "hindi",
+                      "telugu",
+                      "tamil",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "salaam_rocky_bhai",
+                      "canonical_title":  "Salaam Rocky Bhai",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Salaam Rocky Bhai",
+                                                       "id":  "tWs8WruP",
+                                                       "duration_sec":  245,
+                                                       "singers":  "Vijay Prakash, Mohan, Santhosh Venki, Vijay Aurs, Sachin Basrur, H. Shreenivas Moorthi, Puneeth Rudranag",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Salaam Rocky Bhai",
+                                                     "id":  "AllI4PIE",
+                                                     "duration_sec":  245,
+                                                     "singers":  "Vijay Urs, Abhishek Chaithra Soman, Santhosh, Chethan Naik, Deepesh A K, Vijay Prakash, Renjith Unni, Balraj Jagadeesh Kumar, Madhwesh Bharadwaj, Mohan Krishna, H.S Srinivasa Murthy",
+                                                     "album":  "KGF Chapter 1"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Salam Rocky Bhai (Telugu)",
+                                                      "id":  "1Sz999km",
+                                                      "duration_sec":  245,
+                                                      "singers":  "Vijayprakash, Sri Krishna, Lokeshwar, Arun, Adithya, Ganta, Santhosh, Mohan, H Shreenivas, Vijay Urs",
+                                                      "album":  "KGF Chapter 1 (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Salam Rocky Bhai (Tamil)",
+                                                     "id":  "ddQi_2KU",
+                                                     "duration_sec":  245,
+                                                     "singers":  "Vijayprakash, Mohan Krishna, Santhosh, Renjith Unni, Balaraj Jagadeesh Kumar, Yogi Sekar, Hs Srinivas Murthy, Vijay Urs",
+                                                     "album":  "KGF Chapter 1 (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Salam Rocky Bhai (Malayalam)",
+                                                         "id":  "7AjroRry",
+                                                         "duration_sec":  246,
+                                                         "singers":  "Vijay Prakash, Mohan Krishna, Renjith Unni, Balraj Jagadeesh Kumar, Deepesh A K, Abhishek Chithra Soman",
+                                                         "album":  "KGF Chapter 1 (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "salaam_rocky_bhai_2",
+                      "canonical_title":  "Salaam Rocky Bhai",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Salaam Rocky Bhai",
+                                                       "id":  "lT1ShdLV",
+                                                       "duration_sec":  245,
+                                                       "singers":  "Vijay Prakash, Mohan, Santhosh Venki, Vijay Aurs, Sachin Basrur, H. Shreenivas Moorthi, Puneeth Rudranag",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "garbadhi",
+                      "canonical_title":  "Garbadhi",
+                      "approx_duration_sec":  160,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Garbadhi",
+                                                       "id":  "iGfjBVhD",
+                                                       "duration_sec":  160,
+                                                       "singers":  "Ananya Bhat",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Kokh Ke Rath Mein",
+                                                     "id":  "uo9ALRsg",
+                                                     "duration_sec":  159,
+                                                     "singers":  "Ananya Bhat",
+                                                     "album":  "KGF Chapter 1"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tharagani Baruvaina",
+                                                      "id":  "AoMq8Avu",
+                                                      "duration_sec":  160,
+                                                      "singers":  "Ananya Bhat",
+                                                      "album":  "KGF Chapter 1 (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Karuvinil Enai",
+                                                     "id":  "hEkyBXR2",
+                                                     "duration_sec":  160,
+                                                     "singers":  "Ananya Bhat",
+                                                     "album":  "KGF Chapter 1 (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Garbhadinam",
+                                                         "id":  "1cGQ6rPs",
+                                                         "duration_sec":  160,
+                                                         "singers":  "Ananya Bhat",
+                                                         "album":  "KGF Chapter 1 (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "garbadhi_2",
+                      "canonical_title":  "Garbadhi",
+                      "approx_duration_sec":  160,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Garbadhi",
+                                                       "id":  "mIvJpxjF",
+                                                       "duration_sec":  160,
+                                                       "singers":  "Ananya Bhat",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "sidila_bharava",
+                      "canonical_title":  "Sidila Bharava",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sidila Bharava",
+                                                       "id":  "sbRYGFaO",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Sachin, Santhosh, Mohan, Ananya Bhat, Vijay Aurs, Puneeth, H. Shreenivas",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Ho Jaane Do Aar Paar",
+                                                     "id":  "CjFifpxG",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Vijay Urs, Abhishek Chaithra Soman, Santhosh, Chethan Naik, Deepesh A K, Renjith Unni, Balraj Jagadeesh Kumar, Madhwesh Bharadwaj, Mohan Krishna, Ananya Bhat, H.S Srinivasa Murthy",
+                                                     "album":  "KGF Chapter 1"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Evvadikevvadu Banisa",
+                                                      "id":  "Fd0G6MVb",
+                                                      "duration_sec":  210,
+                                                      "singers":  "Sri Krishna, Lokeshwar, Arun, Adithya, Ganta, Santhosh, Mohan, H Shreenivas, Vijay Urs, Ananya Bhat",
+                                                      "album":  "KGF Chapter 1 (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Veesum Soorai Katre",
+                                                     "id":  "7VBuNqS_",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Mohan Krishna, Santhosh, Renjith Unni, Balaraj Jagadeesh Kumar, Yogi Sekar, Hs Srinivas Murthy, Vijay Urs, Ananya Bhat",
+                                                     "album":  "KGF Chapter 1 (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Shwasa Kattin",
+                                                         "id":  "nxf9ohBs",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Mohan Krishna, Renjith Unni, Balraj Jagadeesh Kumar, Deepesh A K, Abhishek Chithra Soman",
+                                                         "album":  "KGF Chapter 1 (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "sidila_bharava_2",
+                      "canonical_title":  "Sidila Bharava",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sidila Bharava",
+                                                       "id":  "fuC05Qud",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Sachin, Santhosh, Mohan, Ananya Bhat, Vijay Aurs, Puneeth, H. Shreenivas",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "dheera_dheera",
+                      "canonical_title":  "Dheera Dheera",
+                      "approx_duration_sec":  222,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Dheera Dheera",
+                                                       "id":  "u9aC5lrQ",
+                                                       "duration_sec":  222,
+                                                       "singers":  "Mohan, Ananya Bhat, Santhosh, Sachin Basrur, H. Shreenivas Moorthi, Puneeth Rudranag, Vijy Aurs",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Dheera Dheera (Telugu)",
+                                                      "id":  "JJbduwPU",
+                                                      "duration_sec":  222,
+                                                      "singers":  "Sri Krishna, Lokeshwar, Arun, Adithya, Ganta, Santhosh, Mohan, H Shreenivas, Vijay Urs, Ananya Bhat",
+                                                      "album":  "KGF Chapter 1 (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Dheera Dheera",
+                                                     "id":  "Q7Pyo8Ii",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Mohan Krishna, Santhosh, Renjith Unni, Balaraj Jagadeesh Kumar, Yogi Sekar, Hs Srinivas Murthy, Vijay Urs, Ananya Bhat",
+                                                     "album":  "KGF Chapter 1 (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Dheera Dheera (Malayalam)",
+                                                         "id":  "aGmc6Lpf",
+                                                         "duration_sec":  222,
+                                                         "singers":  "Mohan Krishna, Renjith Unni, Balraj Jagadeesh Kumar, Deepesh A K, Abhishek Chithra Soman",
+                                                         "album":  "KGF Chapter 1 (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dheera_dheera_2",
+                      "canonical_title":  "Dheera Dheera",
+                      "approx_duration_sec":  222,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Dheera Dheera",
+                                                       "id":  "DzaqZCgu",
+                                                       "duration_sec":  222,
+                                                       "singers":  "Mohan, Ananya Bhat, Santhosh, Sachin Basrur, H. Shreenivas Moorthi, Puneeth Rudranag, Vijy Aurs",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "kooti_kanasugala",
+                      "canonical_title":  "Kooti Kanasugala",
+                      "approx_duration_sec":  110,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Kooti Kanasugala",
+                                                       "id":  "FYsyJJVS",
+                                                       "duration_sec":  110,
+                                                       "singers":  "Ananya Bhat, Abhinav Bhat",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Sab Ke Sapnon Ki",
+                                                     "id":  "9iRO4aTb",
+                                                     "duration_sec":  109,
+                                                     "singers":  "Airaa Udupi",
+                                                     "album":  "KGF Chapter 1"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Alasina Aasalaku",
+                                                      "id":  "HFk--FD8",
+                                                      "duration_sec":  110,
+                                                      "singers":  "Abhinav Bhat, Ananya Bhat",
+                                                      "album":  "KGF Chapter 1 (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Koodi Kanavil",
+                                                     "id":  "LJWUO01s",
+                                                     "duration_sec":  111,
+                                                     "singers":  "Abhinav Bhat, Ananya Bhat",
+                                                     "album":  "KGF Chapter 1 (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Koodi Kanavugal",
+                                                         "id":  "10ZtPYmB",
+                                                         "duration_sec":  111,
+                                                         "singers":  "Abhinav Bhat, Ananya Bhat",
+                                                         "album":  "KGF Chapter 1 (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "kooti_kanasugala_2",
+                      "canonical_title":  "Kooti Kanasugala",
+                      "approx_duration_sec":  110,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Kooti Kanasugala",
+                                                       "id":  "0XU8XvB6",
+                                                       "duration_sec":  110,
+                                                       "singers":  "Ananya Bhat, Abhinav Bhat",
+                                                       "album":  "KGF - Chapter 1 (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "gali_gali",
+                      "canonical_title":  "Gali Gali",
+                      "approx_duration_sec":  174,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Gali Gali",
+                                                     "id":  "4POggZZ_",
+                                                     "duration_sec":  174,
+                                                     "singers":  "Neha Kakkar",
+                                                     "album":  "KGF Chapter 1"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sultan",
+                      "canonical_title":  "Sultan",
+                      "approx_duration_sec":  217,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sultan",
+                                                     "id":  "08-yD3uk",
+                                                     "duration_sec":  217,
+                                                     "singers":  "Vijay Urs, Abhishek Chaithra Soman, Santhosh, Chethan Naik, Deepesh A K, Renjith Unni, Balraj Jagadeesh Kumar, Madhwesh Bharadwaj, Mohan Krishna, Ananya Bhat, H.S Srinivasa Murthy",
+                                                     "album":  "KGF Chapter 1"
+                                                 }
+                                   }
+                  }
+              ]
 }

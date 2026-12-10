@@ -1,57 +1,225 @@
-{
-  "movie": "Vikrant Rona",
-  "movie_slug": "vikrant_rona",
-  "year": 2026,
-  "languages": [
-    "hindi",
-    "kannada",
-    "tamil",
-    "telugu",
-    "malayalam"
-  ],
-  "songs": [
-    {
-      "slug": "ra_ra_rakkamma",
-      "canonical_title": "Ra Ra Rakkamma",
-      "approx_duration_sec": 218,
-      "contributed_by": "pratik",
-      "versions": {
-        "hindi": {
-          "title": "Ra Ra Rakkamma",
-          "id": "m_6bXbj8",
-          "duration_sec": 218,
-          "singers": "Nakash Aziz, Sunidhi Chauhan, Sukhwinder Singh, B. Ajaneesh Loknath",
-          "album": "Vikrant Rona (Hindi)"
-        },
-        "kannada": {
-          "title": "Ra Ra Rakkamma",
-          "id": "bDUVabXZ",
-          "duration_sec": 218,
-          "singers": "Nakash Aziz, Sunidhi Chauhan",
-          "album": "Vikrant Rona (Kannada)"
-        },
-        "tamil": {
-          "title": "Ra Ra Rakkamma",
-          "id": "6Toayr3u",
-          "duration_sec": 218,
-          "singers": "Nakash Aziz, Sunidhi Chauhan",
-          "album": "Vikrant Rona (Tamil)"
-        },
-        "telugu": {
-          "title": "Ra Ra Rakkamma",
-          "id": "aG4zpzze",
-          "duration_sec": 218,
-          "singers": "Nakash Aziz, Mangli",
-          "album": "Vikrant Rona (Telugu)"
-        },
-        "malayalam": {
-          "title": "Ra Ra Rakkamma",
-          "id": "XM_Of4d6",
-          "duration_sec": 218,
-          "singers": "Tippu, Bhadra Rajin",
-          "album": "Vikrant Rona (Malayalam)"
-        }
-      }
-    }
-  ]
+﻿{
+    "movie":  "Vikrant Rona",
+    "movie_slug":  "vikrant_rona",
+    "year":  2022,
+    "music_director":  "B. Ajaneesh Loknath",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "ra_ra_rakkamma",
+                      "canonical_title":  "Ra Ra Rakkamma",
+                      "approx_duration_sec":  218,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ra Ra Rakkamma",
+                                                     "id":  "m_6bXbj8",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Nakash Aziz, Sunidhi Chauhan",
+                                                     "album":  "Vikrant Rona (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ra Ra Rakkamma",
+                                                       "id":  "bDUVabXZ",
+                                                       "duration_sec":  218,
+                                                       "singers":  "Nakash Aziz, Sunidhi Chauhan",
+                                                       "album":  "Vikrant Rona (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ra Ra Rakkamma",
+                                                         "id":  "XM_Of4d6",
+                                                         "duration_sec":  218,
+                                                         "singers":  "Tippu, Bhadra Rajin",
+                                                         "album":  "Vikrant Rona (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Ra Ra Rakkamma",
+                                                     "id":  "6Toayr3u",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Nakash Aziz, Sunidhi Chauhan",
+                                                     "album":  "Vikrant Rona (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ra Ra Rakkamma",
+                                                      "id":  "aG4zpzze",
+                                                      "duration_sec":  218,
+                                                      "singers":  "Nakash Aziz, Mangli",
+                                                      "album":  "Vikrant Rona (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "lullaby_song_rajkumari",
+                      "canonical_title":  "Lullaby Song - Rajkumari",
+                      "approx_duration_sec":  205,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Lullaby Song - Rajkumari",
+                                                     "id":  "JLfoqbxv",
+                                                     "duration_sec":  205,
+                                                     "singers":  "Vijay Prakash",
+                                                     "album":  "Vikrant Rona (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Lullaby Song - Rajkumari",
+                                                       "id":  "mG1e51oP",
+                                                       "duration_sec":  206,
+                                                       "singers":  "Vijay Prakash",
+                                                       "album":  "Vikrant Rona (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Lullaby Song - Rajkumari",
+                                                         "id":  "I_ir6pbq",
+                                                         "duration_sec":  205,
+                                                         "singers":  "Tippu",
+                                                         "album":  "Vikrant Rona (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Lullaby Song - Rajkumari",
+                                                     "id":  "Ct7j7um7",
+                                                     "duration_sec":  205,
+                                                     "singers":  "Vijay Prakash",
+                                                     "album":  "Vikrant Rona (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Lullaby Song - Rajkumari",
+                                                      "id":  "rICLlbq6",
+                                                      "duration_sec":  206,
+                                                      "singers":  "Vijay Prakash",
+                                                      "album":  "Vikrant Rona (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "hey_fakira",
+                      "canonical_title":  "Hey Fakira",
+                      "approx_duration_sec":  172,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hey Fakira",
+                                                     "id":  "fLuRfcAw",
+                                                     "duration_sec":  172,
+                                                     "singers":  "Sanjith Hegde, Chinmayi Sripada",
+                                                     "album":  "Vikrant Rona (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Hey Fakira",
+                                                       "id":  "kqCL-aF1",
+                                                       "duration_sec":  172,
+                                                       "singers":  "Sanjith Hegde, Chinmayi Sripada, B. Ajaneesh Loknath, Anup Bhandari",
+                                                       "album":  "Vikrant Rona (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Hey Fakira",
+                                                         "id":  "18p1vMrE",
+                                                         "duration_sec":  172,
+                                                         "singers":  "Hesham Abdul Wahab, Chinmayi Sripada",
+                                                         "album":  "Vikrant Rona (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Hey Fakira",
+                                                     "id":  "sS7bjZ-0",
+                                                     "duration_sec":  172,
+                                                     "singers":  "Sanjith Hegde, Chinmayi Sripada",
+                                                     "album":  "Vikrant Rona (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hey Fakira",
+                                                      "id":  "8fLw7JTa",
+                                                      "duration_sec":  172,
+                                                      "singers":  "Sanjith Hegde, Chinmayi Sripada",
+                                                      "album":  "Vikrant Rona (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "the_devil_s_fury_gumma_banda_gumma",
+                      "canonical_title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                      "approx_duration_sec":  133,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                                                     "id":  "vG6OFCmL",
+                                                     "duration_sec":  133,
+                                                     "singers":  "Anup Bhandari, Deepak Blue, Harshika Devanathan, B. Ajaneesh Loknath",
+                                                     "album":  "Vikrant Rona (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                                                       "id":  "vu9KnPkS",
+                                                       "duration_sec":  133,
+                                                       "singers":  "Anup Bhandari, Deepak Blue, Harshika Devanathan, B. Ajaneesh Loknath",
+                                                       "album":  "Vikrant Rona (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                                                         "id":  "5hskMsAc",
+                                                         "duration_sec":  133,
+                                                         "singers":  "Rakesh Brahmanandan, Anup Bhandari, Harshika Devanathan, B. Ajaneesh Loknath",
+                                                         "album":  "Vikrant Rona (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                                                     "id":  "dxZ4vkMS",
+                                                     "duration_sec":  133,
+                                                     "singers":  "Anup Bhandari, Deepak Blue, Harshika Devanathan, B. Ajaneesh Loknath",
+                                                     "album":  "Vikrant Rona (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "The Devil\u0027s Fury - Gumma Banda Gumma",
+                                                      "id":  "Wc6qwUUd",
+                                                      "duration_sec":  133,
+                                                      "singers":  "Anup Bhandari, Deepak Blue, Harshika Devanathan, B. Ajaneesh Loknath",
+                                                      "album":  "Vikrant Rona (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "chikki_bambe",
+                      "canonical_title":  "Chikki Bambe",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chikki Bambe",
+                                                     "id":  "y4kZeNLM",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Vijay Prakash, Karthik, Harshika Devanathan",
+                                                     "album":  "Vikrant Rona (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Chikki Bombe",
+                                                       "id":  "_zx5m0go",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Vijay Prakash, Karthik, Harshika Devanathan",
+                                                       "album":  "Vikrant Rona (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Chinna Bomme",
+                                                         "id":  "HCbYtM4z",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Karthik, Tippu, Bhadra Rajin",
+                                                         "album":  "Vikrant Rona (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Chinna Ponnu",
+                                                     "id":  "FpOHO_mW",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Vijay Prakash, Karthik, Harshika Devanathan",
+                                                     "album":  "Vikrant Rona (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Sakkanamma",
+                                                      "id":  "6Bie9dHt",
+                                                      "duration_sec":  210,
+                                                      "singers":  "Vijay Prakash, Karthik, Harshika Devanathan",
+                                                      "album":  "Vikrant Rona (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
 }
