@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Mayabazar",
     "movie_slug":  "mayabazar",
     "year":  1957,
@@ -71,7 +71,8 @@
                                                      "id":  "yucarmcZ",
                                                      "duration_sec":  176,
                                                      "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "Q1o0HYwsKu0"
                                                  }
                                    }
                   },
@@ -123,7 +124,8 @@
                                                      "id":  "oZWXcyt-",
                                                      "duration_sec":  144,
                                                      "singers":  "Ghantasala, P. Leela",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "jvzqpoV8dQQ"
                                                  },
                                        "kannada":  {
                                                        "title":  "Vivaaha Bhojanavidu",
@@ -175,7 +177,8 @@
                                                      "id":  "orAg_CUx",
                                                      "duration_sec":  159,
                                                      "singers":  "Madhavapeddi Sathyam",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "JdH9kGJyJS8"
                                                  },
                                        "kannada":  {
                                                        "title":  "Neeno Nannanu",
@@ -411,7 +414,8 @@
                                                       "id":  "LHj4YGXx",
                                                       "duration_sec":  158,
                                                       "singers":  "G. Kasturi, Ghantasala",
-                                                      "album":  "Maya Bazaar (Telugu)"
+                                                      "album":  "Maya Bazaar (Telugu)",
+                                                      "yt_id":  "Wxa9vLMI7mw"
                                                   },
                                        "tamil":  {
                                                      "title":  "Neethana Enni Azhaitthathu",
@@ -596,7 +600,8 @@
                                                      "id":  "ZZZUp9gl",
                                                      "duration_sec":  220,
                                                      "singers":  "M.L.Vasanthakumari, Group",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "mu5RPerH_kM"
                                                  }
                                    }
                   },
@@ -610,7 +615,8 @@
                                                      "id":  "CIvPmtFx",
                                                      "duration_sec":  53,
                                                      "singers":  "Ghantasala",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "o2qxqzpoiA8"
                                                  }
                                    }
                   },
@@ -624,7 +630,8 @@
                                                      "id":  "o4vF4w0K",
                                                      "duration_sec":  104,
                                                      "singers":  "P.Suseela, P. Leela",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "VuH4Uabohvg"
                                                  }
                                    }
                   },
@@ -638,7 +645,8 @@
                                                      "id":  "l2mUwgXS",
                                                      "duration_sec":  36,
                                                      "singers":  "P. Leela",
-                                                     "album":  "Maya Bazaar"
+                                                     "album":  "Maya Bazaar",
+                                                     "yt_id":  "xKNYoKWK640"
                                                  }
                                    }
                   },

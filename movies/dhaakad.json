@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Dhaakad",
     "movie_slug":  "dhaakad",
     "year":  2022,
@@ -17,7 +17,8 @@
                                                      "id":  "uQWaoX1Y",
                                                      "duration_sec":  260,
                                                      "singers":  "Nikhita Gandhi, Shankar Mahadevan ",
-                                                     "album":  "Dhaakad"
+                                                     "album":  "Dhaakad",
+                                                     "yt_id":  "uR8P7Flfx4w"
                                                  }
                                    }
                   },
@@ -31,7 +32,8 @@
                                                      "id":  "UnybKMmN",
                                                      "duration_sec":  223,
                                                      "singers":  "Richa Sharma",
-                                                     "album":  "Dhaakad"
+                                                     "album":  "Dhaakad",
+                                                     "yt_id":  "iaf_I0222Xs"
                                                  }
                                    }
                   },
@@ -45,7 +47,8 @@
                                                      "id":  "1X05NBeJ",
                                                      "duration_sec":  313,
                                                      "singers":  "Sunidhi Chauhan, Hariharan",
-                                                     "album":  "Dhaakad"
+                                                     "album":  "Dhaakad",
+                                                     "yt_id":  "hcpXpiDYlEQ"
                                                  }
                                    }
                   },
@@ -74,7 +77,8 @@
                                                      "id":  "0mk969I1",
                                                      "duration_sec":  252,
                                                      "singers":  "Sunidhi Chauhan",
-                                                     "album":  "Dhaakad"
+                                                     "album":  "Dhaakad",
+                                                     "yt_id":  "M3_Q0WUAAt0"
                                                  }
                                    }
                   },
@@ -88,7 +92,8 @@
                                                      "id":  "5CCWymZX",
                                                      "duration_sec":  165,
                                                      "singers":  "Badshah, Nikhita Gandhi",
-                                                     "album":  "Dhaakad"
+                                                     "album":  "Dhaakad",
+                                                     "yt_id":  "MoSlm_rrOe8"
                                                  }
                                    }
                   }

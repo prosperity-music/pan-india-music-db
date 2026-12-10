@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Hum Aapke Hain Koun..!",
     "movie_slug":  "hum_aapke_hain_koun",
     "year":  1994,
@@ -86,7 +86,8 @@
                                                      "id":  "jrYztmcz",
                                                      "duration_sec":  264,
                                                      "singers":  "S. P. Balasubrahmanyam",
-                                                     "album":  "Hum Aapke Hain Koun"
+                                                     "album":  "Hum Aapke Hain Koun",
+                                                     "yt_id":  "oiXwfxxHlDo"
                                                  },
                                        "telugu":  {
                                                       "title":  "Amma Amma",
@@ -253,7 +254,8 @@
                                                      "id":  "3jy528rf",
                                                      "duration_sec":  261,
                                                      "singers":  "Lata Mangeshkar",
-                                                     "album":  "Hum Aapke Hain Koun"
+                                                     "album":  "Hum Aapke Hain Koun",
+                                                     "yt_id":  "JAMd2qNM-XQ"
                                                  }
                                    }
                   },

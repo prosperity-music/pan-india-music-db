@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Ghajini",
     "movie_slug":  "ghajini",
     "year":  2008,
@@ -222,7 +222,8 @@
                                                       "id":  "LavzWCAq",
                                                       "duration_sec":  262,
                                                       "singers":  "Tippu, Sujatha Mohan, Ranjith, Suchitra, Harris Jayaraj",
-                                                      "album":  "Ghajini"
+                                                      "album":  "Ghajini",
+                                                      "yt_id":  "8pIn_DUQKhA"
                                                   }
                                    }
                   },
