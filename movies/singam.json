@@ -1,0 +1,145 @@
+﻿{
+    "movie":  "Singam",
+    "movie_slug":  "singam",
+    "year":  2010,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "naane_indhiran",
+                      "canonical_title":  "Naane Indhiran",
+                      "approx_duration_sec":  331,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Naane Indhiran",
+                                                     "id":  "y1Tb96mD",
+                                                     "duration_sec":  331,
+                                                     "singers":  "Devi Sri Prasad, Benny Dayal, Manikka Vinayagam",
+                                                     "album":  "Singam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nene Indrudai",
+                                                      "id":  "QTC258X0",
+                                                      "duration_sec":  329,
+                                                      "singers":  "Devi Sri Prasad, Tippu",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "en_idhayam",
+                      "canonical_title":  "En Idhayam",
+                      "approx_duration_sec":  274,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "En Idhayam",
+                                                     "id":  "lthnO6SH",
+                                                     "duration_sec":  274,
+                                                     "singers":  "Devi Sri Prasad, Suchitra, Tipu",
+                                                     "album":  "Singam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Naa Hrudayam",
+                                                      "id":  "7Hy4-8Lt",
+                                                      "duration_sec":  273,
+                                                      "singers":  "Devi Sri Prasad, Suchithra Karthik Kumar, Tippu, Sasank Venelakanti",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "stole_my_heart",
+                      "canonical_title":  "Stole My Heart",
+                      "approx_duration_sec":  217,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Stole My Heart",
+                                                     "id":  "ukkjAbR3",
+                                                     "duration_sec":  217,
+                                                     "singers":  "Devi Sri Prasad, Shaan, Megha",
+                                                     "album":  "Singam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Stole My Heart",
+                                                      "id":  "f6MIdqk7",
+                                                      "duration_sec":  216,
+                                                      "singers":  "Devi Sri Prasad, Shaan",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kadhal_vandhale",
+                      "canonical_title":  "Kadhal Vandhale",
+                      "approx_duration_sec":  262,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kadhal Vandhale",
+                                                     "id":  "M7PMEWQl",
+                                                     "duration_sec":  262,
+                                                     "singers":  "Devi Sri Prasad, Baba Sehgal, Priyadarshini, Viveka",
+                                                     "album":  "Singam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Oole Oolele",
+                                                      "id":  "nhcXnB7g",
+                                                      "duration_sec":  261,
+                                                      "singers":  "Devi Sri Prasad, Baba Sehgal",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "singam_singam",
+                      "canonical_title":  "Singam Singam",
+                      "approx_duration_sec":  261,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Singam Singam",
+                                                     "id":  "-5gAB84w",
+                                                     "duration_sec":  261,
+                                                     "singers":  "Devi Sri Prasad, Megha",
+                                                     "album":  "Singam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "stole_my_heart_unplugged",
+                      "canonical_title":  "Stole My Heart (Unplugged)",
+                      "approx_duration_sec":  139,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Stole My Heart (Unplugged)",
+                                                     "id":  "lKzHPyfD",
+                                                     "duration_sec":  139,
+                                                     "singers":  "Devi Sri Prasad, Shaan",
+                                                     "album":  "Singam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Stole My Heart (D-Plugged)",
+                                                      "id":  "L3ln7vGo",
+                                                      "duration_sec":  139,
+                                                      "singers":  "Devi Sri Prasad, Shaan",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "simham_theme",
+                      "canonical_title":  "Simham - Theme",
+                      "approx_duration_sec":  273,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Simham - Theme",
+                                                      "id":  "ZUkIAi_K",
+                                                      "duration_sec":  273,
+                                                      "singers":  "Devi Sri Prasad",
+                                                      "album":  "Yamudu"
+                                                  }
+                                   }
+                  }
+              ]
+}

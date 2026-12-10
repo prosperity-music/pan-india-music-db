@@ -1,0 +1,75 @@
+﻿{
+    "movie":  "Kingdom",
+    "movie_slug":  "kingdom",
+    "year":  2025,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "idhayam_ulle_vaa",
+                      "canonical_title":  "Idhayam Ulle Vaa",
+                      "approx_duration_sec":  220,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Idhayam Ulle Vaa",
+                                                     "id":  "GHHgFviV",
+                                                     "duration_sec":  220,
+                                                     "singers":  "Anirudh Ravichander, Anumita Nadesan",
+                                                     "album":  "Kingdom - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hridayam Lopala",
+                                                      "id":  "OfKBfeNZ",
+                                                      "duration_sec":  220,
+                                                      "singers":  "Anirudh Ravichander, Anumita Nadesan",
+                                                      "album":  "Kingdom"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thadaiyara",
+                      "canonical_title":  "Thadaiyara",
+                      "approx_duration_sec":  305,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thadaiyara",
+                                                     "id":  "h6r4m9NY",
+                                                     "duration_sec":  305,
+                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao",
+                                                     "album":  "Kingdom - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ragile Ragile",
+                                                      "id":  "2OZIjXMD",
+                                                      "duration_sec":  303,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Kingdom"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "annaa_nu_naaney",
+                      "canonical_title":  "Annaa\u0027 Nu Naaney",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Annaa\u0027 Nu Naaney",
+                                                     "id":  "H07mIcw_",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Anirudh Ravichander, Sanjith Hegde",
+                                                     "album":  "Kingdom - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Anna Antene",
+                                                      "id":  "rKWblOE8",
+                                                      "duration_sec":  256,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Kingdom"
+                                                  }
+                                   }
+                  }
+              ]
+}

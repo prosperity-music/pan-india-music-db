@@ -1,0 +1,147 @@
+﻿{
+    "movie":  "Beast",
+    "movie_slug":  "beast",
+    "year":  2022,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "tamil",
+                      "hindi",
+                      "telugu",
+                      "kannada"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "arabic_kuthu_halamithi_habibo",
+                      "canonical_title":  "Arabic Kuthu - Halamithi Habibo",
+                      "approx_duration_sec":  279,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Arabic Kuthu - Halamithi Habibo",
+                                                     "id":  "AgeRwxTb",
+                                                     "duration_sec":  279,
+                                                     "singers":  "Anirudh Ravichander, Jonita Gandhi",
+                                                     "album":  "Beast"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Halamithi Habibo",
+                                                     "id":  "NfzuKBrb",
+                                                     "duration_sec":  279,
+                                                     "singers":  "Anirudh Ravichander, Jonita Gandhi",
+                                                     "album":  "Beast"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Halamithi Habibo",
+                                                      "id":  "klQtth9Y",
+                                                      "duration_sec":  279,
+                                                      "singers":  "Anirudh Ravichander, Jonita Gandhi",
+                                                      "album":  "Beast"
+                                                  },
+                                       "kannada":  {
+                                                       "title":  "Halamithi Habibo",
+                                                       "id":  "F8CKdzxW",
+                                                       "duration_sec":  281,
+                                                       "singers":  "Dinker kalvala, Jonita Gandhi, Varadaraj Chikkaballapura",
+                                                       "album":  "Beast"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "jolly_o_gymkhana",
+                      "canonical_title":  "Jolly O Gymkhana",
+                      "approx_duration_sec":  208,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Jolly O Gymkhana",
+                                                     "id":  "ff4XynKo",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Vijay, Anirudh Ravichander",
+                                                     "album":  "Beast"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Jollyo Gymkhana",
+                                                     "id":  "ouTxBBZQ",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Nakash Aziz, Anirudh Ravichander",
+                                                     "album":  "Beast"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Jollyo Gymkhana",
+                                                      "id":  "NCcqmV3J",
+                                                      "duration_sec":  208,
+                                                      "singers":  "Nakash Aziz, Anirudh Ravichander",
+                                                      "album":  "Beast"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "beast_mode",
+                      "canonical_title":  "Beast Mode",
+                      "approx_duration_sec":  220,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Beast Mode",
+                                                     "id":  "qh5Ntdtc",
+                                                     "duration_sec":  220,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Beast"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Beast Mode",
+                                                     "id":  "E8RH_SgE",
+                                                     "duration_sec":  220,
+                                                     "singers":  "Anirudh Ravichander, Sreerama Chandra",
+                                                     "album":  "Beast"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Beast Mode",
+                                                      "id":  "DdaVkFDX",
+                                                      "duration_sec":  220,
+                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra",
+                                                      "album":  "Beast"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "beast_announcement_theme",
+                      "canonical_title":  "Beast Announcement Theme",
+                      "approx_duration_sec":  62,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Beast Announcement Theme",
+                                                     "id":  "LNofJIAW",
+                                                     "duration_sec":  62,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Beast"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "pooja_hegde_announcement_theme",
+                      "canonical_title":  "Pooja Hegde Announcement Theme",
+                      "approx_duration_sec":  56,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pooja Hegde Announcement Theme",
+                                                     "id":  "mFE8kKUa",
+                                                     "duration_sec":  56,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Beast"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jollyo_gymkhana",
+                      "canonical_title":  "Jollyo Gymkhana",
+                      "approx_duration_sec":  194,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Jollyo Gymkhana",
+                                                       "id":  "jizqWKPH",
+                                                       "duration_sec":  194,
+                                                       "singers":  "Nakash Aziz, Varadaraj Chikkaballapura",
+                                                       "album":  "Beast"
+                                                   }
+                                   }
+                  }
+              ]
+}

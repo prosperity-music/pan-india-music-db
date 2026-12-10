@@ -1,0 +1,125 @@
+﻿{
+    "movie":  "Pathaan",
+    "movie_slug":  "pathaan",
+    "year":  2023,
+    "music_director":  "Vishal–Shekhar",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "besharam_rang",
+                      "canonical_title":  "Besharam Rang",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Besharam Rang",
+                                                     "id":  "Yv-9NmYK",
+                                                     "duration_sec":  258,
+                                                     "singers":  "Vishal \u0026 Shekhar, Shilpa Rao, Caralisa Monteiro, Vishal Dadlani, Shekhar Ravjiani, Kumaar",
+                                                     "album":  "Pathaan"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Azhaiyaa Mazhai",
+                                                     "id":  "LevFE4ct",
+                                                     "duration_sec":  258,
+                                                     "singers":  "Vishal \u0026 Shekhar, Shilpa Rao, Caralisa Monteiro, Vishal Dadlani, Shekhar Ravjiani, Madhan Karky",
+                                                     "album":  "Pathaan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Naa Nijam Rangu",
+                                                      "id":  "saKhuN_s",
+                                                      "duration_sec":  258,
+                                                      "singers":  "Vishal \u0026 Shekhar, Shilpa Rao, Caralisa Monteiro, Vishal Dadlani, Shekhar Ravjiani, Chaitanya Prasad",
+                                                      "album":  "Pathaan - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jhoome_jo_pathaan",
+                      "canonical_title":  "Jhoome Jo Pathaan",
+                      "approx_duration_sec":  208,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jhoome Jo Pathaan",
+                                                     "id":  "NCUGpKOW",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Vishal \u0026 Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani, Shekhar Ravjiani, Kumaar",
+                                                     "album":  "Pathaan"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Zoom Boom Doom Pathaan",
+                                                     "id":  "3dCiW92C",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Vishal \u0026 Shekhar, Haricharan Seshadri, Sunitha Sarathy, Madhan Karky",
+                                                     "album":  "Pathaan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kummese Pathaan",
+                                                      "id":  "u22zuqjk",
+                                                      "duration_sec":  208,
+                                                      "singers":  "Vishal \u0026 Shekhar, Haricharan Seshadri, Sunitha Sarathy, Chaitanya Prasad",
+                                                      "album":  "Pathaan - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "pathaan_s_theme",
+                      "canonical_title":  "Pathaan’s Theme",
+                      "approx_duration_sec":  157,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Pathaan’s Theme",
+                                                     "id":  "EIdYxJXT",
+                                                     "duration_sec":  157,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Magdalena Supel, Kit Bee",
+                                                     "album":  "Pathaan"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Pathaan’s Theme",
+                                                     "id":  "29Z3bS-e",
+                                                     "duration_sec":  157,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Magdalena Supel, Kit Bee",
+                                                     "album":  "Pathaan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Pathaan’s Theme",
+                                                      "id":  "kJe8fOeW",
+                                                      "duration_sec":  157,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara, Magdalena Supel, Kit Bee",
+                                                      "album":  "Pathaan - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jim_s_theme",
+                      "canonical_title":  "Jim’s Theme",
+                      "approx_duration_sec":  71,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jim’s Theme",
+                                                     "id":  "EuQ2PQJi",
+                                                     "duration_sec":  71,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Maanya Narang, Riya Duggal",
+                                                     "album":  "Pathaan"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Jim’s Theme",
+                                                     "id":  "Qe5eefIv",
+                                                     "duration_sec":  71,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Maanya Narang, Riya Duggal",
+                                                     "album":  "Pathaan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Jim’s Theme",
+                                                      "id":  "kR2iLI4c",
+                                                      "duration_sec":  71,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara, Maanya Narang, Riya Duggal",
+                                                      "album":  "Pathaan - Telugu"
+                                                  }
+                                   }
+                  }
+              ]
+}

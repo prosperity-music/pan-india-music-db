@@ -1,0 +1,191 @@
+﻿{
+    "movie":  "Peddi",
+    "movie_slug":  "peddi",
+    "year":  2026,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu",
+                      "standalone singles"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "chikiri_chikiri",
+                      "canonical_title":  "Chikiri Chikiri",
+                      "approx_duration_sec":  273,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chikiri Chikiri",
+                                                     "id":  "q1M5ybVG",
+                                                     "duration_sec":  273,
+                                                     "singers":  "Raqueeb Alam, A.R. Rahman, Mohit Chauhan",
+                                                     "album":  "Peddi - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Chikiri Chikiri",
+                                                       "id":  "y9SaC33B",
+                                                       "duration_sec":  273,
+                                                       "singers":  "Varadaraj Chikkaballapura, A.R. Rahman, Sanjith Hegde",
+                                                       "album":  "Peddi - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Chikiri Chikiri",
+                                                         "id":  "NpNycVDE",
+                                                         "duration_sec":  273,
+                                                         "singers":  "Siju Thuravoor, A.R. Rahman, Benny Dayal",
+                                                         "album":  "Peddi - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Chikiri Chikiri",
+                                                     "id":  "2DV1DlXw",
+                                                     "duration_sec":  273,
+                                                     "singers":  "Vivek, A.R. Rahman, A.R. Ameen",
+                                                     "album":  "Peddi - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chikiri Chikiri",
+                                                      "id":  "TBUTIsY-",
+                                                      "duration_sec":  273,
+                                                      "singers":  "Balaji, A.R. Rahman, Mohit Chauhan",
+                                                      "album":  "Peddi - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "rai_rai_raa_raa",
+                      "canonical_title":  "Rai Rai Raa Raa",
+                      "approx_duration_sec":  266,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Rai Rai Raa Raa",
+                                                     "id":  "KWTmeBgF",
+                                                     "duration_sec":  266,
+                                                     "singers":  "Raqueeb Alam, A.R. Rahman, Nakash Aziz",
+                                                     "album":  "Peddi - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Hoy Hoy Veeraa",
+                                                       "id":  "URhlLwTa",
+                                                       "duration_sec":  266,
+                                                       "singers":  "Varadaraj Chikkaballapura, A.R. Rahman, Haricharan",
+                                                       "album":  "Peddi - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Vaa Vaa Veeraa",
+                                                         "id":  "YX6liiq4",
+                                                         "duration_sec":  266,
+                                                         "singers":  "Siju Thuravoor, A.R. Rahman, Jithin Raj",
+                                                         "album":  "Peddi - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Rai Rai Raa Raa",
+                                                     "id":  "qaHeKI0-",
+                                                     "duration_sec":  266,
+                                                     "singers":  "Vivek, A.R. Rahman, Yugendran Vasudevan",
+                                                     "album":  "Peddi - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Rai Rai Raa Raa",
+                                                      "id":  "j0Og6K6l",
+                                                      "duration_sec":  266,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman",
+                                                      "album":  "Peddi - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "hellallallo",
+                      "canonical_title":  "Hellallallo",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hellallallo",
+                                                     "id":  "KOzmEwUA",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Raqueeb Alam, A.R. Rahman, Heer",
+                                                     "album":  "Peddi - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Hellallallo",
+                                                       "id":  "tiB9U8_D",
+                                                       "duration_sec":  228,
+                                                       "singers":  "Varadaraj Chikkaballapura, A.R. Rahman, Rakshita Suresh",
+                                                       "album":  "Peddi - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Hellallallo",
+                                                         "id":  "sWBcOOAa",
+                                                         "duration_sec":  228,
+                                                         "singers":  "Siju Thuravoor, A.R. Rahman, Amritha Suresh",
+                                                         "album":  "Peddi - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Hellallallo",
+                                                     "id":  "wv-4H8j9",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Kavinger Snekan, A.R. Rahman, Andrea Jeremiah, Rakshita Suresh",
+                                                     "album":  "Peddi - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hellallallo",
+                                                      "id":  "FTNNs18W",
+                                                      "duration_sec":  228,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Rakshita Suresh",
+                                                      "album":  "Peddi - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "massa_massa",
+                      "canonical_title":  "Massa Massa",
+                      "approx_duration_sec":  222,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Massa Massa",
+                                                     "id":  "OPhFcnTV",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Raqueeb Alam, A.R. Rahman, Nitesh Aher",
+                                                     "album":  "Peddi - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Massa Massa",
+                                                       "id":  "OZuJkGY7",
+                                                       "duration_sec":  222,
+                                                       "singers":  "Varadaraj Chikkaballapura, A.R. Rahman, Sarath Santosh",
+                                                       "album":  "Peddi - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Massa Massa",
+                                                         "id":  "gNhKGqJ-",
+                                                         "duration_sec":  222,
+                                                         "singers":  "Siju Thuravoor, A.R. Rahman, Bharat K Rajesh",
+                                                         "album":  "Peddi - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Massa Massa",
+                                                     "id":  "eiNEyCAY",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Vivek, A.R. Rahman, Adithya RK",
+                                                     "album":  "Peddi - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Massa Massa",
+                                                      "id":  "3vLQEgwe",
+                                                      "duration_sec":  222,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Vishal Mishra",
+                                                      "album":  "Peddi - Telugu"
+                                                  },
+                                       "standalone singles":  {
+                                                                  "title":  "Village Rocker (From \"Peddi\")",
+                                                                  "id":  "zhyhpIs7",
+                                                                  "duration_sec":  222,
+                                                                  "singers":  "A.R. Rahman, Nitesh Aher",
+                                                                  "album":  "Village Rocker (From \"Peddi\")"
+                                                              }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,533 @@
+﻿{
+    "movie":  "Radhe Shyam",
+    "movie_slug":  "radhe_shyam",
+    "year":  2022,
+    "music_director":  "Justin Prabhakaran / Mithoon",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "aashiqui_aa_gayi",
+                      "canonical_title":  "Aashiqui Aa Gayi",
+                      "approx_duration_sec":  260,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aashiqui Aa Gayi",
+                                                     "id":  "GBZf-j28",
+                                                     "duration_sec":  260,
+                                                     "singers":  "Arijit Singh, Mithoon",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "soch_liya",
+                      "canonical_title":  "Soch Liya",
+                      "approx_duration_sec":  283,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Soch Liya",
+                                                     "id":  "_DVslGXL",
+                                                     "duration_sec":  283,
+                                                     "singers":  "Arijit Singh, Mithoon, Manoj Muntashir",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "udd_jaa_parindey",
+                      "canonical_title":  "Udd Jaa Parindey",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Udd Jaa Parindey",
+                                                     "id":  "o5TA4Mt8",
+                                                     "duration_sec":  258,
+                                                     "singers":  "Jubin Nautiyal, Mithoon",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jaan_hai_meri",
+                      "canonical_title":  "Jaan Hai Meri",
+                      "approx_duration_sec":  274,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jaan Hai Meri",
+                                                     "id":  "rHwMs0Zw",
+                                                     "duration_sec":  274,
+                                                     "singers":  "Armaan Malik, Amaal Mallik, Rashmi-Virag",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "main_ishq_mein_hoon",
+                      "canonical_title":  "Main Ishq Mein Hoon",
+                      "approx_duration_sec":  365,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Main Ishq Mein Hoon",
+                                                     "id":  "7mBcjuBE",
+                                                     "duration_sec":  365,
+                                                     "singers":  "Manan Bhardwaj, Harjot Kaur, Kumaar",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "shooting_stars",
+                      "canonical_title":  "Shooting Stars",
+                      "approx_duration_sec":  53,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Shooting Stars",
+                                                     "id":  "OOCrXT2d",
+                                                     "duration_sec":  53,
+                                                     "singers":  "Mithoon",
+                                                     "album":  "Radhe Shyam"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Sei Un Angelo",
+                                                       "id":  "Coh9CXy6",
+                                                       "duration_sec":  54,
+                                                       "singers":  "Justin Prabhakaran",
+                                                       "album":  "Radhe Shyam"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Sei Un Angelo",
+                                                         "id":  "2k0IatuN",
+                                                         "duration_sec":  54,
+                                                         "singers":  "Justin Prabhakaran",
+                                                         "album":  "Radhe Shyam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Sei Un Angelo",
+                                                     "id":  "D1j2yJ44",
+                                                     "duration_sec":  54,
+                                                     "singers":  "Justin Prabhakaran",
+                                                     "album":  "Radhe Shyam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Sei Un Angelo",
+                                                      "id":  "hKZaVCY6",
+                                                      "duration_sec":  54,
+                                                      "singers":  "Justin Prabhakaran",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "labon_pe_naam",
+                      "canonical_title":  "Labon Pe Naam",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Labon Pe Naam",
+                                                     "id":  "ah4rGLoz",
+                                                     "duration_sec":  258,
+                                                     "singers":  "Armaan Malik, Amaal Mallik, Rashmi-Virag",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "ye_ishq_na_ho",
+                      "canonical_title":  "Ye Ishq Na Ho",
+                      "approx_duration_sec":  321,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ye Ishq Na Ho",
+                                                     "id":  "ARUodD3q",
+                                                     "duration_sec":  321,
+                                                     "singers":  "Manan Bhardwaj, Harjot Kaur, Kumaar",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jaan_hai_meri_lofi",
+                      "canonical_title":  "Jaan Hai Meri (Lofi)",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jaan Hai Meri (Lofi)",
+                                                     "id":  "aF9ZboNz",
+                                                     "duration_sec":  202,
+                                                     "singers":  "Armaan Malik, Amaal Mallik, Rashmi-Virag",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "main_ishq_mein_hoon_reprise",
+                      "canonical_title":  "Main Ishq Mein Hoon (Reprise)",
+                      "approx_duration_sec":  223,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Main Ishq Mein Hoon (Reprise)",
+                                                     "id":  "C8rqEb6Z",
+                                                     "duration_sec":  223,
+                                                     "singers":  "Manan Bhardwaj",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "soch_liya_the_composer_s_draft",
+                      "canonical_title":  "Soch Liya (The Composer\u0027s Draft)",
+                      "approx_duration_sec":  192,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Soch Liya (The Composer\u0027s Draft)",
+                                                     "id":  "OPFtOx0O",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Mithoon, Manoj Muntashir",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sanchari",
+                      "canonical_title":  "Sanchari",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sanchari",
+                                                       "id":  "Ifnlwhhv",
+                                                       "duration_sec":  268,
+                                                       "singers":  "Sathyaprakash D",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "naguvantha_thaareye",
+                      "canonical_title":  "Naguvantha Thaareye",
+                      "approx_duration_sec":  294,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Naguvantha Thaareye",
+                                                       "id":  "jkOaP0S-",
+                                                       "duration_sec":  294,
+                                                       "singers":  "Sooraj Santhosh",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "ee_reethile",
+                      "canonical_title":  "Ee Reethile",
+                      "approx_duration_sec":  232,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Ee Reethile",
+                                                       "id":  "xVVFVV_V",
+                                                       "duration_sec":  232,
+                                                       "singers":  "Nihal Sadiq, Harini Ivaturi",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "ninnalle",
+                      "canonical_title":  "Ninnalle",
+                      "approx_duration_sec":  239,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Ninnalle",
+                                                       "id":  "8s59ahh1",
+                                                       "duration_sec":  239,
+                                                       "singers":  "Anurag Kulkarni, Shweta Pandit",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "krishna_krishna",
+                      "canonical_title":  "Krishna Krishna",
+                      "approx_duration_sec":  107,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Krishna Krishna",
+                                                       "id":  "dCUrUumn",
+                                                       "duration_sec":  107,
+                                                       "singers":  "Sathya Yamini",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "sundhara_vadhana",
+                      "canonical_title":  "Sundhara Vadhana",
+                      "approx_duration_sec":  73,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sundhara Vadhana",
+                                                       "id":  "XQPHHnqJ",
+                                                       "duration_sec":  73,
+                                                       "singers":  "Aishwarya Ravichandran",
+                                                       "album":  "Radhe Shyam"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "swapnadoorame",
+                      "canonical_title":  "Swapnadoorame",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Swapnadoorame",
+                                                         "id":  "lLJQIqJf",
+                                                         "duration_sec":  268,
+                                                         "singers":  "Sathyaprakash D",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "malarodu_saayame",
+                      "canonical_title":  "Malarodu Saayame",
+                      "approx_duration_sec":  294,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Malarodu Saayame",
+                                                         "id":  "_ONd9SSF",
+                                                         "duration_sec":  294,
+                                                         "singers":  "Sooraj Santhosh",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "kaanaakkare",
+                      "canonical_title":  "Kaanaakkare",
+                      "approx_duration_sec":  233,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Kaanaakkare",
+                                                         "id":  "HB0F68rH",
+                                                         "duration_sec":  233,
+                                                         "singers":  "Nihal Sadiq, Harini Ivaturi",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "ninnaale",
+                      "canonical_title":  "Ninnaale",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Ninnaale",
+                                                         "id":  "J75vo4Q_",
+                                                         "duration_sec":  240,
+                                                         "singers":  "Anurag Kulkarni, Shweta Pandit",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "krishna_krishna_2",
+                      "canonical_title":  "Krishna Krishna",
+                      "approx_duration_sec":  107,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Krishna Krishna",
+                                                         "id":  "pq4bv4Fu",
+                                                         "duration_sec":  107,
+                                                         "singers":  "Sathya Yamini",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "sundhara_vadhana_2",
+                      "canonical_title":  "Sundhara Vadhana",
+                      "approx_duration_sec":  73,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Sundhara Vadhana",
+                                                         "id":  "kenBkhBj",
+                                                         "duration_sec":  73,
+                                                         "singers":  "Aishwarya Ravichandran",
+                                                         "album":  "Radhe Shyam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "raegaigal",
+                      "canonical_title":  "Raegaigal",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Raegaigal",
+                                                     "id":  "yn15BFad",
+                                                     "duration_sec":  268,
+                                                     "singers":  "Sathyaprakash D",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "thiraiyoadu_thoorigai",
+                      "canonical_title":  "Thiraiyoadu Thoorigai",
+                      "approx_duration_sec":  294,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thiraiyoadu Thoorigai",
+                                                     "id":  "FzvwX9A-",
+                                                     "duration_sec":  294,
+                                                     "singers":  "Sid Sriram",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "aagoozhilae",
+                      "canonical_title":  "Aagoozhilae",
+                      "approx_duration_sec":  233,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Aagoozhilae",
+                                                     "id":  "PVVTBc1q",
+                                                     "duration_sec":  233,
+                                                     "singers":  "Yuvan Shankar Raja, Harini Ivaturi",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "unnaalae",
+                      "canonical_title":  "Unnaalae",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Unnaalae",
+                                                     "id":  "_yzeq_H-",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Anurag Kulkarni, Shreya Ghoshal",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "krishna_krishna_3",
+                      "canonical_title":  "Krishna Krishna",
+                      "approx_duration_sec":  107,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Krishna Krishna",
+                                                     "id":  "pvYs-kSZ",
+                                                     "duration_sec":  107,
+                                                     "singers":  "Sathya Yamini",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sundhara_vadhana_3",
+                      "canonical_title":  "Sundhara Vadhana",
+                      "approx_duration_sec":  73,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sundhara Vadhana",
+                                                     "id":  "9eIEKrzI",
+                                                     "duration_sec":  73,
+                                                     "singers":  "Aishwarya Ravichandran",
+                                                     "album":  "Radhe Shyam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sanchari_2",
+                      "canonical_title":  "Sanchari",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sanchari",
+                                                      "id":  "3yasdyqm",
+                                                      "duration_sec":  268,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "nagumomu_thaarale",
+                      "canonical_title":  "Nagumomu Thaarale",
+                      "approx_duration_sec":  294,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Nagumomu Thaarale",
+                                                      "id":  "0ZAIvPgi",
+                                                      "duration_sec":  294,
+                                                      "singers":  "Sid Sriram",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ee_raathale",
+                      "canonical_title":  "Ee Raathale",
+                      "approx_duration_sec":  232,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ee Raathale",
+                                                      "id":  "-2OC0xJ3",
+                                                      "duration_sec":  232,
+                                                      "singers":  "Yuvan Shankar Raja, Harini Ivaturi",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ninnele",
+                      "canonical_title":  "Ninnele",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ninnele",
+                                                      "id":  "gWpEomB-",
+                                                      "duration_sec":  240,
+                                                      "singers":  "Anurag Kulkarni, Shreya Ghoshal",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "krishna_krishna_4",
+                      "canonical_title":  "Krishna Krishna",
+                      "approx_duration_sec":  107,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Krishna Krishna",
+                                                      "id":  "6_TlxWIE",
+                                                      "duration_sec":  107,
+                                                      "singers":  "Sathya Yamini",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sundhara_vadhana_4",
+                      "canonical_title":  "Sundhara Vadhana",
+                      "approx_duration_sec":  73,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sundhara Vadhana",
+                                                      "id":  "Oz70Dbja",
+                                                      "duration_sec":  73,
+                                                      "singers":  "Aishwarya Ravichandran",
+                                                      "album":  "Radhe Shyam"
+                                                  }
+                                   }
+                  }
+              ]
+}

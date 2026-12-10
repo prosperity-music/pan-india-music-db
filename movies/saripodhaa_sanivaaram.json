@@ -1,0 +1,519 @@
+﻿{
+    "movie":  "Saripodhaa Sanivaaram",
+    "movie_slug":  "saripodhaa_sanivaaram",
+    "year":  2024,
+    "music_director":  "Jakes Bejoy",
+    "languages":  [
+                      "telugu",
+                      "tamil",
+                      "hindi",
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "garam_garam",
+                      "canonical_title":  "Garam Garam",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Garam Garam",
+                                                      "id":  "X2hhi-iY",
+                                                      "duration_sec":  252,
+                                                      "singers":  "Jakes Bejoy, Vishal Dadlani, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Garam Garam",
+                                                     "id":  "vH-XFMOU",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Jakes Bejoy, Sivam",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Garam Garam",
+                                                     "id":  "hej3Ia6_",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Jakes Bejoy, Siddhant Kaushal, Vivek Hariharan",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Garam Garam",
+                                                       "id":  "k5YCA9lk",
+                                                       "duration_sec":  252,
+                                                       "singers":  "Jakes Bejoy, Sivam",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Garam Garam",
+                                                         "id":  "bFzoM_t3",
+                                                         "duration_sec":  252,
+                                                         "singers":  "Jakes Bejoy, Anand Sreeraj",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "ullaasam",
+                      "canonical_title":  "Ullaasam",
+                      "approx_duration_sec":  282,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ullaasam",
+                                                      "id":  "KIs6BK-b",
+                                                      "duration_sec":  282,
+                                                      "singers":  "Jakes Bejoy, Sanjith Hegde, Krishna Lasya Muthyala, Sanare",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Ullaasam",
+                                                     "id":  "r1tXl0mx",
+                                                     "duration_sec":  284,
+                                                     "singers":  "Jakes Bejoy, Sanjith Hegde, Krishna Lasya Muthyala",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Maayane",
+                                                     "id":  "hhN0CeBE",
+                                                     "duration_sec":  284,
+                                                     "singers":  "Jakes Bejoy, Sanjith Hegde, Krishna Lasya Muthyala",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ullaasam",
+                                                       "id":  "ApBEa6BV",
+                                                       "duration_sec":  284,
+                                                       "singers":  "Jakes Bejoy, Sanjith Hegde, Krishna Lasya Muthyala",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ullaasam",
+                                                         "id":  "Y8aQ_SIR",
+                                                         "duration_sec":  284,
+                                                         "singers":  "Jakes Bejoy, Devanand SP, Sruthy Sivadas",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "sa_ri_ma_pa",
+                      "canonical_title":  "Sa Ri Ma Pa",
+                      "approx_duration_sec":  278,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sa Ri Ma Pa",
+                                                      "id":  "gIQgAwLc",
+                                                      "duration_sec":  278,
+                                                      "singers":  "Jakes Bejoy, Karthik",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Sa Ri Ma Pa",
+                                                     "id":  "bDx6UCvi",
+                                                     "duration_sec":  278,
+                                                     "singers":  "Jakes Bejoy, P V N S Rohit",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Sa Ri Ma Pa",
+                                                     "id":  "qvsn19mM",
+                                                     "duration_sec":  278,
+                                                     "singers":  "Jakes Bejoy, Siddhant Kaushal, P V N S Rohit",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Sa Ri Ma Pa",
+                                                       "id":  "HHx96eiu",
+                                                       "duration_sec":  278,
+                                                       "singers":  "Jakes Bejoy, P V N S Rohit",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Sa Ri Ma Pa",
+                                                         "id":  "RRJVLrJL",
+                                                         "duration_sec":  278,
+                                                         "singers":  "Jakes Bejoy, Najim Arshad",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "laalijo_raagam",
+                      "canonical_title":  "Laalijo Raagam",
+                      "approx_duration_sec":  261,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Laalijo Raagam",
+                                                      "id":  "et5_hdiF",
+                                                      "duration_sec":  261,
+                                                      "singers":  "Jakes Bejoy, Madhura Dhara Talluri, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Aariro",
+                                                     "id":  "CnMzbN2-",
+                                                     "duration_sec":  261,
+                                                     "singers":  "Jakes Bejoy, Madhura Dhara Talluri",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Kyun Duaein Maangni",
+                                                     "id":  "vKxxdCWq",
+                                                     "duration_sec":  261,
+                                                     "singers":  "Jakes Bejoy, Siddhant Kaushal, Madhura Dhara Talluri",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Laali Jo Laali",
+                                                       "id":  "P_O304Qv",
+                                                       "duration_sec":  261,
+                                                       "singers":  "Jakes Bejoy, Madhura Dhara Talluri",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Vaarilam Raagam",
+                                                         "id":  "YfWwBgA2",
+                                                         "duration_sec":  261,
+                                                         "singers":  "Jakes Bejoy, Madhura Dhara Talluri",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "malupero",
+                      "canonical_title":  "Malupero",
+                      "approx_duration_sec":  292,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Malupero",
+                                                      "id":  "DbYir0Yn",
+                                                      "duration_sec":  292,
+                                                      "singers":  "Jakes Bejoy, P V N S Rohit",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Oru Manam",
+                                                     "id":  "OVNxWsAX",
+                                                     "duration_sec":  292,
+                                                     "singers":  "Jakes Bejoy, Anirudh Suswaram",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Kisko Pata",
+                                                     "id":  "3DtDqcgk",
+                                                     "duration_sec":  292,
+                                                     "singers":  "Jakes Bejoy, Siddhant Kaushal, Anirudh Suswaram",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Hombelaku",
+                                                       "id":  "rK8sCpqC",
+                                                       "duration_sec":  292,
+                                                       "singers":  "Jakes Bejoy, Anirudh Suswaram",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Iravukal",
+                                                         "id":  "e2ONScBD",
+                                                         "duration_sec":  292,
+                                                         "singers":  "Jakes Bejoy, Akhil J. Chand",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "veta_vinodham",
+                      "canonical_title":  "Veta Vinodham",
+                      "approx_duration_sec":  170,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Veta Vinodham",
+                                                      "id":  "OPoBlagg",
+                                                      "duration_sec":  170,
+                                                      "singers":  "Jakes Bejoy, Deepak Blue, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Puli Da",
+                                                     "id":  "2wiGkwhL",
+                                                     "duration_sec":  169,
+                                                     "singers":  "Jakes Bejoy, Deepak Blue",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Mrigaya",
+                                                     "id":  "TjeZN6bL",
+                                                     "duration_sec":  169,
+                                                     "singers":  "Jakes Bejoy, Vikram Edke, Deepak Blue",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Huliyo",
+                                                       "id":  "h-K1Y8ox",
+                                                       "duration_sec":  169,
+                                                       "singers":  "Jakes Bejoy, Deepak Blue",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Puli Ya",
+                                                         "id":  "Y0EkFDp1",
+                                                         "duration_sec":  169,
+                                                         "singers":  "Jakes Bejoy, Anand Sreeraj",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dimbhaka",
+                      "canonical_title":  "Dimbhaka",
+                      "approx_duration_sec":  155,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Dimbhaka",
+                                                      "id":  "pgxNu7Wx",
+                                                      "duration_sec":  155,
+                                                      "singers":  "Jakes Bejoy, Saicharan Bhaskaruni, Pranav Chaganty",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Raajaali Da",
+                                                     "id":  "Nd9Xfuyw",
+                                                     "duration_sec":  155,
+                                                     "singers":  "Jakes Bejoy, Deepak Blue",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Lalkaar",
+                                                     "id":  "WXWOjVZD",
+                                                     "duration_sec":  155,
+                                                     "singers":  "Jakes Bejoy, Vikram Edke, Saicharan Bhaskaruni",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Nade Nade",
+                                                       "id":  "4wz515BQ",
+                                                       "duration_sec":  155,
+                                                       "singers":  "Jakes Bejoy, Saicharan Bhaskaruni",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Dimbhaka",
+                                                         "id":  "cs1VMsrY",
+                                                         "duration_sec":  155,
+                                                         "singers":  "Jakes Bejoy, Anand Sreeraj",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "bhaga_bhaga",
+                      "canonical_title":  "Bhaga Bhaga",
+                      "approx_duration_sec":  176,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Bhaga Bhaga",
+                                                      "id":  "Qrw5NLlo",
+                                                      "duration_sec":  176,
+                                                      "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Bhaga Bhaga",
+                                                     "id":  "9xEZwXRD",
+                                                     "duration_sec":  176,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Bhaga Bhaga",
+                                                     "id":  "_J1LhkL7",
+                                                     "duration_sec":  176,
+                                                     "singers":  "Jakes Bejoy, Vikram Edke",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Bhaga Bhaga",
+                                                       "id":  "vGL76Nop",
+                                                       "duration_sec":  176,
+                                                       "singers":  "Jakes Bejoy",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Bhaga Bhaga",
+                                                         "id":  "mlSOOJXw",
+                                                         "duration_sec":  176,
+                                                         "singers":  "Jakes Bejoy",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "samavarthi",
+                      "canonical_title":  "Samavarthi",
+                      "approx_duration_sec":  85,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Samavarthi",
+                                                      "id":  "wEDTldQm",
+                                                      "duration_sec":  85,
+                                                      "singers":  "Jakes Bejoy",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Samavarthi",
+                                                     "id":  "oHjNin4M",
+                                                     "duration_sec":  85,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Samavarthi",
+                                                     "id":  "5LHA2Bc8",
+                                                     "duration_sec":  85,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Samavarthi",
+                                                       "id":  "8BoUHeze",
+                                                       "duration_sec":  85,
+                                                       "singers":  "Jakes Bejoy",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Samavarthi",
+                                                         "id":  "y4Wd8gFp",
+                                                         "duration_sec":  85,
+                                                         "singers":  "Jakes Bejoy",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "unchained",
+                      "canonical_title":  "Unchained",
+                      "approx_duration_sec":  169,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Unchained",
+                                                      "id":  "KO6_bLFx",
+                                                      "duration_sec":  169,
+                                                      "singers":  "Jakes Bejoy",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Unchained",
+                                                     "id":  "eNyXTou6",
+                                                     "duration_sec":  169,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Unchained",
+                                                     "id":  "2u3aanHC",
+                                                     "duration_sec":  169,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Unchained",
+                                                       "id":  "Mo8b_Ywn",
+                                                       "duration_sec":  169,
+                                                       "singers":  "Jakes Bejoy",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Unchained",
+                                                         "id":  "kX721o1J",
+                                                         "duration_sec":  169,
+                                                         "singers":  "Jakes Bejoy",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "not_a_teaser_theme",
+                      "canonical_title":  "Not A Teaser (Theme)",
+                      "approx_duration_sec":  86,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Not A Teaser (Theme)",
+                                                      "id":  "48Qg8cay",
+                                                      "duration_sec":  86,
+                                                      "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Not A Teaser (Theme)",
+                                                     "id":  "Ahillspa",
+                                                     "duration_sec":  86,
+                                                     "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Not A Teaser (Theme)",
+                                                     "id":  "Ad3Drah6",
+                                                     "duration_sec":  86,
+                                                     "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Not A Teaser (Theme)",
+                                                       "id":  "SiCUSE5P",
+                                                       "duration_sec":  86,
+                                                       "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Not A Teaser (Theme)",
+                                                         "id":  "Lx1Qsz0x",
+                                                         "duration_sec":  86,
+                                                         "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "shiva_thandavame",
+                      "canonical_title":  "Shiva Thandavame",
+                      "approx_duration_sec":  192,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Shiva Thandavame",
+                                                      "id":  "ezgj5aaP",
+                                                      "duration_sec":  192,
+                                                      "singers":  "Jakes Bejoy, Sanapati Bharadwaj Patrudu",
+                                                      "album":  "Saripodhaa Sanivaaram"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Shiva Thandavame",
+                                                     "id":  "XVre-rv4",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Jakes Bejoy",
+                                                     "album":  "Surya\u0027s Saturday (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Shiva Thandavame",
+                                                     "id":  "RRT8YNSl",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Jakes Bejoy, Vikram Edke",
+                                                     "album":  "Surya\u0027s Saturday (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Shiva Thandavame",
+                                                       "id":  "XXVYlxaI",
+                                                       "duration_sec":  192,
+                                                       "singers":  "Jakes Bejoy",
+                                                       "album":  "Surya\u0027s Saturday (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Shiva Thandavame",
+                                                         "id":  "JeQtNwWx",
+                                                         "duration_sec":  192,
+                                                         "singers":  "Jakes Bejoy",
+                                                         "album":  "Surya\u0027s Saturday (Malayalam)"
+                                                     }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,117 @@
+﻿{
+    "movie":  "Michael",
+    "movie_slug":  "michael",
+    "year":  2023,
+    "music_director":  "Sam C. S.",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "nee_podhum_enaku",
+                      "canonical_title":  "Nee Podhum Enaku",
+                      "approx_duration_sec":  226,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Nee Podhum Enaku",
+                                                     "id":  "zYTX0KO9",
+                                                     "duration_sec":  226,
+                                                     "singers":  "Pradeep Kumar",
+                                                     "album":  "Michael (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Neevuntey Chaalu",
+                                                      "id":  "x181ewwD",
+                                                      "duration_sec":  228,
+                                                      "singers":  "Sid Sriram",
+                                                      "album":  "Michael (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "michael_theme_song_tamil",
+                      "canonical_title":  "Michael - Theme Song (Tamil)",
+                      "approx_duration_sec":  128,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Michael - Theme Song (Tamil)",
+                                                     "id":  "4D6T28TL",
+                                                     "duration_sec":  128,
+                                                     "singers":  "Sam C.S.",
+                                                     "album":  "Michael (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Michael - Theme Song (Telugu)",
+                                                      "id":  "g5AiTdp8",
+                                                      "duration_sec":  129,
+                                                      "singers":  "Sam C.S.",
+                                                      "album":  "Michael (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "pammare",
+                      "canonical_title":  "Pammare",
+                      "approx_duration_sec":  184,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pammare",
+                                                     "id":  "x6HBWOcH",
+                                                     "duration_sec":  184,
+                                                     "singers":  "Manasi Mm",
+                                                     "album":  "Michael (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Pammare",
+                                                      "id":  "R1eWcamp",
+                                                      "duration_sec":  184,
+                                                      "singers":  "Mangli",
+                                                      "album":  "Michael (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "por_por",
+                      "canonical_title":  "Por Por",
+                      "approx_duration_sec":  144,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Por Por",
+                                                     "id":  "7I3NK0tQ",
+                                                     "duration_sec":  144,
+                                                     "singers":  "Sam C.S.",
+                                                     "album":  "Michael (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Poru Poru",
+                                                      "id":  "naeaK3as",
+                                                      "duration_sec":  144,
+                                                      "singers":  "Sarath Santosh",
+                                                      "album":  "Michael (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "guardian_angel",
+                      "canonical_title":  "Guardian Angel",
+                      "approx_duration_sec":  211,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Guardian Angel",
+                                                     "id":  "4Z20efGD",
+                                                     "duration_sec":  211,
+                                                     "singers":  "Sharanya Gopinath",
+                                                     "album":  "Michael (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Guardian Angel",
+                                                      "id":  "TX-35myV",
+                                                      "duration_sec":  211,
+                                                      "singers":  "Sharanya Gopinath",
+                                                      "album":  "Michael (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,201 @@
+﻿{
+    "movie":  "Pailwaan",
+    "movie_slug":  "pailwaan",
+    "year":  2019,
+    "music_director":  "Arjun Janya",
+    "languages":  [
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "banda_nodu_pailwaan_theme_song",
+                      "canonical_title":  "Banda Nodu Pailwaan - Theme Song",
+                      "approx_duration_sec":  193,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Banda Nodu Pailwaan - Theme Song",
+                                                       "id":  "ZqaaojfD",
+                                                       "duration_sec":  193,
+                                                       "singers":  "Vyasa Raj",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Vanne Vanne Pailwaan - Theme Song",
+                                                         "id":  "z7gqdLMz",
+                                                         "duration_sec":  193,
+                                                         "singers":  "Naveen Madhav",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "kannmaniye",
+                      "canonical_title":  "Kannmaniye",
+                      "approx_duration_sec":  215,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Kannmaniye",
+                                                       "id":  "eaGMGFOY",
+                                                       "duration_sec":  215,
+                                                       "singers":  "Sanjith Hegde",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kanninmaniye",
+                                                         "id":  "VsW_RF9g",
+                                                         "duration_sec":  215,
+                                                         "singers":  "Sanjith Hegde",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "baaro_pailwaan",
+                      "canonical_title":  "Baaro Pailwaan",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Baaro Pailwaan",
+                                                       "id":  "8gOgV4Rf",
+                                                       "duration_sec":  240,
+                                                       "singers":  "Vijay Prakash, Kailash Kher, Chandan Shetty",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Va Va Pailwaan",
+                                                         "id":  "8Xf2Iy9w",
+                                                         "duration_sec":  240,
+                                                         "singers":  "Deepesh, Mc Vicky",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dorassani",
+                      "canonical_title":  "Dorassani",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Dorassani",
+                                                       "id":  "sLwFhM0-",
+                                                       "duration_sec":  258,
+                                                       "singers":  "Vijay Prakash",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ellamalle",
+                                                         "id":  "OIjgRucx",
+                                                         "duration_sec":  258,
+                                                         "singers":  "Sarath Santhosh",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dhruvataare",
+                      "canonical_title":  "Dhruvataare",
+                      "approx_duration_sec":  288,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Dhruvataare",
+                                                       "id":  "7hQMKGXH",
+                                                       "duration_sec":  288,
+                                                       "singers":  "Armaan Malik",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Dhruvataare",
+                                                         "id":  "LfI5yLPt",
+                                                         "duration_sec":  290,
+                                                         "singers":  "Naresh Iyer",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dheerane",
+                      "canonical_title":  "Dheerane",
+                      "approx_duration_sec":  264,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Dheerane",
+                                                       "id":  "WvWxumE0",
+                                                       "duration_sec":  264,
+                                                       "singers":  "Vijay Prakash, Siddharth Basrur",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Veerane",
+                                                         "id":  "i05JMKbK",
+                                                         "duration_sec":  264,
+                                                         "singers":  "Kapil",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "naanu_neenu",
+                      "canonical_title":  "Naanu Neenu",
+                      "approx_duration_sec":  190,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Naanu Neenu",
+                                                       "id":  "5LPZ1vAv",
+                                                       "duration_sec":  190,
+                                                       "singers":  "Naresh Iyer, Sruthy Sasidharan, Rahul Nambiar",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Njanum Neeyum",
+                                                         "id":  "FY8X2YVV",
+                                                         "duration_sec":  192,
+                                                         "singers":  "Jithin, Sruthy Sasidharan, Rahul Nambiar",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "mangalyam_theme",
+                      "canonical_title":  "Mangalyam Theme",
+                      "approx_duration_sec":  137,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Mangalyam Theme",
+                                                       "id":  "ZnWZY-bK",
+                                                       "duration_sec":  137,
+                                                       "singers":  "Arjun Janya",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Mangalyam Theme",
+                                                         "id":  "794QSejx",
+                                                         "duration_sec":  137,
+                                                         "singers":  "Arjun Janya",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "stunt_theme",
+                      "canonical_title":  "Stunt Theme",
+                      "approx_duration_sec":  110,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Stunt Theme",
+                                                       "id":  "-cEyA0Ej",
+                                                       "duration_sec":  110,
+                                                       "singers":  "Arjun Janya",
+                                                       "album":  "Pailwaan"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Stunt Theme",
+                                                         "id":  "Lv62qfxc",
+                                                         "duration_sec":  110,
+                                                         "singers":  "Arjun Janya",
+                                                         "album":  "Pailwaan"
+                                                     }
+                                   }
+                  }
+              ]
+}

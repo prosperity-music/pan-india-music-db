@@ -1,0 +1,95 @@
+﻿{
+    "movie":  "Sarkaru Vaari Paata",
+    "movie_slug":  "sarkaru_vaari_paata",
+    "year":  2022,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "kalaavathi",
+                      "canonical_title":  "Kalaavathi",
+                      "approx_duration_sec":  242,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Kalaavathi",
+                                                      "id":  "ZcpmPz2V",
+                                                      "duration_sec":  242,
+                                                      "singers":  "Sid Sriram",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ma_ma_mahesha",
+                      "canonical_title":  "Ma Ma Mahesha",
+                      "approx_duration_sec":  246,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ma Ma Mahesha",
+                                                      "id":  "i_PjoQhF",
+                                                      "duration_sec":  246,
+                                                      "singers":  "Sri Krishna, Jonita Gandhi",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "penny",
+                      "canonical_title":  "Penny",
+                      "approx_duration_sec":  279,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Penny",
+                                                      "id":  "u7rGTrOQ",
+                                                      "duration_sec":  279,
+                                                      "singers":  "Nakash Aziz",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sarkaru_vaari_paata_title_song",
+                      "canonical_title":  "Sarkaru Vaari Paata-Title Song",
+                      "approx_duration_sec":  156,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sarkaru Vaari Paata-Title Song",
+                                                      "id":  "VZJSQx_B",
+                                                      "duration_sec":  156,
+                                                      "singers":  "Harika Narayan",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sarkaru_vaari_paata_rap_song",
+                      "canonical_title":  "Sarkaru Vaari Paata Rap Song",
+                      "approx_duration_sec":  243,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sarkaru Vaari Paata Rap Song",
+                                                      "id":  "VG6OB6X1",
+                                                      "duration_sec":  243,
+                                                      "singers":  "MaaHaa, Sravana Bhargavi, Sri Soumya Varanasi, Manisha Eerabathini, Sruthi Ranjani, Pratyusha Pallapothu, Harika Narayan",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "murari_vaa",
+                      "canonical_title":  "Murari Vaa",
+                      "approx_duration_sec":  257,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Murari Vaa",
+                                                      "id":  "hG6ES2g-",
+                                                      "duration_sec":  257,
+                                                      "singers":  "Sri Krishna, Sruthi Ranjani, M.L. Gayatri",
+                                                      "album":  "Sarkaru Vaari Paata"
+                                                  }
+                                   }
+                  }
+              ]
+}

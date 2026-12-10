@@ -1,0 +1,168 @@
+﻿{
+    "movie":  "Valimai",
+    "movie_slug":  "valimai",
+    "year":  2022,
+    "music_director":  "Yuvan Shankar Raja",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi",
+                      "kannada"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "naanga_vera_maari",
+                      "canonical_title":  "Naanga Vera Maari",
+                      "approx_duration_sec":  254,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Naanga Vera Maari",
+                                                     "id":  "v3gq0nfr",
+                                                     "duration_sec":  254,
+                                                     "singers":  "Yuvan Shankar Raja, Anurag Kulkarni",
+                                                     "album":  "Valimai"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Naadhi Vere Maata",
+                                                      "id":  "RuiEkbCZ",
+                                                      "duration_sec":  253,
+                                                      "singers":  "Yuvan Shankar Raja, Anurag Kulkarni",
+                                                      "album":  "Valimai (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Dhana Dhani",
+                                                     "id":  "79F7pb3q",
+                                                     "duration_sec":  253,
+                                                     "singers":  "Yuvan Shankar Raja, Anurag Kulkarni",
+                                                     "album":  "Valimai (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Naave Bere Thara",
+                                                       "id":  "MwJ_AwJ8",
+                                                       "duration_sec":  253,
+                                                       "singers":  "Yuvan Shankar Raja, Deepak Blue",
+                                                       "album":  "Valimai (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "mother_song",
+                      "canonical_title":  "Mother Song",
+                      "approx_duration_sec":  241,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Mother Song",
+                                                     "id":  "vkFyIcsl",
+                                                     "duration_sec":  241,
+                                                     "singers":  "Vignesh Shivan, Yuvan Shankar Raja, Sid Sriram",
+                                                     "album":  "Valimai"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Mother Song (Telugu)",
+                                                      "id":  "o2Uqkw-y",
+                                                      "duration_sec":  243,
+                                                      "singers":  "Yuvan Shankar Raja, Pradeep Kumar",
+                                                      "album":  "Valimai (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Mother Song (Hindi)",
+                                                     "id":  "D52W0krR",
+                                                     "duration_sec":  243,
+                                                     "singers":  "Yuvan Shankar Raja, Shaan",
+                                                     "album":  "Valimai (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Mother Song (Kannada)",
+                                                       "id":  "plCwiQpe",
+                                                       "duration_sec":  243,
+                                                       "singers":  "Yuvan Shankar Raja, Sathyaprakash D",
+                                                       "album":  "Valimai (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "enna_kurai",
+                      "canonical_title":  "Enna Kurai",
+                      "approx_duration_sec":  191,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Enna Kurai",
+                                                     "id":  "HDHvCvym",
+                                                     "duration_sec":  191,
+                                                     "singers":  "Thamarai, Yuvan Shankar Raja, Nandini Srikar, Sriram Parthasarathy",
+                                                     "album":  "Valimai"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thalladilladha",
+                                                      "id":  "Q6DY5Zvt",
+                                                      "duration_sec":  191,
+                                                      "singers":  "Yuvan Shankar Raja, Pavithra Chari, Sarath Santosh",
+                                                      "album":  "Valimai (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Dekhi Lahu",
+                                                     "id":  "K3EuzcPC",
+                                                     "duration_sec":  191,
+                                                     "singers":  "Yuvan Shankar Raja, Pavithra Chari, Sarath Santosh",
+                                                     "album":  "Valimai (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Enno Kore Na",
+                                                       "id":  "f6A_6gTP",
+                                                       "duration_sec":  192,
+                                                       "singers":  "Yuvan Shankar Raja, Priya Mali, Sarath Santosh",
+                                                       "album":  "Valimai (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "the_intense_of_fire_theme",
+                      "canonical_title":  "The Intense of Fire (Theme)",
+                      "approx_duration_sec":  163,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "The Intense of Fire (Theme)",
+                                                     "id":  "stK4KwJg",
+                                                     "duration_sec":  163,
+                                                     "singers":  "Arivu, Yuvan Shankar Raja",
+                                                     "album":  "Valimai"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "whistle_theme",
+                      "canonical_title":  "Whistle Theme",
+                      "approx_duration_sec":  91,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Whistle Theme",
+                                                     "id":  "8__VMuVK",
+                                                     "duration_sec":  91,
+                                                     "singers":  "Yuvan Shankar Raja",
+                                                     "album":  "Valimai"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Whistle Theme",
+                                                      "id":  "BHc8JpJz",
+                                                      "duration_sec":  91,
+                                                      "singers":  "Yuvan Shankar Raja",
+                                                      "album":  "Valimai (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Whistle Theme (Hindi)",
+                                                     "id":  "Gk5hzOCL",
+                                                     "duration_sec":  91,
+                                                     "singers":  "Yuvan Shankar Raja",
+                                                     "album":  "Valimai (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Whistle Theme",
+                                                       "id":  "HUBAinPd",
+                                                       "duration_sec":  91,
+                                                       "singers":  "Yuvan Shankar Raja",
+                                                       "album":  "Valimai (Kannada)"
+                                                   }
+                                   }
+                  }
+              ]
+}

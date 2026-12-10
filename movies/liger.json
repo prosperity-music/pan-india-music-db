@@ -1,0 +1,330 @@
+﻿{
+    "movie":  "Liger",
+    "movie_slug":  "liger",
+    "year":  2022,
+    "music_director":  "Sunil Kashyap / Tanishk Bagchi",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "aafat",
+                      "canonical_title":  "Aafat",
+                      "approx_duration_sec":  163,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aafat",
+                                                     "id":  "vzDQgEX0",
+                                                     "duration_sec":  163,
+                                                     "singers":  "Tanishk Bagchi, Rashmi-Virag, Zahrah S Khan",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Aafat (Kannada)",
+                                                       "id":  "uHw1v4yI",
+                                                       "duration_sec":  163,
+                                                       "singers":  "Tanishk Bagchi, Santosh Venky, Divya Ramachandra",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Aafat (Malayalam)",
+                                                         "id":  "3g7FG0oO",
+                                                         "duration_sec":  163,
+                                                         "singers":  "Tanishk Bagchi, Manzoor Ibrahim, Jyotsna Radhakrishnan",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Aafat (Tamil)",
+                                                     "id":  "PIkU5XBA",
+                                                     "duration_sec":  163,
+                                                     "singers":  "Tanishk Bagchi, Deepak Blue, Haripriya",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Aafat (Telugu)",
+                                                      "id":  "kQAHQaP1",
+                                                      "duration_sec":  163,
+                                                      "singers":  "Tanishk Bagchi, Simha, Sravana Bhargavi",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "coka_2_0",
+                      "canonical_title":  "Coka 2.0",
+                      "approx_duration_sec":  166,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Coka 2.0",
+                                                     "id":  "buytUkwe",
+                                                     "duration_sec":  166,
+                                                     "singers":  "Jaani, Lijo George-Dj Chetas, Sukh-E Muzical Doctorz, Lisa Mishra",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Coka 2.0 (Kannada)",
+                                                       "id":  "qenHni37",
+                                                       "duration_sec":  166,
+                                                       "singers":  "Jaani, Lijo George-Dj Chetas, Aniruddha Sastry, Sangeetha Rajeev, Sukh-E Muzical Doctorz",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Coka 2.0 (Malayalam)",
+                                                         "id":  "ddHYaXie",
+                                                         "duration_sec":  166,
+                                                         "singers":  "Jaani, Lijo George-Dj Chetas, Vishnuvardhan, Anila Rajeev, Sukh-E Muzical Doctorz",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Coka 2.0 (Tamil)",
+                                                     "id":  "hFH1J3s1",
+                                                     "duration_sec":  166,
+                                                     "singers":  "Jaani, Lijo George-Dj Chetas, Ram Miriyala, Geetha Madhuri, Sukh-E Muzical Doctorz",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Coka 2.0 (Telugu)",
+                                                      "id":  "x0eGhWZH",
+                                                      "duration_sec":  166,
+                                                      "singers":  "Jaani, Lijo George-Dj Chetas, Ram Miriyala, Geetha Madhuri, Sukh-E Muzical Doctorz",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "mera_banega_tu",
+                      "canonical_title":  "Mera Banega Tu",
+                      "approx_duration_sec":  246,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Mera Banega Tu",
+                                                     "id":  "IUAYQg4n",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Tanishk Bagchi, Kunaal Vermaa, Laqshay Kapoor",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Nannava Neenendu",
+                                                       "id":  "h_8IfFiw",
+                                                       "duration_sec":  246,
+                                                       "singers":  "Santhosh, Sangeetha Ravindranath",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ennil Alinjole",
+                                                         "id":  "ZA8gHbuj",
+                                                         "duration_sec":  246,
+                                                         "singers":  "Tanishk Bagchi, Vidhu Prathap",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "En Vaanathil Vandha",
+                                                     "id":  "sB8pTI-8",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Tanishk Bagchi, Sid Sriram, Vaishnavi Kovvuri",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kalalo Kooda",
+                                                      "id":  "DK808b4x",
+                                                      "duration_sec":  246,
+                                                      "singers":  "Tanishk Bagchi, Sid Sriram, Vaishnavi Kovvuri, Bhaskarbhatla Ravikumar",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "akdi_pakdi",
+                      "canonical_title":  "Akdi Pakdi",
+                      "approx_duration_sec":  230,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Akdi Pakdi",
+                                                     "id":  "5wv_SXxe",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Lijo George, Dj Chetas, Sunil Kashyap, Dev Negi, Pawni Pandey",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Akdi Pakdi (Kannada)",
+                                                       "id":  "3vktO2nP",
+                                                       "duration_sec":  230,
+                                                       "singers":  "Lijo George, Dj Chetas, Sunil Kashyap, Santhosh, Sangeetha Ravindranath",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Akdi Pakdi (Malayalam)",
+                                                         "id":  "IITz2_Xu",
+                                                         "duration_sec":  230,
+                                                         "singers":  "Lijo George, Dj Chetas, Sunil Kashyap, Vishnuvardhan, Syama",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Akdi Pakdi (Tamil)",
+                                                     "id":  "obnWDCQA",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Lijo George, Dj Chetas, Sunil Kashyap, Sagar, Vaishnavi Kovvuri",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Akdi Pakdi (Telugu)",
+                                                      "id":  "F_h-92Dh",
+                                                      "duration_sec":  230,
+                                                      "singers":  "Lijo George, Dj Chetas, Sunil Kashyap, Anurag Kulkarni, Ramya Behara",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "attack",
+                      "canonical_title":  "Attack",
+                      "approx_duration_sec":  189,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Attack",
+                                                     "id":  "SgHLC0vX",
+                                                     "duration_sec":  189,
+                                                     "singers":  "Vikram Montrose, Farhad Bhiwandiwala",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Attack (Kannada)",
+                                                       "id":  "--Ap2mrV",
+                                                       "duration_sec":  189,
+                                                       "singers":  "Vikram Montrose, Vyasa Raj, Varadaraj Chikkaballapura",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Attack (Malayalam)",
+                                                         "id":  "gdmj0ipG",
+                                                         "duration_sec":  189,
+                                                         "singers":  "Vikram Montrose, Sam Shiva, Siju Thuravoor",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Attack (Tamil)",
+                                                     "id":  "pkReQeoG",
+                                                     "duration_sec":  189,
+                                                     "singers":  "Vikram Montrose, Anurag Kulkarni, Sagar",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Attack (Telugu)",
+                                                      "id":  "Av3rNx94",
+                                                      "duration_sec":  189,
+                                                      "singers":  "Vikram Montrose, Anurag Kulkarni, Bhaskarbhatla Ravikumar",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "liger_hunt",
+                      "canonical_title":  "Liger Hunt",
+                      "approx_duration_sec":  180,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Liger Hunt",
+                                                     "id":  "XwAMWESo",
+                                                     "duration_sec":  180,
+                                                     "singers":  "Vikram Montrose, Farhad Bhiwandiwala, Shekhar Astitwa",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Liger Hunt (Kannada)",
+                                                       "id":  "08UiHC98",
+                                                       "duration_sec":  180,
+                                                       "singers":  "Vikram Montrose, Santhosh, Varadaraj Chikkaballapura",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Liger Hunt (Malayalam)",
+                                                         "id":  "ZNMKOQry",
+                                                         "duration_sec":  180,
+                                                         "singers":  "Vikram Montrose, Anwar Sadath, Siju Thuravoor",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Liger Hunt (Tamil)",
+                                                     "id":  "y05F41Cc",
+                                                     "duration_sec":  180,
+                                                     "singers":  "Vikram Montrose, Hemachandra, Sagar",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Liger Hunt (Telugu)",
+                                                      "id":  "JXSF36xD",
+                                                      "duration_sec":  180,
+                                                      "singers":  "Vikram Montrose, Hemachandra, Bhaskarbhatla Ravikumar",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "manchali",
+                      "canonical_title":  "Manchali",
+                      "approx_duration_sec":  149,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Manchali",
+                                                     "id":  "s1i85ubC",
+                                                     "duration_sec":  149,
+                                                     "singers":  "Tanishk Bagchi, Zahrah S Khan, Farhad Bhiwandiwala",
+                                                     "album":  "Liger"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Manchali (Kannada)",
+                                                       "id":  "EPR7Tk1i",
+                                                       "duration_sec":  149,
+                                                       "singers":  "Tanishk Bagchi, Santhosh, Divya Ramachandra",
+                                                       "album":  "Liger (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Manchali (Malayalam)",
+                                                         "id":  "cZQyi4ON",
+                                                         "duration_sec":  149,
+                                                         "singers":  "Tanishk Bagchi, Priya Jerson, Vipin Xavier",
+                                                         "album":  "Liger (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Manchali (Tamil)",
+                                                     "id":  "MwyOBibM",
+                                                     "duration_sec":  149,
+                                                     "singers":  "Tanishk Bagchi, Vaishnavi Kovvuri, Raghuram Dronavajjala",
+                                                     "album":  "Liger (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Manchali (Telugu)",
+                                                      "id":  "DlcRlwls",
+                                                      "duration_sec":  149,
+                                                      "singers":  "Tanishk Bagchi, Shanmukha Priya, Raghuram Dronavajjala",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "waat_laga_denge",
+                      "canonical_title":  "Waat Laga Denge",
+                      "approx_duration_sec":  82,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Waat Laga Denge",
+                                                     "id":  "ba8KQm1m",
+                                                     "duration_sec":  82,
+                                                     "singers":  "Vijay Deverakonda, Puri Jagannadh, Sunil Kashyap, Mark K Robin",
+                                                     "album":  "Liger"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Waat Laga Denge (Telugu)",
+                                                      "id":  "p5zXadBz",
+                                                      "duration_sec":  82,
+                                                      "singers":  "Vijay Deverakonda, Sunil Kashyap, Mark K Robin",
+                                                      "album":  "Liger (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

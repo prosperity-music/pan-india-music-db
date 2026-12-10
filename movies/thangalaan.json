@@ -1,0 +1,225 @@
+﻿{
+    "movie":  "Thangalaan",
+    "movie_slug":  "thangalaan",
+    "year":  2024,
+    "music_director":  "G. V. Prakash Kumar",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "murga_murgi",
+                      "canonical_title":  "Murga Murgi",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Murga Murgi",
+                                                     "id":  "iNrruwU3",
+                                                     "duration_sec":  202,
+                                                     "singers":  "Raqueeb, G.V. Prakash Kumar, Sinduri Vishal",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Nanagu Ninagu",
+                                                       "id":  "ouK18STa",
+                                                       "duration_sec":  202,
+                                                       "singers":  "Varadharaj, G.V. Prakash Kumar, Sinduri Vishal",
+                                                       "album":  "Thangalaan (Original Motion Picture Soundtrack) (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Midukki Midukki",
+                                                         "id":  "z6eJnHEV",
+                                                         "duration_sec":  202,
+                                                         "singers":  "Kaithaparam, G.V. Prakash Kumar, Sinduri Vishal",
+                                                         "album":  "Thangalaan (Original Motion Picture Soundtrack) (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Minikki Minikki",
+                                                     "id":  "bldS5-36",
+                                                     "duration_sec":  202,
+                                                     "singers":  "Uma Devi, G.V. Prakash Kumar, Sinduri Vishal",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Manaki Manaki",
+                                                      "id":  "ckmk6bXZ",
+                                                      "duration_sec":  202,
+                                                      "singers":  "Baskar Bhatla, G.V. Prakash Kumar, Sinduri Vishal",
+                                                      "album":  "Thangalaan (Original Motion Picture Soundtrack) (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thangalaan_war_song",
+                      "canonical_title":  "Thangalaan (War Song)",
+                      "approx_duration_sec":  179,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Thangalaan (War Song)",
+                                                     "id":  "8J24jAl4",
+                                                     "duration_sec":  179,
+                                                     "singers":  "Raqueeb Alam, G.V. Prakash Kumar, Faisal Razi, Anand Sreeraj",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Thangalaan (War Song)",
+                                                       "id":  "Gq1isCui",
+                                                       "duration_sec":  179,
+                                                       "singers":  "Varadharaj Chikkaballapura, G.V. Prakash Kumar, Sarath Santosh",
+                                                       "album":  "Thangalaan (Original Motion Picture Soundtrack) (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Thangalaan (War Song)",
+                                                         "id":  "qelZwJL_",
+                                                         "duration_sec":  179,
+                                                         "singers":  "Rafeeq Ahamed, G.V. Prakash Kumar, Sudheesh Sasikumar, Anand Sreeraj",
+                                                         "album":  "Thangalaan (Original Motion Picture Soundtrack) (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Thangalaan (War Song)",
+                                                     "id":  "UawuaGAn",
+                                                     "duration_sec":  179,
+                                                     "singers":  "Arivu, G.V. Prakash Kumar",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thangalaan (War Song)",
+                                                      "id":  "GQKZvfvg",
+                                                      "duration_sec":  179,
+                                                      "singers":  "Chandrabose, G.V. Prakash Kumar, Sarath Santosh",
+                                                      "album":  "Thangalaan (Original Motion Picture Soundtrack) (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "katai_gaana",
+                      "canonical_title":  "Katai Gaana",
+                      "approx_duration_sec":  207,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Katai Gaana",
+                                                     "id":  "oZRwMQQ_",
+                                                     "duration_sec":  207,
+                                                     "singers":  "Raqueeb Alam, G.V. Prakash Kumar, Roshan NC, Anila Rajeev",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Koylu Hadu",
+                                                       "id":  "RxfIfJMU",
+                                                       "duration_sec":  207,
+                                                       "singers":  "Varadharaj Chikkaballapura, G.V. Prakash Kumar, Narayanan Ravishankar, Ramya Behara",
+                                                       "album":  "Thangalaan (Original Motion Picture Soundtrack) (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Koythu Paattu",
+                                                         "id":  "PlsU86Z9",
+                                                         "duration_sec":  207,
+                                                         "singers":  "Santhosh Varma, G.V. Prakash Kumar, Sannidhanandan, Shikha Prabhakaran",
+                                                         "album":  "Thangalaan (Original Motion Picture Soundtrack) (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Aruvadai",
+                                                     "id":  "WKxzHWSN",
+                                                     "duration_sec":  207,
+                                                     "singers":  "Chiyaan Vikram, Uma Devi, G.V. Prakash Kumar, Sindhuri Vishal, Mathichiyam Bala, Suganthi",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Pairu Kotha Paatta",
+                                                      "id":  "ezIaTYld",
+                                                      "duration_sec":  207,
+                                                      "singers":  "Baskar Batla, G.V. Prakash Kumar, Narayanan Ravishankar, Ramya Behara",
+                                                      "album":  "Thangalaan (Original Motion Picture Soundtrack) (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "goron_ne_ki_hai_badi",
+                      "canonical_title":  "Goron Ne Ki Hai Badi",
+                      "approx_duration_sec":  183,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Goron Ne Ki Hai Badi",
+                                                     "id":  "tY6mgsc_",
+                                                     "duration_sec":  183,
+                                                     "singers":  "Raqueeb Alam, G.V. Prakash Kumar, Roshan NC",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Thamateya Paari",
+                                                       "id":  "UvJ8FCzT",
+                                                       "duration_sec":  183,
+                                                       "singers":  "Varadharaj Chikkaballapura, G.V. Prakash Kumar, Narayanan Ravishankar",
+                                                       "album":  "Thangalaan (Original Motion Picture Soundtrack) (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Thambera Dichu",
+                                                         "id":  "Y_lLIeyc",
+                                                         "duration_sec":  183,
+                                                         "singers":  "Santhosh Varma, G.V. Prakash Kumar, Sudhi Kalabhavan",
+                                                         "album":  "Thangalaan (Original Motion Picture Soundtrack) (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Thandora Pottanungo",
+                                                     "id":  "dOe1vM_D",
+                                                     "duration_sec":  183,
+                                                     "singers":  "Arivu, G.V. Prakash Kumar, Gana Juli Kumar",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thandora Moothalatho",
+                                                      "id":  "Qpf1TvTj",
+                                                      "duration_sec":  183,
+                                                      "singers":  "Vanamaali, G.V. Prakash Kumar, Narayanan Ravishankar",
+                                                      "album":  "Thangalaan (Original Motion Picture Soundtrack) (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "koi_to_aae_raah_dikhae",
+                      "canonical_title":  "Koi To Aae Raah Dikhae",
+                      "approx_duration_sec":  236,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Koi To Aae Raah Dikhae",
+                                                     "id":  "EMfuE_nj",
+                                                     "duration_sec":  236,
+                                                     "singers":  "Raqueeb Alam, G.V. Prakash Kumar, Punnya Pradeep",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Yaririvaro Yaririvaro",
+                                                       "id":  "bMx8Ob8n",
+                                                       "duration_sec":  236,
+                                                       "singers":  "Varadharaj Chikkaballapura, G.V. Prakash Kumar, Pavithra Chari",
+                                                       "album":  "Thangalaan (Original Motion Picture Soundtrack) (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Parariyano Yarariyano",
+                                                         "id":  "9dkpiDnK",
+                                                         "duration_sec":  237,
+                                                         "singers":  "Santhosh Varma, G.V. Prakash Kumar, Jini Kodakara",
+                                                         "album":  "Thangalaan (Original Motion Picture Soundtrack) (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Thangalaan Oppari Song",
+                                                     "id":  "CI9YH4CP",
+                                                     "duration_sec":  236,
+                                                     "singers":  "Arivu, G.V. Prakash Kumar, Kidakuzhi Mariyammal",
+                                                     "album":  "Thangalaan (Original Motion Picture Soundtrack) (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Aavuru Thaati",
+                                                      "id":  "NPpELlLI",
+                                                      "duration_sec":  236,
+                                                      "singers":  "Chandra Bose, G.V. Prakash Kumar, Pavithra Chari",
+                                                      "album":  "Thangalaan (Original Motion Picture Soundtrack) (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

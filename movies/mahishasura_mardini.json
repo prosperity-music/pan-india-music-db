@@ -1,0 +1,173 @@
+﻿{
+    "movie":  "Mahishasura Mardini",
+    "movie_slug":  "mahishasura_mardini",
+    "year":  1959,
+    "music_director":  "G. K. Venkatesh",
+    "languages":  [
+                      "kannada",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "sri_hari_narayana_vanamaali",
+                      "canonical_title":  "Sri Hari Narayana Vanamaali",
+                      "approx_duration_sec":  174,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sri Hari Narayana Vanamaali",
+                                                       "id":  "8hHcNxLW",
+                                                       "duration_sec":  174,
+                                                       "singers":  "P. B. Sreenivas",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "thumbithu_manava",
+                      "canonical_title":  "Thumbithu Manava.",
+                      "approx_duration_sec":  262,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Thumbithu Manava.",
+                                                       "id":  "3I3Goar3",
+                                                       "duration_sec":  262,
+                                                       "singers":  "Dr. Rajkumar, S. Janaki",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "sree_hari_muraari_chakradhaari",
+                      "canonical_title":  "Sree Hari Muraari Chakradhaari",
+                      "approx_duration_sec":  169,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Sree Hari Muraari Chakradhaari",
+                                                       "id":  "KSBgydx7",
+                                                       "duration_sec":  169,
+                                                       "singers":  "P.B. Sreenivas",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "thumbithu_manava_2",
+                      "canonical_title":  "Thumbithu Manava",
+                      "approx_duration_sec":  206,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Thumbithu Manava",
+                                                       "id":  "D6zCyQY-",
+                                                       "duration_sec":  206,
+                                                       "singers":  "Dr. Rajkumar, S. Janaki",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "gaganadali_mugilaneri",
+                      "canonical_title":  "Gaganadali Mugilaneri",
+                      "approx_duration_sec":  180,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Gaganadali Mugilaneri",
+                                                       "id":  "bdEZdaxG",
+                                                       "duration_sec":  180,
+                                                       "singers":  "S. Janaki",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "jaya_jagadeeswari",
+                      "canonical_title":  "Jaya Jagadeeswari",
+                      "approx_duration_sec":  155,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Jaya Jagadeeswari",
+                                                       "id":  "CRhdyewy",
+                                                       "duration_sec":  155,
+                                                       "singers":  "A.P. Komala",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "nandhanavaname",
+                      "canonical_title":  "Nandhanavaname",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Nandhanavaname",
+                                                       "id":  "5qRaEWnN",
+                                                       "duration_sec":  202,
+                                                       "singers":  "Ghantasala, P. Leela",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Nandhanavaname",
+                                                      "id":  "O80uRcuh",
+                                                      "duration_sec":  201,
+                                                      "singers":  "Ghantasala, P. Leela",
+                                                      "album":  "Mahishasura Mardini"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "barayya_nanna_prema",
+                      "canonical_title":  "Barayya Nanna Prema",
+                      "approx_duration_sec":  231,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Barayya Nanna Prema",
+                                                       "id":  "qY8mL0kM",
+                                                       "duration_sec":  231,
+                                                       "singers":  "S.Janaki",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "ghana_panchama_veda",
+                      "canonical_title":  "Ghana Panchama Veda",
+                      "approx_duration_sec":  322,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Ghana Panchama Veda",
+                                                       "id":  "S17tacoU",
+                                                       "duration_sec":  322,
+                                                       "singers":  "P. Susheela",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "andha_makaranda",
+                      "canonical_title":  "Andha Makaranda",
+                      "approx_duration_sec":  171,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Andha Makaranda",
+                                                       "id":  "Bkp87gxg",
+                                                       "duration_sec":  171,
+                                                       "singers":  "Various",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "jaya_jaya_shankari",
+                      "canonical_title":  "Jaya Jaya Shankari",
+                      "approx_duration_sec":  64,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Jaya Jaya Shankari",
+                                                       "id":  "Bgmo3HUQ",
+                                                       "duration_sec":  64,
+                                                       "singers":  "P.B.Srinivas",
+                                                       "album":  "Mahishasura Mardhini"
+                                                   }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,265 @@
+﻿{
+    "movie":  "Vettaiyan",
+    "movie_slug":  "vettaiyan",
+    "year":  2024,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "manasilaayo",
+                      "canonical_title":  "Manasilaayo",
+                      "approx_duration_sec":  235,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Manasilaayo",
+                                                     "id":  "3N4aFp9Z",
+                                                     "duration_sec":  235,
+                                                     "singers":  "Anirudh Ravichander, Nakash Aziz, Arun Kaundinya, Deepthi Suresh",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Manasilaayo",
+                                                     "id":  "I6jncR_O",
+                                                     "duration_sec":  235,
+                                                     "singers":  "Anirudh Ravichander, Malaysia Vasudevan, Deepthi Suresh, Yugendran Vasudevan",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Manasilaayo",
+                                                      "id":  "6N7UQmth",
+                                                      "duration_sec":  235,
+                                                      "singers":  "Anirudh Ravichander, Nakash Aziz, Arun Kaundinya, Deepthi Suresh, Srinivasa Mouli",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "clean_shot",
+                      "canonical_title":  "Clean Shot",
+                      "approx_duration_sec":  153,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Clean Shot",
+                                                     "id":  "zz1HlxqB",
+                                                     "duration_sec":  153,
+                                                     "singers":  "Anirudh Ravichander, Amogh Balaji, Malaysia Vasudevan",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Clean Shot",
+                                                     "id":  "ROQXnzhN",
+                                                     "duration_sec":  153,
+                                                     "singers":  "Amogh Balaji, Anirudh Ravichander, Malaysia Vasudevan",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Clean Shot",
+                                                      "id":  "JH4abOy5",
+                                                      "duration_sec":  153,
+                                                      "singers":  "Anirudh Ravichander, Amogh Balaji, Malaysia Vasudevan",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "hunter_ka_avtaar",
+                      "canonical_title":  "Hunter Ka Avtaar",
+                      "approx_duration_sec":  192,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hunter Ka Avtaar",
+                                                     "id":  "E0VdHjlT",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Anirudh Ravichander, Siddharth Basrur",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Hunter Vantaar",
+                                                     "id":  "9e4p_Byj",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Arivu, Anirudh Ravichander, Siddharth Basrur",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hunter Entry",
+                                                      "id":  "kZVYfmgU",
+                                                      "duration_sec":  192,
+                                                      "singers":  "Anirudh Ravichander, Siddharth Basrur, Srinivasa Mouli",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "big_b_theme",
+                      "canonical_title":  "Big B Theme",
+                      "approx_duration_sec":  122,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Big B Theme",
+                                                     "id":  "3-XKWVrM",
+                                                     "duration_sec":  122,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Big B Theme",
+                                                     "id":  "Rb_eAOkP",
+                                                     "duration_sec":  122,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Big B Theme",
+                                                      "id":  "4YL9F5d_",
+                                                      "duration_sec":  122,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ugte_sooraj",
+                      "canonical_title":  "Ugte Sooraj",
+                      "approx_duration_sec":  192,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ugte Sooraj",
+                                                     "id":  "K9mG7o-W",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Anirudh Ravichander, Ritesh G Rao",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Uchathila",
+                                                     "id":  "CSABPR2L",
+                                                     "duration_sec":  192,
+                                                     "singers":  "Anirudh Ravichander, Sean Roldan",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Manduthunna",
+                                                      "id":  "QLUV44J1",
+                                                      "duration_sec":  192,
+                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "battery_theme",
+                      "canonical_title":  "Battery Theme",
+                      "approx_duration_sec":  98,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Battery Theme",
+                                                     "id":  "t4H2A2fK",
+                                                     "duration_sec":  98,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Battery Theme",
+                                                     "id":  "Lp-5Uhdr",
+                                                     "duration_sec":  98,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Battery Theme",
+                                                      "id":  "ADC_-X0F",
+                                                      "duration_sec":  98,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "hands_up",
+                      "canonical_title":  "Hands Up",
+                      "approx_duration_sec":  69,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hands Up",
+                                                     "id":  "z4SP2r2J",
+                                                     "duration_sec":  69,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Hands Up",
+                                                     "id":  "qYN8C1zT",
+                                                     "duration_sec":  69,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hands Up",
+                                                      "id":  "FA9mnVAQ",
+                                                      "duration_sec":  69,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jang_chhede",
+                      "canonical_title":  "Jang Chhede",
+                      "approx_duration_sec":  113,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jang Chhede",
+                                                     "id":  "3d8TfF5_",
+                                                     "duration_sec":  113,
+                                                     "singers":  "Anirudh Ravichander, Ravi G",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vaazh Veesum",
+                                                     "id":  "NJws24eR",
+                                                     "duration_sec":  112,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Rakasi Vidhi",
+                                                      "id":  "AQCRMLxU",
+                                                      "duration_sec":  113,
+                                                      "singers":  "Anirudh Ravichander, Ravi G",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "vettaiyan_theme",
+                      "canonical_title":  "Vettaiyan Theme",
+                      "approx_duration_sec":  116,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Vettaiyan Theme",
+                                                     "id":  "a_Lq2-7J",
+                                                     "duration_sec":  116,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan The Hunter (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vettaiyan Theme",
+                                                     "id":  "_GqqNe3F",
+                                                     "duration_sec":  116,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vettaiyan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vettaiyan Theme",
+                                                      "id":  "nl7Bdq_R",
+                                                      "duration_sec":  116,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Vettaiyan The Hunter (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,110 @@
+﻿{
+    "movie":  "Waltair Veerayya",
+    "movie_slug":  "waltair_veerayya",
+    "year":  2023,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "boss_party",
+                      "canonical_title":  "Boss Party",
+                      "approx_duration_sec":  197,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Boss Party",
+                                                     "id":  "yqocRLA_",
+                                                     "duration_sec":  197,
+                                                     "singers":  "Devi Sri Prasad, Vimal Kashyap, Aaman Trikha, Khushboo Jain, Aabhik Ghosh",
+                                                     "album":  "Waltair Veerayya (Hindi)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Boss Party",
+                                                      "id":  "utRZUWyT",
+                                                      "duration_sec":  200,
+                                                      "singers":  "Devi Sri Prasad, Nakash Aziz, Haripriya",
+                                                      "album":  "Waltair Veerayya"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "poonakalu_loading",
+                      "canonical_title":  "Poonakalu Loading",
+                      "approx_duration_sec":  196,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Poonakalu Loading",
+                                                     "id":  "PcOwZTqn",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Devi Sri Prasad, Vimal Kashyap, Aaman Trikha",
+                                                     "album":  "Waltair Veerayya (Hindi)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Poonakaalu Loading",
+                                                      "id":  "nQ25HnjG",
+                                                      "duration_sec":  198,
+                                                      "singers":  "Devi Sri Prasad, Roll Rida, Ram Miriyala",
+                                                      "album":  "Waltair Veerayya"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sridevi",
+                      "canonical_title":  "Sridevi",
+                      "approx_duration_sec":  186,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sridevi",
+                                                     "id":  "5Nloqy8_",
+                                                     "duration_sec":  186,
+                                                     "singers":  "Devi Sri Prasad, Vimal Kashyap, Shatadru Kabir, Neha Rajpal",
+                                                     "album":  "Waltair Veerayya (Hindi)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sridevi_chiranjeevi",
+                      "canonical_title":  "Sridevi Chiranjeevi",
+                      "approx_duration_sec":  178,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sridevi Chiranjeevi",
+                                                      "id":  "91piiFUW",
+                                                      "duration_sec":  178,
+                                                      "singers":  "Devi Sri Prasad, Jaspreet Jasz, Sameera Bharadwaj",
+                                                      "album":  "Waltair Veerayya"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "veerayya_title_track",
+                      "canonical_title":  "Veerayya Title Track",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Veerayya Title Track",
+                                                      "id":  "Ic5hyKeB",
+                                                      "duration_sec":  245,
+                                                      "singers":  "Devi Sri Prasad, Anurag Kulkarni",
+                                                      "album":  "Waltair Veerayya"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "neekemo_andamekkuva",
+                      "canonical_title":  "Neekemo Andamekkuva",
+                      "approx_duration_sec":  211,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Neekemo Andamekkuva",
+                                                      "id":  "Eic8i64Z",
+                                                      "duration_sec":  211,
+                                                      "singers":  "Devi Sri Prasad, Mika Singh, Geetha Madhuri, Velmurugan",
+                                                      "album":  "Waltair Veerayya"
+                                                  }
+                                   }
+                  }
+              ]
+}

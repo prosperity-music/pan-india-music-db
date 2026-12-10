@@ -1,0 +1,125 @@
+﻿{
+    "movie":  "Good Bad Ugly",
+    "movie_slug":  "good_bad_ugly",
+    "year":  2025,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "og_sambavam",
+                      "canonical_title":  "Og Sambavam",
+                      "approx_duration_sec":  198,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Og Sambavam",
+                                                     "id":  "Y8wbE5YZ",
+                                                     "duration_sec":  198,
+                                                     "singers":  "G.V. Prakash Kumar, Adhik Ravichandran",
+                                                     "album":  "Good Bad Ugly - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Og Sambavam",
+                                                      "id":  "a9HVLPwq",
+                                                      "duration_sec":  196,
+                                                      "singers":  "Aravind Srinivas, Shenbagaraj Ganesalingam, Saisharan, Narayanan Ravishankar, Shridhar Ramesh",
+                                                      "album":  "Good Bad Ugly - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Og Sabko Bataa",
+                                                     "id":  "DE2FKFa1",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Aslam Abdul Majeed, Milan Joy, Soorya Shyam Gopal, Jasim Jamal, Arun Das",
+                                                     "album":  "Good Bad Ugly - Hindi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "god_bless_u",
+                      "canonical_title":  "God Bless U",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "God Bless U",
+                                                     "id":  "X8BL14at",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Anirudh Ravichander, Paal Dabba",
+                                                     "album":  "Good Bad Ugly - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "God Bless U",
+                                                      "id":  "y55VFcep",
+                                                      "duration_sec":  240,
+                                                      "singers":  "Nakash Aziz, Megh-Uh-Watt",
+                                                      "album":  "Good Bad Ugly - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "God Bless U",
+                                                     "id":  "eyaXXaAj",
+                                                     "duration_sec":  239,
+                                                     "singers":  "Nakash Aziz, Megh-Uh-Watt",
+                                                     "album":  "Good Bad Ugly - Hindi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "ak_the_tiger",
+                      "canonical_title":  "Ak - The Tiger",
+                      "approx_duration_sec":  203,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ak - The Tiger",
+                                                     "id":  "n8hXknKR",
+                                                     "duration_sec":  203,
+                                                     "singers":  "Darkkey",
+                                                     "album":  "Good Bad Ugly - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ak - The Tiger",
+                                                      "id":  "vOW2Pd1C",
+                                                      "duration_sec":  203,
+                                                      "singers":  "Darkkey",
+                                                      "album":  "Good Bad Ugly - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Ak - The Tiger",
+                                                     "id":  "WchRL3BR",
+                                                     "duration_sec":  203,
+                                                     "singers":  "Darkkey",
+                                                     "album":  "Good Bad Ugly - Hindi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "ranagalam",
+                      "canonical_title":  "Ranagalam",
+                      "approx_duration_sec":  194,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ranagalam",
+                                                     "id":  "g0bsYljB",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Smith Asher, Nixen",
+                                                     "album":  "Good Bad Ugly - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Rana Bhoomi",
+                                                      "id":  "RZXHxsI4",
+                                                      "duration_sec":  194,
+                                                      "singers":  "Smith Asher, Nixen",
+                                                      "album":  "Good Bad Ugly - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Yalgaar",
+                                                     "id":  "yIO5XDZj",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Balram K",
+                                                     "album":  "Good Bad Ugly - Hindi"
+                                                 }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,230 @@
+﻿{
+    "movie":  "Sivaji: The Boss",
+    "movie_slug":  "sivaji_the_boss",
+    "year":  2007,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "balleilakka",
+                      "canonical_title":  "Balleilakka",
+                      "approx_duration_sec":  366,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Balleilakka",
+                                                     "id":  "6niAQZbI",
+                                                     "duration_sec":  366,
+                                                     "singers":  "S. P. Balasubrahmanyam, Benny, A.R. Rahman",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Balleilakka",
+                                                      "id":  "cjvLsNZb",
+                                                      "duration_sec":  366,
+                                                      "singers":  "S.P.Balasubramaniam, Raihanah, Benny, Chorus",
+                                                      "album":  "Sivaji The Boss"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Suraj Hai Chanda Hai",
+                                                     "id":  "9HzavaKP",
+                                                     "duration_sec":  365,
+                                                     "singers":  "A.R. Rahman, Javed Ali, Raihanah",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "style",
+                      "canonical_title":  "Style",
+                      "approx_duration_sec":  309,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Style",
+                                                     "id":  "cQkjnd6P",
+                                                     "duration_sec":  309,
+                                                     "singers":  "Blaaze, Tanvi Shah, Ravi \"Rags\" Khote, Suresh Peters",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Style",
+                                                      "id":  "KNhlp4zk",
+                                                      "duration_sec":  309,
+                                                      "singers":  "Rags, Tanvi Shah, Suresh Peters, Blaaze",
+                                                      "album":  "Sivaji The Boss"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Style",
+                                                     "id":  "QHejKzYL",
+                                                     "duration_sec":  306,
+                                                     "singers":  "A.R. Rahman, Ravi \u0027rags\u0027 Khote, Tanvi Shah, Suresh Peters",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "vaaji_vaaji",
+                      "canonical_title":  "Vaaji Vaaji",
+                      "approx_duration_sec":  346,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vaaji Vaaji",
+                                                     "id":  "8Ebkz71V",
+                                                     "duration_sec":  346,
+                                                     "singers":  "Hariharan, Madhushree",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vaaji Vaaji",
+                                                      "id":  "fO7u0x1-",
+                                                      "duration_sec":  346,
+                                                      "singers":  "Hariharan, Madhusree, Chorus",
+                                                      "album":  "Sivaji The Boss"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Wahji Wahji",
+                                                     "id":  "QjzgY8-S",
+                                                     "duration_sec":  344,
+                                                     "singers":  "A.R. Rahman, Hariharan, Madhushree",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "adhareeni",
+                      "canonical_title":  "Adhareeni",
+                      "approx_duration_sec":  344,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Adhareeni",
+                                                     "id":  "l6aVYbEm",
+                                                     "duration_sec":  344,
+                                                     "singers":  "Sayonara, A.R. Rahman",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Adharanee",
+                                                      "id":  "-VaO_2NM",
+                                                      "duration_sec":  344,
+                                                      "singers":  "A.R.Rahman, Sayanora",
+                                                      "album":  "Sivaji The Boss"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sahana",
+                      "canonical_title":  "Sahana",
+                      "approx_duration_sec":  270,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sahana",
+                                                     "id":  "ArUC8egR",
+                                                     "duration_sec":  270,
+                                                     "singers":  "Vijay Yesudas, Gomathisree",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Sahana",
+                                                      "id":  "Ba3mDDW-",
+                                                      "duration_sec":  318,
+                                                      "singers":  "Udit Narayan, Chinmayi",
+                                                      "album":  "Sivaji The Boss"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "the_boss",
+                      "canonical_title":  "The Boss",
+                      "approx_duration_sec":  198,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "The Boss",
+                                                     "id":  "GfSk21wO",
+                                                     "duration_sec":  198,
+                                                     "singers":  "Naresh Iyer, Blaaze, Raqueeb Alam",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "The Boss",
+                                                      "id":  "a15e__Qr",
+                                                      "duration_sec":  198,
+                                                      "singers":  "Blaaze, Naresh Iyer, Raqueeb Alam",
+                                                      "album":  "Sivaji The Boss"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "The Boss",
+                                                     "id":  "NuORHYKC",
+                                                     "duration_sec":  196,
+                                                     "singers":  "A.R. Rahman, Blaaze, Naresh, Raqueeb Alam",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sahana_saral_thoo",
+                      "canonical_title":  "Sahana Saral Thoo",
+                      "approx_duration_sec":  318,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sahana Saral Thoo",
+                                                     "id":  "r7A6ZWvb",
+                                                     "duration_sec":  318,
+                                                     "singers":  "Udit Narayan, Chinmayi Sripada, Vijay Yesudas, A.R.Rahman",
+                                                     "album":  "Sivaji"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Suhana Sama",
+                                                     "id":  "ei5Q8y74",
+                                                     "duration_sec":  314,
+                                                     "singers":  "A.R. Rahman, Udit Narayan, Chinmayi",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sahara",
+                      "canonical_title":  "Sahara",
+                      "approx_duration_sec":  270,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sahara",
+                                                      "id":  "XYGaO13b",
+                                                      "duration_sec":  270,
+                                                      "singers":  "Vijay Yesudas, Gomathi Sree, Chorus",
+                                                      "album":  "Sivaji The Boss"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aandhi_ki_tarah",
+                      "canonical_title":  "Aandhi Ki Tarah",
+                      "approx_duration_sec":  338,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aandhi Ki Tarah",
+                                                     "id":  "zCRCLhKR",
+                                                     "duration_sec":  338,
+                                                     "singers":  "A.R. Rahman, Sayonara",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "suhana_sama_version_2",
+                      "canonical_title":  "Suhana Sama (Version, 2)",
+                      "approx_duration_sec":  263,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Suhana Sama (Version, 2)",
+                                                     "id":  "1kLrk8RF",
+                                                     "duration_sec":  263,
+                                                     "singers":  "A.R. Rahman, Udit Narayan, Chinmayi",
+                                                     "album":  "Sivaji The Boss"
+                                                 }
+                                   }
+                  }
+              ]
+}

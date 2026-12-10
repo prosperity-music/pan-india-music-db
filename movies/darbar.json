@@ -1,0 +1,209 @@
+﻿{
+    "movie":  "Darbar",
+    "movie_slug":  "darbar",
+    "year":  2020,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "tamil",
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "chumma_kizhi",
+                      "canonical_title":  "Chumma Kizhi",
+                      "approx_duration_sec":  230,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chumma Kizhi",
+                                                     "id":  "IE1VCDdv",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Vivek, Anirudh Ravichander, S. P. Balasubrahmanyam",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Napde Killi",
+                                                     "id":  "HXXcumYE",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander, Nakash Aziz",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Dhummu Dholi",
+                                                      "id":  "Md8nswRL",
+                                                      "duration_sec":  230,
+                                                      "singers":  "Anirudh Ravichander, S. P. Balasubrahmanyam",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tharam_maara_single",
+                      "canonical_title":  "Tharam Maara Single",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Tharam Maara Single",
+                                                     "id":  "Syk7ojQZ",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander, Arjun Chandy",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Dil Toh Cute Hai",
+                                                     "id":  "WH_yXtd3",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander, Armaan Malik",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nikhaarsaina Brahmachaarine",
+                                                      "id":  "yFtNGZeJ",
+                                                      "duration_sec":  228,
+                                                      "singers":  "Anirudh Ravichander, Inno Genga",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "dumm_dumm",
+                      "canonical_title":  "Dumm Dumm",
+                      "approx_duration_sec":  272,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Dumm Dumm",
+                                                     "id":  "0NEm-mfN",
+                                                     "duration_sec":  272,
+                                                     "singers":  "Anirudh Ravichander, Nakash Aziz",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Dumm Dumm",
+                                                     "id":  "BK85DzPp",
+                                                     "duration_sec":  272,
+                                                     "singers":  "Anirudh Ravichander, Nakash Aziz",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Dumm Dumm",
+                                                      "id":  "icGJIsxO",
+                                                      "duration_sec":  272,
+                                                      "singers":  "Anirudh Ravichander, Nakash Aziz",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thani_vazhi",
+                      "canonical_title":  "Thani Vazhi",
+                      "approx_duration_sec":  206,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thani Vazhi",
+                                                     "id":  "TtMYPbH3",
+                                                     "duration_sec":  206,
+                                                     "singers":  "Yogi B, Anirudh Ravichander, Shakthisree Gopalan",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Thalaiva In Charge",
+                                                     "id":  "RpNELUGe",
+                                                     "duration_sec":  206,
+                                                     "singers":  "Anirudh Ravichander, Girish Nakod, Priya Mali, Prudhvi Chandra, Raftaar, Shakthisree Gopalan, Yogi B, Yunan",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thalaiva In Charge",
+                                                      "id":  "OFdrAZ5d",
+                                                      "duration_sec":  211,
+                                                      "singers":  "Anirudh Ravichander, Priya Mali, Prudhvi Chandra, Shakthisree Gopalan, Yogi B",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kannula_thimiru",
+                      "canonical_title":  "Kannula Thimiru",
+                      "approx_duration_sec":  118,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kannula Thimiru",
+                                                     "id":  "BxS-MxMb",
+                                                     "duration_sec":  118,
+                                                     "singers":  "Anirudh Ravichander, Chandramukhi Muvvala, Priya Murthy Chadalawala, Rachana Mudraboyina, Yogi B, Syan, Senthuzhan",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Akiyah Chamka",
+                                                     "id":  "lUAkga1Y",
+                                                     "duration_sec":  122,
+                                                     "singers":  "Anirudh Ravichander, Chandramukhi Muvvala, Priya Murthy Chadalawala, Rachana Mudraboyina",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kallatho Tamiri",
+                                                      "id":  "_55jH11Q",
+                                                      "duration_sec":  122,
+                                                      "singers":  "Anirudh Ravichander, Chandramukhi Muvvala, Priya Murthy Chadalawala, Rachana Mudraboyina",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thalaivar_theme",
+                      "canonical_title":  "Thalaivar Theme",
+                      "approx_duration_sec":  43,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thalaivar Theme",
+                                                     "id":  "qQyQQtto",
+                                                     "duration_sec":  43,
+                                                     "singers":  "Anirudh Ravichander, Vivek",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Thalaivar Theme",
+                                                     "id":  "GKafDR0A",
+                                                     "duration_sec":  43,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thalaivar Theme",
+                                                      "id":  "8juosFos",
+                                                      "duration_sec":  43,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "villain_theme",
+                      "canonical_title":  "Villain Theme",
+                      "approx_duration_sec":  65,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Villain Theme",
+                                                     "id":  "CeWxXOWw",
+                                                     "duration_sec":  65,
+                                                     "singers":  "Anirudh Ravichander, Vivek",
+                                                     "album":  "Darbar (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Villain Theme",
+                                                     "id":  "CzvhRuYb",
+                                                     "duration_sec":  65,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Darbar (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Villain Theme",
+                                                      "id":  "EpV-NsPc",
+                                                      "duration_sec":  65,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Darbar (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  }
+              ]
+}

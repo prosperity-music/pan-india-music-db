@@ -1,0 +1,75 @@
+﻿{
+    "movie":  "Karthikeya 2",
+    "movie_slug":  "karthikeya_2",
+    "year":  2022,
+    "music_director":  "Kaala Bhairava",
+    "languages":  [
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "kya_hua",
+                      "canonical_title":  "Kya Hua",
+                      "approx_duration_sec":  218,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Kya Hua",
+                                                     "id":  "yD2MRO1B",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Hymath Mohammed",
+                                                     "album":  "Karthikeya 2 - Hindi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Adigaa",
+                                                      "id":  "PstHFghW",
+                                                      "duration_sec":  219,
+                                                      "singers":  "Inno Genga",
+                                                      "album":  "Karthikeya 2"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "krishna_trance",
+                      "canonical_title":  "Krishna Trance",
+                      "approx_duration_sec":  171,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Krishna Trance",
+                                                     "id":  "k_6ssyB_",
+                                                     "duration_sec":  171,
+                                                     "singers":  "Kala Bhairava",
+                                                     "album":  "Karthikeya 2 - Hindi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Krishna Trance",
+                                                      "id":  "zlj3uHto",
+                                                      "duration_sec":  171,
+                                                      "singers":  "Kaala Bhairava",
+                                                      "album":  "Karthikeya 2"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kya_hoon_main",
+                      "canonical_title":  "Kya Hoon Main",
+                      "approx_duration_sec":  265,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Kya Hoon Main",
+                                                     "id":  "YJjEXc-B",
+                                                     "duration_sec":  265,
+                                                     "singers":  "Aditya Iyengar",
+                                                     "album":  "Karthikeya 2 - Hindi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Prathi Udhayam",
+                                                      "id":  "I65H8w46",
+                                                      "duration_sec":  266,
+                                                      "singers":  "Kala Bhairava",
+                                                      "album":  "Karthikeya 2"
+                                                  }
+                                   }
+                  }
+              ]
+}

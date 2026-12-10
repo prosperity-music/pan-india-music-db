@@ -1,0 +1,197 @@
+﻿{
+    "movie":  "The Raja Saab",
+    "movie_slug":  "the_raja_saab",
+    "year":  2026,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "telugu",
+                      "hindi",
+                      "tamil",
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "rebel_saab",
+                      "canonical_title":  "Rebel Saab",
+                      "approx_duration_sec":  221,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Rebel Saab",
+                                                      "id":  "tnR70xAZ",
+                                                      "duration_sec":  221,
+                                                      "singers":  "Thaman S, Sanjith Hegde, Blaaze, Ramajogayya Sastry",
+                                                      "album":  "The Rajasaab - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Rebel Saab",
+                                                     "id":  "_KZ26_cS",
+                                                     "duration_sec":  221,
+                                                     "singers":  "Thaman S, Sachet Tandon, Blaaze, Kumaar",
+                                                     "album":  "The Rajasaab - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Rebel Saab",
+                                                     "id":  "GYg-OfPp",
+                                                     "duration_sec":  221,
+                                                     "singers":  "Thaman S, Deepak Blue, Blaaze, G. Muralidharan",
+                                                     "album":  "The Rajasaab - Tamil"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Rebel Saab",
+                                                       "id":  "tM2hk3o_",
+                                                       "duration_sec":  221,
+                                                       "singers":  "Thaman S, Sanjith Hegde, Blaaze, G. Santhosh Shinde",
+                                                       "album":  "The Rajasaab - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Rebel Saab",
+                                                         "id":  "zEAhYNva",
+                                                         "duration_sec":  221,
+                                                         "singers":  "Thaman S, Nazeeruddin, Blaaze, Nirmal Mr",
+                                                         "album":  "The Rajasaab - Malayalam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "sahana_sahana",
+                      "canonical_title":  "Sahana Sahana",
+                      "approx_duration_sec":  263,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sahana Sahana",
+                                                      "id":  "04gTb-yb",
+                                                      "duration_sec":  263,
+                                                      "singers":  "Thaman S, Vishal Mishra, Sruthi Ranjani, Krishna Kanth",
+                                                      "album":  "The Rajasaab - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Sahana Sahana",
+                                                     "id":  "q4JevwI7",
+                                                     "duration_sec":  263,
+                                                     "singers":  "Thaman S, Vishal Mishra, Sruthi Ranjani, Kumaar",
+                                                     "album":  "The Rajasaab - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Sahana Sahana",
+                                                     "id":  "CW5zTT0s",
+                                                     "duration_sec":  263,
+                                                     "singers":  "Thaman S, D Dheeraj, Sruthi Ranjani, Ilango Krishnan",
+                                                     "album":  "The Rajasaab - Tamil"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Sahana Sahana",
+                                                       "id":  "HXJzmaGZ",
+                                                       "duration_sec":  263,
+                                                       "singers":  "Thaman S, D Dheeraj, Sruthi Ranjani, ASG",
+                                                       "album":  "The Rajasaab - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Sahana Sahana",
+                                                         "id":  "tEJkfZKu",
+                                                         "duration_sec":  263,
+                                                         "singers":  "Thaman S, D Dheeraj, Sruthi Ranjani, Nirmal Mr",
+                                                         "album":  "The Rajasaab - Malayalam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "dil_mange_more",
+                      "canonical_title":  "Dil Mange More",
+                      "approx_duration_sec":  265,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Dil Mange More",
+                                                      "id":  "vUi0K48V",
+                                                      "duration_sec":  265,
+                                                      "singers":  "Thaman S, Nakash Aziz, Kasarla Shyam, Adviteeya Vojjala",
+                                                      "album":  "The Rajasaab - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "raje_yuvaraje",
+                      "canonical_title":  "Raje Yuvaraje",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Raje Yuvaraje",
+                                                      "id":  "X7DiceOc",
+                                                      "duration_sec":  252,
+                                                      "singers":  "Thaman S, Adviteeya Vojjala, Baby Riya Seepana, Krishna Kanth",
+                                                      "album":  "The Rajasaab - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Raje Yuvaraje",
+                                                     "id":  "MMtcriAX",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Thaman S, Adviteeya Vojjala, Baby Shriya Pendyala, Raqueeb Alam",
+                                                     "album":  "The Rajasaab - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Raje Yuvaraje",
+                                                     "id":  "hLg7iWpT",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Thaman S, Adviteeya Vojjala, Baby Shriya Pendyala, G. Muralidharan",
+                                                     "album":  "The Rajasaab - Tamil"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Raje Yuvaraje",
+                                                       "id":  "6uN3GHpS",
+                                                       "duration_sec":  252,
+                                                       "singers":  "Thaman S, Adviteeya Vojjala, Baby Shriya Pendyala, Varadaraj Chikkaballapura",
+                                                       "album":  "The Rajasaab - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Raje Yuvaraje",
+                                                         "id":  "113x62b-",
+                                                         "duration_sec":  252,
+                                                         "singers":  "Thaman S, Adviteeya Vojjala, Baby Shriya Pendyala, Nirmal Mr",
+                                                         "album":  "The Rajasaab - Malayalam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "rebel_maniac",
+                      "canonical_title":  "Rebel Maniac",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Rebel Maniac",
+                                                      "id":  "4KqdPCPX",
+                                                      "duration_sec":  210,
+                                                      "singers":  "Thaman S, Asura, Sahithi Adapa, Adviteeya Vojjala",
+                                                      "album":  "The Rajasaab - Telugu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Rebel Maniac",
+                                                     "id":  "0Jcdm3Y-",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Thaman S, Asura, Sahithi Adapa, Adviteeya Vojjala",
+                                                     "album":  "The Rajasaab - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Rebel Maniac",
+                                                     "id":  "S0_gnUzi",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Thaman S, Asura, Sahithi Adapa, Adviteeya Vojjala",
+                                                     "album":  "The Rajasaab - Tamil"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Rebel Maniac",
+                                                       "id":  "NdLUhH9q",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Thaman S, Asura, Sahithi Adapa, Adviteeya Vojjala",
+                                                       "album":  "The Rajasaab - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Rebel Maniac",
+                                                         "id":  "dxy4ln2w",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Thaman S, Asura, Sahithi Adapa, Adviteeya Vojjala",
+                                                         "album":  "The Rajasaab - Malayalam"
+                                                     }
+                                   }
+                  }
+              ]
+}

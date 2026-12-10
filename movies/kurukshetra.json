@@ -1,0 +1,181 @@
+﻿{
+    "movie":  "Kurukshetra",
+    "movie_slug":  "kurukshetra",
+    "year":  2019,
+    "music_director":  "V. Harikrishna",
+    "languages":  [
+                      "kannada",
+                      "telugu",
+                      "tamil"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "saahore_saaho",
+                      "canonical_title":  "Saahore Saaho",
+                      "approx_duration_sec":  247,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Saahore Saaho",
+                                                       "id":  "yCFWF5Xx",
+                                                       "duration_sec":  247,
+                                                       "singers":  "Vijay Prakash",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Sahore Saho",
+                                                      "id":  "kkNvGDqq",
+                                                      "duration_sec":  247,
+                                                      "singers":  "M.M. Keeravaani",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Veerathi Veera",
+                                                     "id":  "N4n_ktjl",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Mukesh",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "chaaruthanthi",
+                      "canonical_title":  "Chaaruthanthi",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Chaaruthanthi",
+                                                       "id":  "WGbnPtN2",
+                                                       "duration_sec":  202,
+                                                       "singers":  "Sonu Nigam, Shreya Ghoshal",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Raga Thanthi",
+                                                      "id":  "74tfp0Iu",
+                                                      "duration_sec":  204,
+                                                      "singers":  "Sai Charan, Harini",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Kadhal Kiliye",
+                                                     "id":  "xhT-aj3N",
+                                                     "duration_sec":  203,
+                                                     "singers":  "Sathyaprakash D, Neha Venugopal",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jhumma_jhumma",
+                      "canonical_title":  "Jhumma Jhumma",
+                      "approx_duration_sec":  235,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Jhumma Jhumma",
+                                                       "id":  "sBjKw7Hl",
+                                                       "duration_sec":  235,
+                                                       "singers":  "Anuradha Bhat, Shweta Mohan",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Jumma Jumma",
+                                                      "id":  "Oz70yQwk",
+                                                      "duration_sec":  236,
+                                                      "singers":  "Chinmayi Sripada",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Jumma Jumma",
+                                                     "id":  "N6o9sOTj",
+                                                     "duration_sec":  235,
+                                                     "singers":  "Mano, Chinmayi Sripada",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "utthare_utthare",
+                      "canonical_title":  "Utthare Utthare",
+                      "approx_duration_sec":  282,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Utthare Utthare",
+                                                       "id":  "0qWodAIS",
+                                                       "duration_sec":  282,
+                                                       "singers":  "Santhosh, Shreya Ghoshal",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Uthara Uthara",
+                                                      "id":  "YObP1t74",
+                                                      "duration_sec":  284,
+                                                      "singers":  "Sarath Santhosh, Neha Venugopal",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Uyire Uyire",
+                                                     "id":  "RzsDEJBL",
+                                                     "duration_sec":  282,
+                                                     "singers":  "Sarath Santosh, Neha Venugopal",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "yelliruve_hariye",
+                      "canonical_title":  "Yelliruve Hariye",
+                      "approx_duration_sec":  180,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Yelliruve Hariye",
+                                                       "id":  "lvwggc06",
+                                                       "duration_sec":  180,
+                                                       "singers":  "Anuradha Bhat",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Kurukula Thillakulu",
+                                                      "id":  "q-NVSFty",
+                                                      "duration_sec":  181,
+                                                      "singers":  "Sri Vardhini",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Guru Kulathai Ketkiren",
+                                                     "id":  "pV6ck-an",
+                                                     "duration_sec":  181,
+                                                     "singers":  "Surumukhi",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "aava_yochaneyu",
+                      "canonical_title":  "Aava Yochaneyu",
+                      "approx_duration_sec":  132,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Aava Yochaneyu",
+                                                       "id":  "K0fz3phm",
+                                                       "duration_sec":  132,
+                                                       "singers":  "Hemanth Kumar",
+                                                       "album":  "Munirathna Kurukshetra"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Hey Bharatha Vamhaja",
+                                                      "id":  "LvJJ1XSd",
+                                                      "duration_sec":  131,
+                                                      "singers":  "Mano",
+                                                      "album":  "Kurukshethram - Telugu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Hey Bharatha Vamsane",
+                                                     "id":  "ZPUCDoa_",
+                                                     "duration_sec":  133,
+                                                     "singers":  "Mano",
+                                                     "album":  "Kurukshethram - Tamil"
+                                                 }
+                                   }
+                  }
+              ]
+}

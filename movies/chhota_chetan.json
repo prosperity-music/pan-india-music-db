@@ -1,0 +1,110 @@
+﻿{
+    "movie":  "Chhota Chetan (My Dear Kuttichathan)",
+    "movie_slug":  "chhota_chetan",
+    "year":  1984,
+    "music_director":  "Ilaiyaraaja (1984) / Anu Malik (1998 Hindi)",
+    "languages":  [
+                      "malayalam",
+                      "tamil"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "aalippazham_perukkaan",
+                      "canonical_title":  "Aalippazham Perukkaan",
+                      "approx_duration_sec":  250,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Aalippazham Perukkaan",
+                                                         "id":  "-IvaeCp4",
+                                                         "duration_sec":  250,
+                                                         "singers":  "Ilaiyaraaja, S. Janaki, S.P. Sailaja",
+                                                         "album":  "My Dear Kuttichathan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "minnaminungum",
+                      "canonical_title":  "Minnaminungum",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Minnaminungum",
+                                                         "id":  "0MQJIyot",
+                                                         "duration_sec":  258,
+                                                         "singers":  "Ilaiyaraaja, K.J. Yesudas",
+                                                         "album":  "My Dear Kuttichathan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "chirakaattykkili",
+                      "canonical_title":  "Chirakaattykkili",
+                      "approx_duration_sec":  302,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Chirakaattykkili",
+                                                         "id":  "-f9dNRKN",
+                                                         "duration_sec":  302,
+                                                         "singers":  "Ilaiyaraaja, K.J. Yesudas",
+                                                         "album":  "My Dear Kuttichathan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "thrilokam_thilangum",
+                      "canonical_title":  "Thrilokam Thilangum",
+                      "approx_duration_sec":  123,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Thrilokam Thilangum",
+                                                         "id":  "nzI3i1P9",
+                                                         "duration_sec":  123,
+                                                         "singers":  "Ilaiyaraaja, K. S. Chithra",
+                                                         "album":  "My Dear Kuttichathan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "thithithey_thaalam",
+                      "canonical_title":  "Thithithey Thaalam",
+                      "approx_duration_sec":  278,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Thithithey Thaalam",
+                                                         "id":  "GO91V1Ok",
+                                                         "duration_sec":  278,
+                                                         "singers":  "Ilaiyaraaja, Bhavatharini",
+                                                         "album":  "My Dear Kuttichathan"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "chella_kuzhandhaigale",
+                      "canonical_title":  "Chella Kuzhandhaigale",
+                      "approx_duration_sec":  241,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chella Kuzhandhaigale",
+                                                     "id":  "chfQZLic",
+                                                     "duration_sec":  241,
+                                                     "singers":  "Ilaiyaraaja, Vani Jairam, Sujatha Mohan",
+                                                     "album":  "My Dear Kuttichathan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "poovaadai_kaatre",
+                      "canonical_title":  "Poovaadai Kaatre",
+                      "approx_duration_sec":  264,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Poovaadai Kaatre",
+                                                     "id":  "RqglPTBC",
+                                                     "duration_sec":  264,
+                                                     "singers":  "Ilaiyaraaja, K.J. Yesudas",
+                                                     "album":  "My Dear Kuttichathan"
+                                                 }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,309 @@
+﻿{
+    "movie":  "Kantara: Chapter 1",
+    "movie_slug":  "kantara_chapter_1",
+    "year":  2025,
+    "music_director":  "B. Ajaneesh Loknath",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "kantara_chapter_1_trailer_theme",
+                      "canonical_title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                      "approx_duration_sec":  176,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                                                     "id":  "L_iFmnFV",
+                                                     "duration_sec":  176,
+                                                     "singers":  "B. Ajaneesh Loknath",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Kannada\")",
+                                                       "id":  "Ft-ref-p",
+                                                       "duration_sec":  176,
+                                                       "singers":  "B. Ajaneesh Loknath",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Malayalam\")",
+                                                         "id":  "2RGdexqk",
+                                                         "duration_sec":  176,
+                                                         "singers":  "B. Ajaneesh Loknath",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Tamil\")",
+                                                     "id":  "iei02AK5",
+                                                     "duration_sec":  176,
+                                                     "singers":  "B. Ajaneesh Loknath",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kantara Chapter - 1 Trailer Theme (From \"Kantara A Legend Chapter 1 - Telugu\")",
+                                                      "id":  "FRATuO38",
+                                                      "duration_sec":  176,
+                                                      "singers":  "B. Ajaneesh Loknath",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "brahmakalasha",
+                      "canonical_title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                      "approx_duration_sec":  343,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                                                     "id":  "02eCUwIn",
+                                                     "duration_sec":  343,
+                                                     "singers":  "Juno, B. Ajaneesh Loknath, Abby V",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Kannada\")",
+                                                       "id":  "6pn2kkg-",
+                                                       "duration_sec":  343,
+                                                       "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Abby V",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Malayalam\")",
+                                                         "id":  "FhrD_RqY",
+                                                         "duration_sec":  343,
+                                                         "singers":  "Santhosh Varma, B. Ajaneesh Loknath, K. S. Harisankar",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Tamil\")",
+                                                     "id":  "6KkUrvFA",
+                                                     "duration_sec":  343,
+                                                     "singers":  "Madhan Karky, B. Ajaneesh Loknath, Abby V",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Brahmakalasha (From \"Kantara A Legend Chapter 1 - Telugu\")",
+                                                      "id":  "4h68Ahm6",
+                                                      "duration_sec":  343,
+                                                      "singers":  "Krishna Kanth, B. Ajaneesh Loknath, Abby V",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "rebel_song",
+                      "canonical_title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                      "approx_duration_sec":  238,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Hindi\")",
+                                                     "id":  "DBhfnEKX",
+                                                     "duration_sec":  238,
+                                                     "singers":  "Juno, B. Ajaneesh Loknath, Diljit Dosanjh",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Kannada\")",
+                                                       "id":  "jF9WZVEq",
+                                                       "duration_sec":  238,
+                                                       "singers":  "Trilok Trivikrama, B. Ajaneesh Loknath, Mime Ramdas",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Malayalam\")",
+                                                         "id":  "oYF_X1yJ",
+                                                         "duration_sec":  239,
+                                                         "singers":  "Santhosh Varma, B. Ajaneesh Loknath, Sannidhanandhan",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Tamil\")",
+                                                     "id":  "QEy3xSNB",
+                                                     "duration_sec":  239,
+                                                     "singers":  "Pazhani Bharathi, B. Ajaneesh Loknath, Muthu Sirpi",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Rebel Song (From \"Kantara A Legend Chapter 1 - Telugu\")",
+                                                      "id":  "J6gMC_mI",
+                                                      "duration_sec":  239,
+                                                      "singers":  "Krishna Kanth, B. Ajaneesh Loknath, Kala Bhairava",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "mann_mohini",
+                      "canonical_title":  "Mann Mohini",
+                      "approx_duration_sec":  220,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Mann Mohini",
+                                                     "id":  "RC0hBAM_",
+                                                     "duration_sec":  220,
+                                                     "singers":  "Juno, B. Ajaneesh Loknath, Vijay Prakash, Harshika Devanathan",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Madana Mana Mohini",
+                                                       "id":  "5uUFlFir",
+                                                       "duration_sec":  220,
+                                                       "singers":  "Pramod Maravanthe, B. Ajaneesh Loknath, Vijay Prakash, Ananya Bhat",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Madana Mana Mohini",
+                                                         "id":  "LGoRLFNr",
+                                                         "duration_sec":  220,
+                                                         "singers":  "Santhosh Varma, B. Ajaneesh Loknath, K. S. Harisankar, Harshika Devanathan",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Vaenguzhalil Ezhaindayadi",
+                                                     "id":  "owhvegh2",
+                                                     "duration_sec":  220,
+                                                     "singers":  "Madhan Karky, B. Ajaneesh Loknath, K. S. Harisankar, Chinmayi",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Raave Ika Priya Bhamini",
+                                                      "id":  "DYcNLiwq",
+                                                      "duration_sec":  220,
+                                                      "singers":  "Krishna Kanth, B. Ajaneesh Loknath, Anurag Kulkarni, Chinmayi",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "agriculture_song",
+                      "canonical_title":  "Agriculture Song",
+                      "approx_duration_sec":  144,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Agriculture Song",
+                                                     "id":  "5wASNa8s",
+                                                     "duration_sec":  144,
+                                                     "singers":  "Arafat Mohamood, B. Ajaneesh Loknath, Shatadru Kabir",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Agriculture Song",
+                                                       "id":  "6QJHBq6g",
+                                                       "duration_sec":  146,
+                                                       "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Mime Ramdas",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Agriculture Song",
+                                                         "id":  "30QtvdHI",
+                                                         "duration_sec":  144,
+                                                         "singers":  "Santhosh Varma, B. Ajaneesh Loknath, Sannidhanandhan",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Agriculture Song",
+                                                     "id":  "rbFLd2EQ",
+                                                     "duration_sec":  144,
+                                                     "singers":  "Sankarakumar P.S, B. Ajaneesh Loknath, Muthu Sirpi",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Agriculture Song",
+                                                      "id":  "yi3DY1Ap",
+                                                      "duration_sec":  144,
+                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Arun Kaundinya",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "karma_song",
+                      "canonical_title":  "Karma Song",
+                      "approx_duration_sec":  243,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Karma Song",
+                                                     "id":  "agszV8t-",
+                                                     "duration_sec":  243,
+                                                     "singers":  "Juno, B. Ajaneesh Loknath, Venkatesh D. C.",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Karma Song",
+                                                       "id":  "3b5ayL5v",
+                                                       "duration_sec":  240,
+                                                       "singers":  "Trilok Trivikrama, B. Ajaneesh Loknath, Venkatesh D. C.",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Karma Song",
+                                                         "id":  "oFrEbiSE",
+                                                         "duration_sec":  243,
+                                                         "singers":  "Santhosh Varma, B. Ajaneesh Loknath, Venkatesh D. C.",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Karma Song",
+                                                     "id":  "gGC8oZg6",
+                                                     "duration_sec":  243,
+                                                     "singers":  "Sankarakumar P.S, B. Ajaneesh Loknath, Venkatesh D. C.",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Karma Song",
+                                                      "id":  "ciG0hC9I",
+                                                      "duration_sec":  243,
+                                                      "singers":  "Rambabu Gosala, B. Ajaneesh Loknath, Venkatesh D. C.",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "varaha_roopam",
+                      "canonical_title":  "Varaha Roopam",
+                      "approx_duration_sec":  276,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Varaha Roopam",
+                                                     "id":  "JhHVWP54",
+                                                     "duration_sec":  276,
+                                                     "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Sai Vignesh",
+                                                     "album":  "Kantara A Legend Chapter 1 - Hindi"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Varaha Roopam",
+                                                       "id":  "C_MhtGNB",
+                                                       "duration_sec":  276,
+                                                       "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Sai Vignesh",
+                                                       "album":  "Kantara A Legend Chapter 1 - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Varaha Roopam",
+                                                         "id":  "VPjVxTRN",
+                                                         "duration_sec":  276,
+                                                         "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Sai Vignesh",
+                                                         "album":  "Kantara A Legend Chapter 1 - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Varaha Roopam",
+                                                     "id":  "ygY9wwZu",
+                                                     "duration_sec":  276,
+                                                     "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Sai Vignesh",
+                                                     "album":  "Kantara A Legend Chapter 1 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Varaha Roopam",
+                                                      "id":  "WlFOzFbf",
+                                                      "duration_sec":  276,
+                                                      "singers":  "Shasiraj Kavoor, B. Ajaneesh Loknath, Sai Vignesh",
+                                                      "album":  "Kantara A Legend Chapter 1 - Telugu"
+                                                  }
+                                   }
+                  }
+              ]
+}

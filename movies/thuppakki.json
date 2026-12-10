@@ -1,0 +1,159 @@
+﻿{
+    "movie":  "Thuppakki",
+    "movie_slug":  "thuppakki",
+    "year":  2012,
+    "music_director":  "Harris Jayaraj",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "alaikaa_laikaa",
+                      "canonical_title":  "Alaikaa Laikaa",
+                      "approx_duration_sec":  303,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Alaikaa Laikaa",
+                                                     "id":  "isYuKMo1",
+                                                     "duration_sec":  303,
+                                                     "singers":  "Javed Ali, Sayanora Philip, Sharmila",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Alaikaa Laikaa",
+                                                      "id":  "pKe8KjJq",
+                                                      "duration_sec":  303,
+                                                      "singers":  "Javed Ali, Sayanora Philip, Sharmila",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "antartica",
+                      "canonical_title":  "Antartica",
+                      "approx_duration_sec":  301,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Antartica",
+                                                     "id":  "_LRNcbzG",
+                                                     "duration_sec":  301,
+                                                     "singers":  "Vijay Prakash, Krish, Rajeev (Rap), Vijay",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Antartica",
+                                                      "id":  "R-3U0x8F",
+                                                      "duration_sec":  302,
+                                                      "singers":  "Vijay Prakash, Krish, (Rap) Devan, Vijay",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "google_google",
+                      "canonical_title":  "Google Google",
+                      "approx_duration_sec":  369,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Google Google",
+                                                     "id":  "EJP3QCEm",
+                                                     "duration_sec":  369,
+                                                     "singers":  "Vijay, Andrea Jeremiah, Krishna Iyer, Joe (Rap)",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Google Google",
+                                                      "id":  "2VuPqg7i",
+                                                      "duration_sec":  368,
+                                                      "singers":  "Vedala Hemachandra, Andrea Jeremiah",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jagdish_on_mission_theme",
+                      "canonical_title":  "Jagdish On Mission (Theme)",
+                      "approx_duration_sec":  206,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Jagdish On Mission (Theme)",
+                                                     "id":  "ZHoD3wtI",
+                                                     "duration_sec":  206,
+                                                     "singers":  "Harris Jayaraj",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Jagdish On Mission (Theme)",
+                                                      "id":  "BhIZe4T1",
+                                                      "duration_sec":  206,
+                                                      "singers":  "Harris Jayaraj",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kutti_puli_kootam",
+                      "canonical_title":  "Kutti Puli Kootam",
+                      "approx_duration_sec":  368,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kutti Puli Kootam",
+                                                     "id":  "EgferawZ",
+                                                     "duration_sec":  368,
+                                                     "singers":  "Hariharan, Tippu",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chinni Chinni Pullalu",
+                                                      "id":  "9F4tXd1Q",
+                                                      "duration_sec":  369,
+                                                      "singers":  "Hariharan, Tippu",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "poi_varavaa",
+                      "canonical_title":  "Poi Varavaa",
+                      "approx_duration_sec":  350,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Poi Varavaa",
+                                                     "id":  "IlCgKHh_",
+                                                     "duration_sec":  350,
+                                                     "singers":  "Karthik, Chinmayi Sripaada",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vellosthana",
+                                                      "id":  "HW99o_4a",
+                                                      "duration_sec":  349,
+                                                      "singers":  "Karthik, Chinmayi Sripaada",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "vennilave",
+                      "canonical_title":  "Vennilave",
+                      "approx_duration_sec":  292,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vennilave",
+                                                     "id":  "fjg1mCOp",
+                                                     "duration_sec":  292,
+                                                     "singers":  "Hariharan, Bombay Jayashri",
+                                                     "album":  "Thuppakki"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vennilave",
+                                                      "id":  "WNpo365R",
+                                                      "duration_sec":  291,
+                                                      "singers":  "Hariharan, Bombay Jayashri",
+                                                      "album":  "Thuppakki"
+                                                  }
+                                   }
+                  }
+              ]
+}

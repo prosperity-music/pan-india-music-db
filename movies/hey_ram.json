@@ -1,0 +1,201 @@
+﻿{
+    "movie":  "Hey Ram",
+    "movie_slug":  "hey_ram",
+    "year":  2000,
+    "music_director":  "Ilaiyaraaja",
+    "languages":  [
+                      "tamil",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "isaiyil_thodanguthamma",
+                      "canonical_title":  "Isaiyil Thodanguthamma",
+                      "approx_duration_sec":  345,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Isaiyil Thodanguthamma",
+                                                     "id":  "4LFkFk56",
+                                                     "duration_sec":  345,
+                                                     "singers":  "Ajay Chakraborty",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Har Koyi Samjhe (Hey Ram / Soundtrack Version)",
+                                                     "id":  "Xr7202yR",
+                                                     "duration_sec":  345,
+                                                     "singers":  "Ajay Chakravarthi",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "nee_partha",
+                      "canonical_title":  "Nee Partha",
+                      "approx_duration_sec":  289,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Nee Partha",
+                                                     "id":  "uomeugla",
+                                                     "duration_sec":  289,
+                                                     "singers":  "Hariharan, Asha Bhosle",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Akashe Jyotsna (Poem) / Janmon Ki Jwala Thi Tan Mein (Hey Ram / Soundtrack Version)",
+                                                     "id":  "NFzJTO_Z",
+                                                     "duration_sec":  288,
+                                                     "singers":  "Rani Mukerji, Asha Bhosle, Hariharan",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "polladha_madhana_paanam",
+                      "canonical_title":  "Polladha Madhana Paanam",
+                      "approx_duration_sec":  272,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Polladha Madhana Paanam",
+                                                     "id":  "5Ckf-kai",
+                                                     "duration_sec":  272,
+                                                     "singers":  "Mahalakshmi Iyer, Anupama Deshpande",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Asa Ga Madan Ban Ghusla Kasa (Hey Ram / Soundtrack Version)",
+                                                     "id":  "CJOuUsPF",
+                                                     "duration_sec":  273,
+                                                     "singers":  "Anupama Deshpande, Preeti Uttam",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "ram_ram",
+                      "canonical_title":  "Ram Ram",
+                      "approx_duration_sec":  284,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ram Ram",
+                                                     "id":  "K-piCQZV",
+                                                     "duration_sec":  284,
+                                                     "singers":  "Kamal Haasan, Shruti Haasan",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Hey ! Ram (Hey Ram / Soundtrack Version)",
+                                                     "id":  "iZjKY5LQ",
+                                                     "duration_sec":  282,
+                                                     "singers":  "Kamal Hassan, Shruti Haasan",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "ramaranalalum",
+                      "canonical_title":  "Ramaranalalum",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ramaranalalum",
+                                                     "id":  "RyX3P3PK",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Kamal Haasan, Jalimugarji",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Vaishnav Janato (Hey Ram / Soundtrack Version)",
+                                                     "id":  "Z3IXqhLo",
+                                                     "duration_sec":  247,
+                                                     "singers":  "Vibha Sharma",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "snyaas_mantra",
+                      "canonical_title":  "Snyaas Mantra",
+                      "approx_duration_sec":  226,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Snyaas Mantra",
+                                                     "id":  "0Vb_XMwf",
+                                                     "duration_sec":  226,
+                                                     "singers":  "Kamal Haasan, Hema Malini",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Sanyaas Mantra (Hey Ram / Soundtrack Version)",
+                                                     "id":  "wcQXMvnQ",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Kamal Hassan",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "vaaranam_aayiram_vaishnava_janartho",
+                      "canonical_title":  "Vaaranam Aayiram (Vaishnava Janartho)",
+                      "approx_duration_sec":  247,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vaaranam Aayiram (Vaishnava Janartho)",
+                                                     "id":  "_QUXxCoR",
+                                                     "duration_sec":  247,
+                                                     "singers":  "Kanapadikal, Vibsharma",
+                                                     "album":  "Hey Ram"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Chahe Pandit Ho Chahe Kazi Ho (Hey Ram / Soundtrack Version)",
+                                                     "id":  "3pi8oseM",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Kamal Hassan, Hariharan, Jolly Mukherjee",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "side",
+                      "canonical_title":  "Side",
+                      "approx_duration_sec":  1613,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Side",
+                                                     "id":  "SwVK4gXU",
+                                                     "duration_sec":  1613,
+                                                     "singers":  "",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "side_2",
+                      "canonical_title":  "Side",
+                      "approx_duration_sec":  1578,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Side",
+                                                     "id":  "qiz0XZn1",
+                                                     "duration_sec":  1578,
+                                                     "singers":  "",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "prem_bann_hey_ram_soundtrack_version",
+                      "canonical_title":  "Prem Bann (Hey Ram / Soundtrack Version)",
+                      "approx_duration_sec":  273,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Prem Bann (Hey Ram / Soundtrack Version)",
+                                                     "id":  "MYH2ZRZX",
+                                                     "duration_sec":  273,
+                                                     "singers":  "Preeti Uttam",
+                                                     "album":  "Hey Ram (OST)"
+                                                 }
+                                   }
+                  }
+              ]
+}

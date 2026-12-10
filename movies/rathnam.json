@@ -1,0 +1,215 @@
+﻿{
+    "movie":  "Rathnam",
+    "movie_slug":  "rathnam",
+    "year":  2024,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "vaarai_rathnam",
+                      "canonical_title":  "Vaarai Rathnam",
+                      "approx_duration_sec":  135,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vaarai Rathnam",
+                                                     "id":  "u1KHv5-s",
+                                                     "duration_sec":  135,
+                                                     "singers":  "Devi Sri Prasad, Shenbagaraj Ganesalingam",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ra Ra Rathnam",
+                                                      "id":  "K8OAp5XY",
+                                                      "duration_sec":  135,
+                                                      "singers":  "Devi Sri Prasad, Shenbagaraj Ganesalingam",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "don_t_worry_da_machi",
+                      "canonical_title":  "Don\u0027t Worry Da Machi",
+                      "approx_duration_sec":  214,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Don\u0027t Worry Da Machi",
+                                                     "id":  "q3vF3S0j",
+                                                     "duration_sec":  214,
+                                                     "singers":  "Devi Sri Prasad",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Don\u0027t Worry Ra Chiccha",
+                                                      "id":  "uz7PNL0h",
+                                                      "duration_sec":  214,
+                                                      "singers":  "Devi Sri Prasad",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ethanaala",
+                      "canonical_title":  "Ethanaala",
+                      "approx_duration_sec":  271,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ethanaala",
+                                                     "id":  "aNOs71L3",
+                                                     "duration_sec":  271,
+                                                     "singers":  "Devi Sri Prasad, Sinduri Vishal",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chebuthaava (Male)",
+                                                      "id":  "s9z0CiEr",
+                                                      "duration_sec":  271,
+                                                      "singers":  "Devi Sri Prasad, Sagar",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "uyire_en_uyire",
+                      "canonical_title":  "Uyire En Uyire",
+                      "approx_duration_sec":  185,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Uyire En Uyire",
+                                                     "id":  "EBzCiRIF",
+                                                     "duration_sec":  185,
+                                                     "singers":  "Devi Sri Prasad, Kapil Kapilan, Ranina Reddy",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Praanam Naa Praanam",
+                                                      "id":  "KtXiKIKb",
+                                                      "duration_sec":  185,
+                                                      "singers":  "Devi Sri Prasad, Kapil Kapilan, Ranina Reddy",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "yeduvaraiyo",
+                      "canonical_title":  "Yeduvaraiyo",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Yeduvaraiyo",
+                                                     "id":  "xnlRZ4t9",
+                                                     "duration_sec":  259,
+                                                     "singers":  "Devi Sri Prasad, Hariharan",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Yetuvaipo",
+                                                      "id":  "g6DSAf--",
+                                                      "duration_sec":  259,
+                                                      "singers":  "Devi Sri Prasad, Hariharan",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "endha_uyiraiyum",
+                      "canonical_title":  "Endha Uyiraiyum",
+                      "approx_duration_sec":  186,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Endha Uyiraiyum",
+                                                     "id":  "YOrrEWo0",
+                                                     "duration_sec":  186,
+                                                     "singers":  "Devi Sri Prasad, Vaikom Vijayalakshmi",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ammekaadha",
+                                                      "id":  "5mRFDS5k",
+                                                      "duration_sec":  186,
+                                                      "singers":  "Devi Sri Prasad, Mangli",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ethanaala_male",
+                      "canonical_title":  "Ethanaala (Male)",
+                      "approx_duration_sec":  271,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ethanaala (Male)",
+                                                     "id":  "gNluk9WK",
+                                                     "duration_sec":  271,
+                                                     "singers":  "Devi Sri Prasad, S.P. Charan",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chebuthaava",
+                                                      "id":  "ooGyNJg7",
+                                                      "duration_sec":  270,
+                                                      "singers":  "Devi Sri Prasad, Sinduri Vishal",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sengamalam",
+                      "canonical_title":  "Sengamalam",
+                      "approx_duration_sec":  51,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sengamalam",
+                                                     "id":  "4yymSqSj",
+                                                     "duration_sec":  51,
+                                                     "singers":  "Devi Sri Prasad, Deepthi Suresh, Abinaya Shenbagaraj, Sushmita Narasimhan, Padmaja Srinivasan",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Patchinela",
+                                                      "id":  "u3LTSHFe",
+                                                      "duration_sec":  51,
+                                                      "singers":  "Devi Sri Prasad, Deepthi Suresh, Abinaya Shenbagaraj, Sushmita Narasimhan, Padmaja Srinivasan",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "porale",
+                      "canonical_title":  "Porale",
+                      "approx_duration_sec":  45,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Porale",
+                                                     "id":  "5VMtSnak",
+                                                     "duration_sec":  45,
+                                                     "singers":  "Devi Sri Prasad, S.P. Abhishek",
+                                                     "album":  "Rathnam (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kaalama",
+                                                      "id":  "m-vtAekW",
+                                                      "duration_sec":  45,
+                                                      "singers":  "Devi Sri Prasad, Deepthi Suresh, Abinaya Shenbagaraj, Sushmita Narasimhan, Padmaja Srinivasan",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ammekaadha_extended_version",
+                      "canonical_title":  "Ammekaadha (Extended Version)",
+                      "approx_duration_sec":  138,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ammekaadha (Extended Version)",
+                                                      "id":  "sgEtj1CK",
+                                                      "duration_sec":  138,
+                                                      "singers":  "Devi Sri Prasad, Mangli",
+                                                      "album":  "Rathnam"
+                                                  }
+                                   }
+                  }
+              ]
+}

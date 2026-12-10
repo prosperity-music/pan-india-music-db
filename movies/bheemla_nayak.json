@@ -1,0 +1,137 @@
+﻿{
+    "movie":  "Bheemla Nayak",
+    "movie_slug":  "bheemla_nayak",
+    "year":  2022,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "adavi_gusagusalu",
+                      "canonical_title":  "Adavi Gusagusalu",
+                      "approx_duration_sec":  280,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Adavi Gusagusalu",
+                                                      "id":  "PUOPHLO3",
+                                                      "duration_sec":  280,
+                                                      "singers":  "Manisha Eerabathini, Sri Krishna",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "bheemla_nayak_title_song",
+                      "canonical_title":  "Bheemla Nayak - Title Song",
+                      "approx_duration_sec":  310,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Bheemla Nayak - Title Song",
+                                                      "id":  "xWkUoLRP",
+                                                      "duration_sec":  310,
+                                                      "singers":  "Thaman S, Prudhvi Chandra, Ram Miriyala",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "antha_ishtam",
+                      "canonical_title":  "Antha Ishtam",
+                      "approx_duration_sec":  226,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Antha Ishtam",
+                                                      "id":  "IK0dQBGW",
+                                                      "duration_sec":  226,
+                                                      "singers":  "K. S. Chithra",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "la_la_bheemla",
+                      "canonical_title":  "La La Bheemla",
+                      "approx_duration_sec":  147,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "La La Bheemla",
+                                                      "id":  "vU8MS3fv",
+                                                      "duration_sec":  147,
+                                                      "singers":  "Arun Kaundinya, Pawan Kalyan, Nithya Menen",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "o_sandamama",
+                      "canonical_title":  "O Sandamama",
+                      "approx_duration_sec":  153,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "O Sandamama",
+                                                      "id":  "dpbIG1Mp",
+                                                      "duration_sec":  153,
+                                                      "singers":  "Mohana Bhogaraju",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "adavi_thalli_maata_essence_of_bheemla_nayak",
+                      "canonical_title":  "Adavi Thalli Maata (Essence Of Bheemla Nayak)",
+                      "approx_duration_sec":  150,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Adavi Thalli Maata (Essence Of Bheemla Nayak)",
+                                                      "id":  "HNtxRvh_",
+                                                      "duration_sec":  150,
+                                                      "singers":  "Kummari Durgavva, Sahiti Chaganti",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "bheemla_back_on_duty",
+                      "canonical_title":  "Bheemla Back On Duty",
+                      "approx_duration_sec":  242,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Bheemla Back On Duty",
+                                                      "id":  "pC_YFjXu",
+                                                      "duration_sec":  242,
+                                                      "singers":  "Vaishnavi Kovvuri, Pratyusha Pallapothu, Rachita Rayaprolu, Parnika Manya, Rita Thyagarajan, Lakshmi Meghana",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "la_la_bheemla_dj_version",
+                      "canonical_title":  "La La Bheemla - DJ Version",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "La La Bheemla - DJ Version",
+                                                      "id":  "QqRx0E1K",
+                                                      "duration_sec":  210,
+                                                      "singers":  "Arun Kaundinya",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "glimpse_of_bheemla_nayak",
+                      "canonical_title":  "Glimpse Of Bheemla Nayak",
+                      "approx_duration_sec":  59,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Glimpse Of Bheemla Nayak",
+                                                      "id":  "K9O-9_Iw",
+                                                      "duration_sec":  59,
+                                                      "singers":  "Pawan Kalyan",
+                                                      "album":  "Bheemla Nayak"
+                                                  }
+                                   }
+                  }
+              ]
+}

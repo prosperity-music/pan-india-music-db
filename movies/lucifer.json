@@ -1,0 +1,81 @@
+﻿{
+    "movie":  "Lucifer",
+    "movie_slug":  "lucifer",
+    "year":  2019,
+    "music_director":  "Deepak Dev",
+    "languages":  [
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "varika_varika",
+                      "canonical_title":  "Varika Varika",
+                      "approx_duration_sec":  270,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Varika Varika",
+                                                         "id":  "HiKepxkh",
+                                                         "duration_sec":  270,
+                                                         "singers":  "Murali Gopy",
+                                                         "album":  "Lucifer"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "kadavule_pole",
+                      "canonical_title":  "Kadavule Pole",
+                      "approx_duration_sec":  204,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Kadavule Pole",
+                                                         "id":  "QPttn97k",
+                                                         "duration_sec":  204,
+                                                         "singers":  "Karthik, Bharadwaj",
+                                                         "album":  "Lucifer"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "raftaara",
+                      "canonical_title":  "Raftaara",
+                      "approx_duration_sec":  376,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Raftaara",
+                                                         "id":  "7UjniJ2X",
+                                                         "duration_sec":  376,
+                                                         "singers":  "Jyotsna Radhakrishnan",
+                                                         "album":  "Lucifer"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "empurane",
+                      "canonical_title":  "Empurane",
+                      "approx_duration_sec":  209,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Empurane",
+                                                         "id":  "PXWa_ran",
+                                                         "duration_sec":  209,
+                                                         "singers":  "Usha Uthup",
+                                                         "album":  "Lucifer"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "l_anthem",
+                      "canonical_title":  "L Anthem",
+                      "approx_duration_sec":  210,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "L Anthem",
+                                                         "id":  "KtpDMIfE",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Usha Uthup",
+                                                         "album":  "Lucifer"
+                                                     }
+                                   }
+                  }
+              ]
+}

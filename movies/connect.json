@@ -1,0 +1,41 @@
+﻿{
+    "movie":  "Connect",
+    "movie_slug":  "connect",
+    "year":  2022,
+    "music_director":  "Prithvi Chandrasekhar",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "naan_varaigira_vaanam",
+                      "canonical_title":  "Naan Varaigira Vaanam (From \"Connect\")",
+                      "approx_duration_sec":  255,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Naan Varaigira Vaanam (From \"Connect\")",
+                                                     "id":  "7dMuiRx5",
+                                                     "duration_sec":  255,
+                                                     "singers":  "Prithvi Chandrasekhar, Uthara Unnikrishnan, Unnikrishnan",
+                                                     "album":  "Naan Varaigira Vaanam (From \"Connect\")"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nay Geesina Gaganam (From \"Connect (Telugu)\")",
+                                                      "id":  "nialozyM",
+                                                      "duration_sec":  255,
+                                                      "singers":  "Prithvi Chandrasekhar, Uthara Unnikrishnan, Unnikrishnan",
+                                                      "album":  "Nay Geesina Gaganam (From \"Connect (Telugu)\")"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Ye Neela Neela Ambar (From \"Connect\")",
+                                                     "id":  "3upfN8Z-",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Haniya Nafisa, Benny Dayal, Prithvi Chandrasekhar",
+                                                     "album":  "Ye Neela Neela Ambar (From \"Connect\")"
+                                                 }
+                                   }
+                  }
+              ]
+}

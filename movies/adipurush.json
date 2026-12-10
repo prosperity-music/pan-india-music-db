@@ -1,0 +1,225 @@
+﻿{
+    "movie":  "Adipurush",
+    "movie_slug":  "adipurush",
+    "year":  2023,
+    "music_director":  "Ajay–Atul / Sachet–Parampara",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "jai_shri_ram",
+                      "canonical_title":  "Jai Shri Ram",
+                      "approx_duration_sec":  212,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jai Shri Ram",
+                                                     "id":  "9pmdMvLK",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Ajay-Atul, Manoj Muntashir",
+                                                     "album":  "Adipurush"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Jai Shri Ram",
+                                                       "id":  "cb-oBt2F",
+                                                       "duration_sec":  212,
+                                                       "singers":  "Ajay-Atul, V. Nagendra Prasad, Manoj Muntashir",
+                                                       "album":  "Adipurush - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Jai Shri Ram",
+                                                         "id":  "sOY4aGb3",
+                                                         "duration_sec":  212,
+                                                         "singers":  "Ajay-Atul, Mankompu Gopalakrishnan, Manoj Muntashir",
+                                                         "album":  "Adipurush - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Jai Shri Ram",
+                                                     "id":  "3XEW8neK",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Ajay-Atul, G. Muralidaren, Manoj Muntashir",
+                                                     "album":  "Adipurush - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Jai Shri Ram",
+                                                      "id":  "1hxpE1PG",
+                                                      "duration_sec":  212,
+                                                      "singers":  "Ajay-Atul, Ramajogayya Sastry, Manoj Muntashir",
+                                                      "album":  "Adipurush - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "shivoham",
+                      "canonical_title":  "Shivoham",
+                      "approx_duration_sec":  236,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Shivoham",
+                                                     "id":  "lnG1WIUp",
+                                                     "duration_sec":  236,
+                                                     "singers":  "Ajay-Atul, Manoj Muntashir, Ajay Gogavale",
+                                                     "album":  "Adipurush"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Shivoham",
+                                                       "id":  "ipnZhFfR",
+                                                       "duration_sec":  236,
+                                                       "singers":  "Ajay-Atul, V. Nagendra Prasad, Haricharan",
+                                                       "album":  "Adipurush - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Shivoham",
+                                                         "id":  "NjOa-i3V",
+                                                         "duration_sec":  236,
+                                                         "singers":  "Ajay-Atul, Mankompu Gopalakrishnan, Haricharan",
+                                                         "album":  "Adipurush - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Shivoham",
+                                                     "id":  "aIiOIrmt",
+                                                     "duration_sec":  236,
+                                                     "singers":  "Ajay-Atul, Haricharan, Ilango Krishan",
+                                                     "album":  "Adipurush - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Shivoham",
+                                                      "id":  "AX7Yli1m",
+                                                      "duration_sec":  236,
+                                                      "singers":  "Ajay-Atul, Ramajogayya Sastry, Haricharan",
+                                                      "album":  "Adipurush - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tu_hai_sheetal_dhaara",
+                      "canonical_title":  "Tu Hai Sheetal Dhaara",
+                      "approx_duration_sec":  201,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tu Hai Sheetal Dhaara",
+                                                     "id":  "5qNxuJcD",
+                                                     "duration_sec":  201,
+                                                     "singers":  "Ajay-Atul, Sonu Nigam, Shreya Ghoshal",
+                                                     "album":  "Adipurush"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ninna Araso Nanage",
+                                                       "id":  "v_u3-D5t",
+                                                       "duration_sec":  201,
+                                                       "singers":  "Ajay-Atul, Karthik, Shweta Mohan",
+                                                       "album":  "Adipurush - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Pranaya Dhara",
+                                                         "id":  "s_PIslnb",
+                                                         "duration_sec":  201,
+                                                         "singers":  "Ajay-Atul, Karthik, Shweta Mohan",
+                                                         "album":  "Adipurush - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Gnazhal Gnazhal Malare",
+                                                     "id":  "mBWaC5PK",
+                                                     "duration_sec":  201,
+                                                     "singers":  "Ajay-Atul, Karthik, Shweta Mohan",
+                                                     "album":  "Adipurush - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Priya Mithunam",
+                                                      "id":  "9_DEHqU4",
+                                                      "duration_sec":  201,
+                                                      "singers":  "Ajay-Atul, Karthik, Shweta Mohan",
+                                                      "album":  "Adipurush - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "huppa_huiya",
+                      "canonical_title":  "Huppa Huiya",
+                      "approx_duration_sec":  223,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Huppa Huiya",
+                                                     "id":  "aZoTWkDB",
+                                                     "duration_sec":  223,
+                                                     "singers":  "Ajay-Atul, Manoj Muntashir, Sukhwinder Singh",
+                                                     "album":  "Adipurush"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Huppa Huiya",
+                                                       "id":  "pW1cY4-t",
+                                                       "duration_sec":  223,
+                                                       "singers":  "Ajay-Atul, Kaviraj, Sukhwinder Singh",
+                                                       "album":  "Adipurush - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Huppa Huiya",
+                                                         "id":  "t_L77wiQ",
+                                                         "duration_sec":  223,
+                                                         "singers":  "Ajay-Atul, Mankompu Gopalakrishnan, Sukhwinder Singh",
+                                                         "album":  "Adipurush - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Huppa Huiya",
+                                                     "id":  "HRWVyWDH",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Ajay-Atul, Sukhwinder Singh, Ilango Krishan",
+                                                     "album":  "Adipurush - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Huppa Huiya",
+                                                      "id":  "4eN9cFxl",
+                                                      "duration_sec":  223,
+                                                      "singers":  "Ajay-Atul, Ramajogayya Sastry, Sukhwinder Singh",
+                                                      "album":  "Adipurush - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ram_siya_ram",
+                      "canonical_title":  "Ram Siya Ram",
+                      "approx_duration_sec":  230,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ram Siya Ram",
+                                                     "id":  "dBM1AsPC",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Sachet-Parampara, Sachet Tandon, Parampara Tandon",
+                                                     "album":  "Adipurush"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ram Sita Ram",
+                                                       "id":  "9fjJVeg6",
+                                                       "duration_sec":  230,
+                                                       "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
+                                                       "album":  "Adipurush - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ram Sita Ram",
+                                                         "id":  "dDeb0aLN",
+                                                         "duration_sec":  230,
+                                                         "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
+                                                         "album":  "Adipurush - Malayalam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Ram Sita Ram",
+                                                     "id":  "2fcOwXFN",
+                                                     "duration_sec":  230,
+                                                     "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
+                                                     "album":  "Adipurush - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ram Sita Ram",
+                                                      "id":  "pBN-tHyu",
+                                                      "duration_sec":  230,
+                                                      "singers":  "Sachet-Parampara, Karthik, Parampara Tandon",
+                                                      "album":  "Adipurush - Telugu"
+                                                  }
+                                   }
+                  }
+              ]
+}

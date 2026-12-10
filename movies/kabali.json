@@ -1,0 +1,202 @@
+﻿{
+    "movie":  "Kabali",
+    "movie_slug":  "kabali",
+    "year":  2016,
+    "music_director":  "Santhosh Narayanan",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "jag_hai_ye_dabang_ka",
+                      "canonical_title":  "Jag Hai Ye Dabang Ka",
+                      "approx_duration_sec":  244,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jag Hai Ye Dabang Ka",
+                                                     "id":  "FlxQSzIE",
+                                                     "duration_sec":  244,
+                                                     "singers":  "Santhosh Narayanan, Shankar Mahadevan, Rohit Fernandes",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Ulagam Oruvanukka",
+                                                     "id":  "YjE8WNz8",
+                                                     "duration_sec":  242,
+                                                     "singers":  "Santhosh Narayanan, Roshan Jamrock, Ananthu, Gaana Bala",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Okadae Okadokkadae",
+                                                      "id":  "zSW0joDC",
+                                                      "duration_sec":  243,
+                                                      "singers":  "Santhosh Narayanan, Ananthu, Roshan Jamrock, Vasudevan, Senthil Das, Sam, Sunderrajan, Balaji, Murali",
+                                                      "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jadoo_rawan_rawan",
+                      "canonical_title":  "Jadoo Rawan Rawan",
+                      "approx_duration_sec":  270,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jadoo Rawan Rawan",
+                                                     "id":  "0iKkaYCP",
+                                                     "duration_sec":  270,
+                                                     "singers":  "Santhosh Narayanan, Pradeep Kumar, Shreya Goshal, Ananthu, Sanjana Kalmanje",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Gunde Ninda Yenno",
+                                                      "id":  "aTXUzzLq",
+                                                      "duration_sec":  264,
+                                                      "singers":  "Santhosh Narayanan, Ananthu, Pradeep Kumar, Swetha Mohan",
+                                                      "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "veeron_ki_bheed_men",
+                      "canonical_title":  "Veeron Ki Bheed Men",
+                      "approx_duration_sec":  197,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Veeron Ki Bheed Men",
+                                                     "id":  "7u8b_VQw",
+                                                     "duration_sec":  197,
+                                                     "singers":  "Santhosh Narayanan, Francois Castellino",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Veera Thurandhara",
+                                                     "id":  "vz8mGHyR",
+                                                     "duration_sec":  197,
+                                                     "singers":  "Santhosh Narayanan, Roshan Jamrock, Lawrence R, Gaana Bala, Pradeep Kumar",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ugra Trinetruda",
+                                                      "id":  "lMIUysO0",
+                                                      "duration_sec":  197,
+                                                      "singers":  "Santhosh Narayanan, Ganesh Ram, Roshan Jamrock",
+                                                      "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "taare_saare_chhup_gae",
+                      "canonical_title":  "Taare Saare Chhup Gae",
+                      "approx_duration_sec":  290,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Taare Saare Chhup Gae",
+                                                     "id":  "TotlD4P4",
+                                                     "duration_sec":  290,
+                                                     "singers":  "Santhosh Narayanan, Pradeep Kumar",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vaanam Paarthen",
+                                                     "id":  "4fgozQhG",
+                                                     "duration_sec":  292,
+                                                     "singers":  "Santhosh Narayanan, Pradeep Kumar",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kalavani O Nadhi",
+                                                      "id":  "G5iMyCaL",
+                                                      "duration_sec":  290,
+                                                      "singers":  "Santhosh Narayanan, Pradeep Kumar",
+                                                      "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aag_hun_main",
+                      "canonical_title":  "Aag Hun Main",
+                      "approx_duration_sec":  216,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aag Hun Main",
+                                                     "id":  "f4B-OELT",
+                                                     "duration_sec":  216,
+                                                     "singers":  "Santhosh Narayanan, Suraj Jagan, Arunraja Kamaraj",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Neruppu Da",
+                                                     "id":  "Cg2utgKW",
+                                                     "duration_sec":  217,
+                                                     "singers":  "Santhosh Narayanan, Arunraja Kamaraj",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nippu Ra",
+                                                      "id":  "qR6IJiwK",
+                                                      "duration_sec":  218,
+                                                      "singers":  "Santhosh Narayanan, Arunraja Kamaraj",
+                                                      "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "maya_nadhi",
+                      "canonical_title":  "Maya Nadhi",
+                      "approx_duration_sec":  275,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Maya Nadhi",
+                                                     "id":  "yenltJ9H",
+                                                     "duration_sec":  275,
+                                                     "singers":  "Santhosh Narayanan, Ananthu, Pradeep Kumar, Swetha Mohan",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "thoondil_meen_bonus_track",
+                      "canonical_title":  "Thoondil Meen (Bonus Track)",
+                      "approx_duration_sec":  296,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thoondil Meen (Bonus Track)",
+                                                     "id":  "KA7yGuAu",
+                                                     "duration_sec":  296,
+                                                     "singers":  "Pradeep Kumar, Kalyani, Dhee",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "neruppu_da_feat_jhanu",
+                      "canonical_title":  "Neruppu Da Feat. Jhanu",
+                      "approx_duration_sec":  253,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Neruppu Da Feat. Jhanu",
+                                                     "id":  "iT8VvrEl",
+                                                     "duration_sec":  253,
+                                                     "singers":  "Jhanu",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kabali_teaser",
+                      "canonical_title":  "Kabali Teaser",
+                      "approx_duration_sec":  75,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kabali Teaser",
+                                                     "id":  "-eW9ETkR",
+                                                     "duration_sec":  75,
+                                                     "singers":  "Rajinikanth",
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,138 @@
+﻿{
+    "movie":  "Yuvarathnaa",
+    "movie_slug":  "yuvarathnaa",
+    "year":  2021,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "kannada",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "power_of_youth",
+                      "canonical_title":  "Power Of Youth",
+                      "approx_duration_sec":  297,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Power Of Youth",
+                                                       "id":  "E2wbvXdc",
+                                                       "duration_sec":  297,
+                                                       "singers":  "Santhosh Ananddram, Thaman S, Nakash Aziz",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Power Of Youth",
+                                                      "id":  "y8I2kYYT",
+                                                      "duration_sec":  297,
+                                                      "singers":  "Thaman S, Ramajogayya Sastry, Nakash Aziz",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "neenaade_naa",
+                      "canonical_title":  "Neenaade Naa",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Neenaade Naa",
+                                                       "id":  "twpSFA_c",
+                                                       "duration_sec":  252,
+                                                       "singers":  "Ghouse Peer, Thaman S, Armaan Malik, Shreya Ghoshal",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Aarambame",
+                                                      "id":  "2FVHjQ_-",
+                                                      "duration_sec":  252,
+                                                      "singers":  "Thaman S, Armaan Malik, Ramajogayya Sastry, Shreya Ghoshal",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "oorigobba_raaja",
+                      "canonical_title":  "Oorigobba Raaja (From \"Yuvarathnaa (Kannada)\")",
+                      "approx_duration_sec":  219,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Oorigobba Raaja (From \"Yuvarathnaa (Kannada)\")",
+                                                       "id":  "e6AzUtFX",
+                                                       "duration_sec":  219,
+                                                       "singers":  "Puneeth Rajkumar, Santhosh Ananddram, Thaman S, Ramya Behara",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Oorikokka Raaja (From \"Yuvarathnaa (Telugu)\")",
+                                                      "id":  "zNlSGEEM",
+                                                      "duration_sec":  219,
+                                                      "singers":  "Kalyan Chakravarthy, Thaman S, Dinker, Ramya Behara",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "paatashaala",
+                      "canonical_title":  "Paatashaala (From \"Yuvarathnaa (Kannada)\")",
+                      "approx_duration_sec":  321,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Paatashaala (From \"Yuvarathnaa (Kannada)\")",
+                                                       "id":  "c9wddA3n",
+                                                       "duration_sec":  321,
+                                                       "singers":  "Santhosh Ananddram, Thaman S, Vijay Prakash",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Paatashaala (From \"Yuvarathnaa (Telugu)\")",
+                                                      "id":  "jSFAyZI_",
+                                                      "duration_sec":  321,
+                                                      "singers":  "Kalyan Chakravarthy, Thaman S, Vishal Mishra",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "feel_the_power_kannada",
+                      "canonical_title":  "Feel The Power - Kannada (From \"Yuvarathnaa\")",
+                      "approx_duration_sec":  243,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Feel The Power - Kannada (From \"Yuvarathnaa\")",
+                                                       "id":  "2skoE2km",
+                                                       "duration_sec":  243,
+                                                       "singers":  "Santhosh Ananddram, Thaman S, Shashank Sheshagiri",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Feel The Power (From \"Yuvarathnaa - Telugu\")",
+                                                      "id":  "38rf54Bd",
+                                                      "duration_sec":  243,
+                                                      "singers":  "Kalyan Chakravarthy, Thaman S and Revanth, Revanth",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "power_of_youth_teaser",
+                      "canonical_title":  "Power Of Youth (Teaser)",
+                      "approx_duration_sec":  45,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Power Of Youth (Teaser)",
+                                                       "id":  "Pyd0elo3",
+                                                       "duration_sec":  45,
+                                                       "singers":  "Santhosh Ananddram, Thaman S, Nakash Aziz",
+                                                       "album":  "Yuvarathnaa (Kannada) [Original Motion Picture Soundtrack]"
+                                                   },
+                                       "telugu":  {
+                                                      "title":  "Power Of Youth (Teaser)",
+                                                      "id":  "19_fvX0C",
+                                                      "duration_sec":  45,
+                                                      "singers":  "Thaman S, Ramajogayya Sastry, Nakash Aziz",
+                                                      "album":  "Yuvarathnaa (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  }
+              ]
+}

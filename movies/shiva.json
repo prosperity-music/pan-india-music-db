@@ -1,0 +1,117 @@
+﻿{
+    "movie":  "Shiva",
+    "movie_slug":  "shiva",
+    "year":  1989,
+    "music_director":  "Ilaiyaraaja",
+    "languages":  [
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "botany",
+                      "canonical_title":  "Botany",
+                      "approx_duration_sec":  266,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Botany",
+                                                      "id":  "LQZshhfJ",
+                                                      "duration_sec":  266,
+                                                      "singers":  "S. P. Balasubrahmanyam, S.P. Sailaja",
+                                                      "album":  "Shiva"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Botany",
+                                                     "id":  "LQZshhfJ",
+                                                     "duration_sec":  266,
+                                                     "singers":  "S. P. Balasubrahmanyam, S.P. Sailaja",
+                                                     "album":  "Shiva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "anando",
+                      "canonical_title":  "Anando",
+                      "approx_duration_sec":  269,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Anando",
+                                                      "id":  "emPFUPoI",
+                                                      "duration_sec":  269,
+                                                      "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                      "album":  "Shiva"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Anando",
+                                                     "id":  "emPFUPoI",
+                                                     "duration_sec":  269,
+                                                     "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                     "album":  "Shiva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "enniyalo",
+                      "canonical_title":  "Enniyalo",
+                      "approx_duration_sec":  258,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Enniyalo",
+                                                      "id":  "psxmDrh5",
+                                                      "duration_sec":  258,
+                                                      "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                      "album":  "Shiva"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Enniyalo",
+                                                     "id":  "psxmDrh5",
+                                                     "duration_sec":  258,
+                                                     "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                     "album":  "Shiva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sarasalu",
+                      "canonical_title":  "Sarasalu",
+                      "approx_duration_sec":  307,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sarasalu",
+                                                      "id":  "iBbLfBJq",
+                                                      "duration_sec":  307,
+                                                      "singers":  "Mano, S. Janaki",
+                                                      "album":  "Shiva"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Sarasalu",
+                                                     "id":  "iBbLfBJq",
+                                                     "duration_sec":  307,
+                                                     "singers":  "Mano, S. Janaki",
+                                                     "album":  "Shiva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kissme_hello",
+                      "canonical_title":  "Kissme Hello",
+                      "approx_duration_sec":  270,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Kissme Hello",
+                                                      "id":  "PUGFHzIS",
+                                                      "duration_sec":  270,
+                                                      "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                      "album":  "Shiva"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Kissme Hello",
+                                                     "id":  "PUGFHzIS",
+                                                     "duration_sec":  270,
+                                                     "singers":  "S. P. Balasubrahmanyam, K. S. Chithra",
+                                                     "album":  "Shiva"
+                                                 }
+                                   }
+                  }
+              ]
+}

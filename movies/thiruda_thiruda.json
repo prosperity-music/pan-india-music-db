@@ -1,0 +1,279 @@
+﻿{
+    "movie":  "Thiruda Thiruda",
+    "movie_slug":  "thiruda_thiruda",
+    "year":  1993,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "kannum_kannum",
+                      "canonical_title":  "Kannum Kannum",
+                      "approx_duration_sec":  249,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kannum Kannum",
+                                                     "id":  "ehCDzBrw",
+                                                     "duration_sec":  249,
+                                                     "singers":  "A.R. Rahman, Mano",
+                                                     "album":  "Thiruda Thiruda"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Hum Bhi Tum Bhi",
+                                                     "id":  "cQ6BRRLG",
+                                                     "duration_sec":  249,
+                                                     "singers":  "A.R. Rahman, Udit Narayan, Mano",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "rasathi",
+                      "canonical_title":  "Rasathi",
+                      "approx_duration_sec":  276,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Rasathi",
+                                                     "id":  "eWL_8GsD",
+                                                     "duration_sec":  276,
+                                                     "singers":  "A.R. Rahman, Shahul Hameed",
+                                                     "album":  "Thiruda Thiruda"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kotta Bangaru Lokam",
+                                                      "id":  "AKUDym89",
+                                                      "duration_sec":  278,
+                                                      "singers":  "A.R. Rahman, Mano, K. S. Chithra",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "konjam_nilavu",
+                      "canonical_title":  "Konjam Nilavu",
+                      "approx_duration_sec":  350,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Konjam Nilavu",
+                                                     "id":  "b4rNmAUl",
+                                                     "duration_sec":  350,
+                                                     "singers":  "A.R. Rahman, Chandralekha Annupamaa, Suresh Peters",
+                                                     "album":  "Thiruda Thiruda"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Chandralekha",
+                                                     "id":  "moOZbLXh",
+                                                     "duration_sec":  349,
+                                                     "singers":  "A.R. Rahman, Anupama",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "veerapandi_kotayyile",
+                      "canonical_title":  "Veerapandi Kotayyile",
+                      "approx_duration_sec":  391,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Veerapandi Kotayyile",
+                                                     "id":  "6-bjxE3B",
+                                                     "duration_sec":  391,
+                                                     "singers":  "A.R. Rahman, Unni Menon, Mano, K. S. Chithra",
+                                                     "album":  "Thiruda Thiruda"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "putham_puthu_bhoomi",
+                      "canonical_title":  "Putham Puthu Bhoomi",
+                      "approx_duration_sec":  286,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Putham Puthu Bhoomi",
+                                                     "id":  "7MZQ6S3Q",
+                                                     "duration_sec":  286,
+                                                     "singers":  "A.R. Rahman, Mano, K. S. Chithra",
+                                                     "album":  "Thiruda Thiruda"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thee Thee Theeyanee",
+                                                      "id":  "fvQm3CYC",
+                                                      "duration_sec":  287,
+                                                      "singers":  "A.R. Rahman, Sujatha Mohan",
+                                                      "album":  "Donga Donga"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Jhoom Jhoom Nacho",
+                                                     "id":  "F5x0qe24",
+                                                     "duration_sec":  287,
+                                                     "singers":  "A.R. Rahman, S.P. Balasubrahmanyam, K. S. Chithra",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "thee_thee",
+                      "canonical_title":  "Thee Thee",
+                      "approx_duration_sec":  297,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thee Thee",
+                                                     "id":  "ZruJOu0p",
+                                                     "duration_sec":  297,
+                                                     "singers":  "A.R. Rahman, Carolene, Noel James",
+                                                     "album":  "Thiruda Thiruda"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Dil Hai Sanam Dil",
+                                                     "id":  "43CsOJMG",
+                                                     "duration_sec":  298,
+                                                     "singers":  "A.R. Rahman, Sujatha Mohan",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "veera_bobbili_kotalo",
+                      "canonical_title":  "Veera Bobbili Kotalo",
+                      "approx_duration_sec":  383,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Veera Bobbili Kotalo",
+                                                      "id":  "IatTpO0i",
+                                                      "duration_sec":  383,
+                                                      "singers":  "A.R. Rahman, Unni Menon, K. S. Chithra, Mano",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kanulu_kanulanu",
+                      "canonical_title":  "Kanulu Kanulanu",
+                      "approx_duration_sec":  243,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Kanulu Kanulanu",
+                                                      "id":  "dXruWleH",
+                                                      "duration_sec":  243,
+                                                      "singers":  "A.R. Rahman, Mano",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aakatayi_okkadanta",
+                      "canonical_title":  "Aakatayi Okkadanta",
+                      "approx_duration_sec":  56,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Aakatayi Okkadanta",
+                                                      "id":  "JCFwgv_5",
+                                                      "duration_sec":  56,
+                                                      "singers":  "A.R. Rahman, G.V. Prakash Kumar",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "konchem_neeru_konchem_nippu",
+                      "canonical_title":  "Konchem Neeru Konchem Nippu",
+                      "approx_duration_sec":  341,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Konchem Neeru Konchem Nippu",
+                                                      "id":  "lAUKRv49",
+                                                      "duration_sec":  341,
+                                                      "singers":  "A.R. Rahman, Anupama",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "eatilona_sepalanta",
+                      "canonical_title":  "Eatilona Sepalanta",
+                      "approx_duration_sec":  85,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Eatilona Sepalanta",
+                                                      "id":  "pPTwVroR",
+                                                      "duration_sec":  85,
+                                                      "singers":  "A.R. Rahman, Srinivas, Suresh Peters",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "seetaaloo_nuvveleka",
+                      "canonical_title":  "Seetaaloo Nuvveleka",
+                      "approx_duration_sec":  267,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Seetaaloo Nuvveleka",
+                                                      "id":  "feFtk8yn",
+                                                      "duration_sec":  267,
+                                                      "singers":  "A.R. Rahman, Shahul Hameed",
+                                                      "album":  "Donga Donga"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "zor_lagaa",
+                      "canonical_title":  "Zor Lagaa",
+                      "approx_duration_sec":  91,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Zor Lagaa",
+                                                     "id":  "27prempo",
+                                                     "duration_sec":  91,
+                                                     "singers":  "A.R. Rahman, Sriniwas, Suresh Peters",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "pyar_kabhi_na_todenge",
+                      "canonical_title":  "Pyar Kabhi Na Todenge",
+                      "approx_duration_sec":  396,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Pyar Kabhi Na Todenge",
+                                                     "id":  "usZKK4y2",
+                                                     "duration_sec":  396,
+                                                     "singers":  "A.R. Rahman, Udit Narayan, Mano, K. S. Chithra",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "chor_chor",
+                      "canonical_title":  "Chor Chor",
+                      "approx_duration_sec":  62,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chor Chor",
+                                                     "id":  "OHBwrEdp",
+                                                     "duration_sec":  62,
+                                                     "singers":  "A.R. Rahman, G.V. Prakash Kumar",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "theme_music",
+                      "canonical_title":  "Theme Music",
+                      "approx_duration_sec":  317,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Theme Music",
+                                                     "id":  "ENgFBN1N",
+                                                     "duration_sec":  317,
+                                                     "singers":  "A.R. Rahman, Instrumental",
+                                                     "album":  "Chor Chor"
+                                                 }
+                                   }
+                  }
+              ]
+}

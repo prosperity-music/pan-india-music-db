@@ -1,0 +1,96 @@
+﻿{
+    "movie":  "Vidaamuyarchi",
+    "movie_slug":  "vidaamuyarchi",
+    "year":  2025,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "sawadeeka",
+                      "canonical_title":  "Sawadeeka",
+                      "approx_duration_sec":  204,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sawadeeka",
+                                                     "id":  "AAvWxzAy",
+                                                     "duration_sec":  204,
+                                                     "singers":  "Anirudh Ravichander, Anthony Daasan, Arivu",
+                                                     "album":  "Vidaamuyarchi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Sawadeeka",
+                                                      "id":  "Vvd3m55m",
+                                                      "duration_sec":  204,
+                                                      "singers":  "Anirudh Ravichander, Anthony Daasan",
+                                                      "album":  "Pattudala"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thaniye",
+                      "canonical_title":  "Thaniye",
+                      "approx_duration_sec":  199,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thaniye",
+                                                     "id":  "jUFHCP0g",
+                                                     "duration_sec":  199,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vidaamuyarchi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Manase",
+                                                      "id":  "QSh5ZLki",
+                                                      "duration_sec":  199,
+                                                      "singers":  "Anirudh Ravichander, Yasaswi Kondepudi, Srinivasa Mouli",
+                                                      "album":  "Pattudala"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "pathikichu",
+                      "canonical_title":  "Pathikichu",
+                      "approx_duration_sec":  208,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pathikichu",
+                                                     "id":  "lYf3uzEZ",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Anirudh Ravichander, Yogi Sekar, Amogh Balaji",
+                                                     "album":  "Vidaamuyarchi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Pattudala",
+                                                      "id":  "7uAwJfhm",
+                                                      "duration_sec":  208,
+                                                      "singers":  "Anirudh Ravichander, Saatvik G Rao, Amogh Balaji",
+                                                      "album":  "Pattudala"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "perseverance_theme",
+                      "canonical_title":  "Perseverance Theme",
+                      "approx_duration_sec":  174,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Perseverance Theme",
+                                                     "id":  "-DfCElyI",
+                                                     "duration_sec":  174,
+                                                     "singers":  "Amogh Balaji, Anirudh Ravichander",
+                                                     "album":  "Vidaamuyarchi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Perseverance Theme",
+                                                      "id":  "eAzfLy6X",
+                                                      "duration_sec":  174,
+                                                      "singers":  "Anirudh Ravichander, Amogh Balaji",
+                                                      "album":  "Pattudala"
+                                                  }
+                                   }
+                  }
+              ]
+}

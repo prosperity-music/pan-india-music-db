@@ -1,0 +1,225 @@
+﻿{
+    "movie":  "Tiger Nageswara Rao",
+    "movie_slug":  "tiger_nageswara_rao",
+    "year":  2023,
+    "music_director":  "G. V. Prakash Kumar",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "ek_dum_ek_dum",
+                      "canonical_title":  "Ek Dum Ek Dum",
+                      "approx_duration_sec":  260,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ek Dum Ek Dum",
+                                                     "id":  "Jj_jBlPv",
+                                                     "duration_sec":  260,
+                                                     "singers":  "G.V. Prakash Kumar, Shahid Mallya",
+                                                     "album":  "Tiger Nageswara Rao (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ek Dum Ek Dum",
+                                                       "id":  "E95WnrkD",
+                                                       "duration_sec":  260,
+                                                       "singers":  "G.V. Prakash Kumar, Aniruddha Sastry",
+                                                       "album":  "Tiger Nageswara Rao (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ek Dum Ek Dum",
+                                                         "id":  "0H8of3Ei",
+                                                         "duration_sec":  260,
+                                                         "singers":  "G.V. Prakash Kumar, Santosh Hariharan",
+                                                         "album":  "Tiger Nageswara Rao (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Ek Dum Ek Dum",
+                                                     "id":  "HwRWhvud",
+                                                     "duration_sec":  260,
+                                                     "singers":  "G.V. Prakash Kumar, Ajay Krishnaa",
+                                                     "album":  "Tiger Nageswara Rao (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ek Dum Ek Dum",
+                                                      "id":  "T5Kl38uZ",
+                                                      "duration_sec":  260,
+                                                      "singers":  "G.V. Prakash Kumar, Anurag Kulkarni",
+                                                      "album":  "Tiger Nageswara Rao (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "bheedu",
+                      "canonical_title":  "Bheedu",
+                      "approx_duration_sec":  198,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Bheedu",
+                                                     "id":  "uZ5AQSNv",
+                                                     "duration_sec":  198,
+                                                     "singers":  "G.V. Prakash Kumar, Sugandh Shekar",
+                                                     "album":  "Tiger Nageswara Rao (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ivanu",
+                                                       "id":  "_UCThHjk",
+                                                       "duration_sec":  198,
+                                                       "singers":  "G.V. Prakash Kumar, Nakul Abhyankar",
+                                                       "album":  "Tiger Nageswara Rao (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Ivan",
+                                                         "id":  "Q8R52eKC",
+                                                         "duration_sec":  198,
+                                                         "singers":  "G.V. Prakash Kumar, Faisal Razi",
+                                                         "album":  "Tiger Nageswara Rao (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Ivan",
+                                                     "id":  "AGnotCej",
+                                                     "duration_sec":  198,
+                                                     "singers":  "G.V. Prakash Kumar, Arunraja Kamaraj, Diwakar",
+                                                     "album":  "Tiger Nageswara Rao (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Veedu",
+                                                      "id":  "UouJWS5b",
+                                                      "duration_sec":  198,
+                                                      "singers":  "G.V. Prakash Kumar, Anurag Kulkarni",
+                                                      "album":  "Tiger Nageswara Rao (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "saunp_diyaa_hai_tujhey",
+                      "canonical_title":  "Saunp Diyaa Hai Tujhey",
+                      "approx_duration_sec":  276,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Saunp Diyaa Hai Tujhey",
+                                                     "id":  "y43JeTlo",
+                                                     "duration_sec":  276,
+                                                     "singers":  "G.V. Prakash Kumar, Neeti Mohan",
+                                                     "album":  "Tiger Nageswara Rao (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Oppisikolteeni",
+                                                       "id":  "WJTnRsFY",
+                                                       "duration_sec":  276,
+                                                       "singers":  "G.V. Prakash Kumar, Ramya Bhat Abhyankar",
+                                                       "album":  "Tiger Nageswara Rao (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Enne Ninakkay Njaan",
+                                                         "id":  "6lcJYEQe",
+                                                         "duration_sec":  276,
+                                                         "singers":  "G.V. Prakash Kumar, Sinduri Vishal",
+                                                         "album":  "Tiger Nageswara Rao (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Machaane Unnaala",
+                                                     "id":  "vmFcTjXx",
+                                                     "duration_sec":  276,
+                                                     "singers":  "G.V. Prakash Kumar, Sinduri Vishal",
+                                                     "album":  "Tiger Nageswara Rao (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Icchesukuntaale",
+                                                      "id":  "ZMxnWH9j",
+                                                      "duration_sec":  276,
+                                                      "singers":  "G.V. Prakash Kumar, Sinduri Vishal",
+                                                      "album":  "Tiger Nageswara Rao (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "do_dilon_sey",
+                      "canonical_title":  "Do Dilon Sey",
+                      "approx_duration_sec":  142,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Do Dilon Sey",
+                                                     "id":  "1hZx3B71",
+                                                     "duration_sec":  142,
+                                                     "singers":  "G.V. Prakash Kumar, Yash Golcha",
+                                                     "album":  "Tiger Nageswara Rao (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Eradu Gundege Katttaaalu",
+                                                       "id":  "J0B1Gdam",
+                                                       "duration_sec":  142,
+                                                       "singers":  "G.V. Prakash Kumar, Sachin S Nagartha",
+                                                       "album":  "Tiger Nageswara Rao (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Randu Nenchezhum Rana Dheeraa",
+                                                         "id":  "IjZYfVwk",
+                                                         "duration_sec":  142,
+                                                         "singers":  "G.V. Prakash Kumar, Sanoop Kumar",
+                                                         "album":  "Tiger Nageswara Rao (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Rendu Nenjaththin Maaveera",
+                                                     "id":  "OiittqPq",
+                                                     "duration_sec":  142,
+                                                     "singers":  "G.V. Prakash Kumar, Yadu Krishnan K",
+                                                     "album":  "Tiger Nageswara Rao (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Rendu Gundela Monagada",
+                                                      "id":  "XpF5-DZ5",
+                                                      "duration_sec":  142,
+                                                      "singers":  "G.V. Prakash Kumar, Kala Bhairava",
+                                                      "album":  "Tiger Nageswara Rao (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ladaayi",
+                      "canonical_title":  "Ladaayi",
+                      "approx_duration_sec":  260,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ladaayi",
+                                                     "id":  "iFbDP-ct",
+                                                     "duration_sec":  260,
+                                                     "singers":  "G.V. Prakash Kumar, Hemachandra Vedala",
+                                                     "album":  "Tiger Nageswara Rao (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Samaraane Nyayanaa",
+                                                       "id":  "hFdepval",
+                                                       "duration_sec":  260,
+                                                       "singers":  "G.V. Prakash Kumar, Abhishek M R",
+                                                       "album":  "Tiger Nageswara Rao (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Samaratthin Shari Thedaam",
+                                                         "id":  "Qg9uMChX",
+                                                         "duration_sec":  260,
+                                                         "singers":  "G.V. Prakash Kumar, Kumar",
+                                                         "album":  "Tiger Nageswara Rao (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Samar Inge Saridhaano",
+                                                     "id":  "iSKH7YD5",
+                                                     "duration_sec":  260,
+                                                     "singers":  "G.V. Prakash Kumar, Sugandh Shekar",
+                                                     "album":  "Tiger Nageswara Rao (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Samarale Sariovna",
+                                                      "id":  "p74847gu",
+                                                      "duration_sec":  260,
+                                                      "singers":  "G.V. Prakash Kumar, Hemachandra Vedala",
+                                                      "album":  "Tiger Nageswara Rao (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

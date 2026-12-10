@@ -1,0 +1,225 @@
+﻿{
+    "movie":  "Skanda",
+    "movie_slug":  "skanda",
+    "year":  2023,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "main_peeche_peeche",
+                      "canonical_title":  "Main Peeche Peeche",
+                      "approx_duration_sec":  249,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Main Peeche Peeche",
+                                                     "id":  "pY0TyMSo",
+                                                     "duration_sec":  249,
+                                                     "singers":  "Sreerama Chandra, Malavika",
+                                                     "album":  "Skanda  (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Nin Suttha Suttha",
+                                                       "id":  "CYgntpra",
+                                                       "duration_sec":  249,
+                                                       "singers":  "Santosh Venky, Sreenidhi Tirumala",
+                                                       "album":  "Skanda  (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Nee Thottu Thotta",
+                                                         "id":  "UjZUS-3k",
+                                                         "duration_sec":  250,
+                                                         "singers":  "Arjun Vijay, Nayana Nair",
+                                                         "album":  "Skanda  (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Ona Suthi Suthi",
+                                                     "id":  "GWOQREFq",
+                                                     "duration_sec":  250,
+                                                     "singers":  "KG Ranjith, Sameera Bharadwaj",
+                                                     "album":  "Skanda  (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nee Chuttu Chuttu",
+                                                      "id":  "CJr5nmEX",
+                                                      "duration_sec":  250,
+                                                      "singers":  "Sid Sriram, Sanjana Kalmanje",
+                                                      "album":  "Skanda  (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "gandarabai",
+                      "canonical_title":  "Gandarabai",
+                      "approx_duration_sec":  231,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Gandarabai",
+                                                     "id":  "zrRJE6uS",
+                                                     "duration_sec":  231,
+                                                     "singers":  "Hanuman, Ramya Behera",
+                                                     "album":  "Skanda  (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Gandarabai",
+                                                       "id":  "gOF-QjQp",
+                                                       "duration_sec":  231,
+                                                       "singers":  "Akhil Chandra, Pranavi Acharya",
+                                                       "album":  "Skanda  (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Gandarabai",
+                                                         "id":  "ZAeROFQ6",
+                                                         "duration_sec":  231,
+                                                         "singers":  "Saketh Komanduri, Sahithi Chaganti",
+                                                         "album":  "Skanda  (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Gandarabai",
+                                                     "id":  "nmk3pDCo",
+                                                     "duration_sec":  231,
+                                                     "singers":  "Deepak Blue, Roshini JKV",
+                                                     "album":  "Skanda  (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Gandarabai",
+                                                      "id":  "h8rXnKxd",
+                                                      "duration_sec":  231,
+                                                      "singers":  "Nakash Aziz, Soujanya Bhagavatula",
+                                                      "album":  "Skanda  (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "dummare_dumma",
+                      "canonical_title":  "Dummare Dumma",
+                      "approx_duration_sec":  251,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Dummare Dumma",
+                                                     "id":  "2_7nhUE6",
+                                                     "duration_sec":  251,
+                                                     "singers":  "Chaitu Satsangi, Adviteeya",
+                                                     "album":  "Skanda  (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Dummare Dumma",
+                                                       "id":  "uT3sY90R",
+                                                       "duration_sec":  251,
+                                                       "singers":  "Sri Krishna, Pavani Vasa",
+                                                       "album":  "Skanda  (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Gummare Gumma",
+                                                         "id":  "a6VYDhNs",
+                                                         "duration_sec":  251,
+                                                         "singers":  "Yazin Nizar, Valli Gayathri",
+                                                         "album":  "Skanda  (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Dummare Dumma",
+                                                     "id":  "Z1uMECfT",
+                                                     "duration_sec":  251,
+                                                     "singers":  "Sarath Santosh, Sri Vardhini",
+                                                     "album":  "Skanda  (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Dummare Dumma",
+                                                      "id":  "qKDMCB1H",
+                                                      "duration_sec":  251,
+                                                      "singers":  "Armaan Malik, Ayyan Pranathi",
+                                                      "album":  "Skanda  (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "cult_mama",
+                      "canonical_title":  "Cult Mama",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Cult Mama",
+                                                     "id":  "k4KXtWOV",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Prudhvi Chandra, Damini Bhatla",
+                                                     "album":  "Skanda  (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Cult Mama",
+                                                       "id":  "IVgHm_FC",
+                                                       "duration_sec":  247,
+                                                       "singers":  "Arun Kaundinya, Parnika Manya",
+                                                       "album":  "Skanda  (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Cult Mama",
+                                                         "id":  "OxEPpODi",
+                                                         "duration_sec":  248,
+                                                         "singers":  "Saicharan Bhaskaruni, Sony Komanduri",
+                                                         "album":  "Skanda  (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Cult Mama",
+                                                     "id":  "L2R6l4eE",
+                                                     "duration_sec":  248,
+                                                     "singers":  "Aditya Iyengar, Ananya Bhaskar",
+                                                     "album":  "Skanda  (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Cult Mama",
+                                                      "id":  "uSQv4Ln-",
+                                                      "duration_sec":  247,
+                                                      "singers":  "Hema Chandra, Ramya Behera, MaaHaa",
+                                                      "album":  "Skanda  (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "alaba_alabalaba",
+                      "canonical_title":  "Alaba Alabalaba",
+                      "approx_duration_sec":  93,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Alaba Alabalaba",
+                                                     "id":  "90rad5gL",
+                                                     "duration_sec":  93,
+                                                     "singers":  "Sahithi Galidevara",
+                                                     "album":  "Skanda  (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Alaba Alabalaba",
+                                                       "id":  "HxcXxauT",
+                                                       "duration_sec":  93,
+                                                       "singers":  "Tejaswini Nandibhatla",
+                                                       "album":  "Skanda  (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Alaba Alabalaba",
+                                                         "id":  "RMBuQoeA",
+                                                         "duration_sec":  93,
+                                                         "singers":  "Priya Pidaparty",
+                                                         "album":  "Skanda  (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Alaba Alabalaba",
+                                                     "id":  "vEYBWY5H",
+                                                     "duration_sec":  93,
+                                                     "singers":  "Priya Pidaparty",
+                                                     "album":  "Skanda  (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Alaba Alabalaba",
+                                                      "id":  "J20RTHQe",
+                                                      "duration_sec":  92,
+                                                      "singers":  "Mangli",
+                                                      "album":  "Skanda  (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

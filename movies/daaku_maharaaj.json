@@ -1,0 +1,110 @@
+﻿{
+    "movie":  "Daaku Maharaaj",
+    "movie_slug":  "daaku_maharaaj",
+    "year":  2025,
+    "music_director":  "S. Thaman",
+    "languages":  [
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "daaku_the_intro",
+                      "canonical_title":  "Daaku - The Intro",
+                      "approx_duration_sec":  104,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Daaku - The Intro",
+                                                      "id":  "yD1kcSp9",
+                                                      "duration_sec":  104,
+                                                      "singers":  "Thaman S",
+                                                      "album":  "Daaku Maharaaj"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "the_rage_of_daaku",
+                      "canonical_title":  "The Rage of Daaku",
+                      "approx_duration_sec":  237,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "The Rage of Daaku",
+                                                      "id":  "mku-80E2",
+                                                      "duration_sec":  237,
+                                                      "singers":  "Thaman S, K. Pranati, Nakash Aziz, Bharath Raj, Ritesh G Rao",
+                                                      "album":  "Daaku Maharaaj"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Dabidi Dibidi",
+                                                     "id":  "ExXckF54",
+                                                     "duration_sec":  234,
+                                                     "singers":  "Harini Ivaturi",
+                                                     "album":  "Daaku Maharaaj (Hindi)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "chinni",
+                      "canonical_title":  "Chinni",
+                      "approx_duration_sec":  220,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Chinni",
+                                                      "id":  "KK72enZP",
+                                                      "duration_sec":  220,
+                                                      "singers":  "Thaman S, Vishal Mishra",
+                                                      "album":  "Daaku Maharaaj"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Munni Munni",
+                                                     "id":  "jB-O1uGT",
+                                                     "duration_sec":  226,
+                                                     "singers":  "Hymat Mohammed",
+                                                     "album":  "Daaku Maharaaj (Hindi)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "dabidi_dibidi",
+                      "canonical_title":  "Dabidi Dibidi",
+                      "approx_duration_sec":  241,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Dabidi Dibidi",
+                                                      "id":  "Mc_uqWk7",
+                                                      "duration_sec":  241,
+                                                      "singers":  "Thaman S, vagdevi",
+                                                      "album":  "Daaku Maharaaj"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "garuda_garuda",
+                      "canonical_title":  "Garuda Garuda",
+                      "approx_duration_sec":  196,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Garuda Garuda",
+                                                     "id":  "_9xIVxOz",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Saicharan Bhaskaruni, Harini Ivaturi",
+                                                     "album":  "Daaku Maharaaj (Hindi)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "boond_paani",
+                      "canonical_title":  "Boond Paani",
+                      "approx_duration_sec":  193,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Boond Paani",
+                                                     "id":  "dEzHGlrx",
+                                                     "duration_sec":  193,
+                                                     "singers":  "Hamsini Chunduri",
+                                                     "album":  "Daaku Maharaaj (Hindi)"
+                                                 }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,287 @@
+﻿{
+    "movie":  "Master",
+    "movie_slug":  "master",
+    "year":  2021,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi",
+                      "kannada"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "vaathi_coming",
+                      "canonical_title":  "Vaathi Coming",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vaathi Coming",
+                                                     "id":  "IJ3C0q7f",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander, Gana Balachandar",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Master Coming",
+                                                      "id":  "UZL-xGMq",
+                                                      "duration_sec":  228,
+                                                      "singers":  "Anirudh Ravichander, Gaana Balachandar",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Master Coming",
+                                                     "id":  "UENd7_id",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Master Coming (Kannada)",
+                                                       "id":  "0SzdMqiC",
+                                                       "duration_sec":  228,
+                                                       "singers":  "Anirudh Ravichander, Gaana Balachandar",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "andha_kanna_paathaakaa",
+                      "canonical_title":  "Andha Kanna Paathaakaa",
+                      "approx_duration_sec":  194,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Andha Kanna Paathaakaa",
+                                                     "id":  "cPaxWwvA",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Anirudh Ravichander, Yuvan Shankar Raja, Vignesh Shivan",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Andham Vadi Choopera",
+                                                      "id":  "CIr0v0ww",
+                                                      "duration_sec":  194,
+                                                      "singers":  "Anirudh Ravichander, Inno Genga",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Woh Muskaana Aakhon Ka",
+                                                     "id":  "4rAFpWpm",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Anirudh Ravichander, Sreerama Chandra",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Avana Kanna Kandaga",
+                                                       "id":  "RK0kbV2r",
+                                                       "duration_sec":  194,
+                                                       "singers":  "Anirudh Ravichander, Inno Genga",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "kutti_story",
+                      "canonical_title":  "Kutti Story",
+                      "approx_duration_sec":  302,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kutti Story",
+                                                     "id":  "L6UDHuug",
+                                                     "duration_sec":  302,
+                                                     "singers":  "Vijay, Anirudh Ravichander, Arunraja Kamaraj",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chitti Story",
+                                                      "id":  "0gQTRFT0",
+                                                      "duration_sec":  301,
+                                                      "singers":  "Anirudh Ravichander, Sam Vishal",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Chhoti Story",
+                                                     "id":  "fGpwSjts",
+                                                     "duration_sec":  306,
+                                                     "singers":  "Anirudh Ravichander, Nakash Aziz",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Putta Story",
+                                                       "id":  "FXUDIoZi",
+                                                       "duration_sec":  301,
+                                                       "singers":  "Anirudh Ravichander, Sam Vishal",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "quit_pannuda",
+                      "canonical_title":  "Quit Pannuda",
+                      "approx_duration_sec":  256,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Quit Pannuda",
+                                                     "id":  "O3wgJ4_m",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Quit Chyyara",
+                                                      "id":  "47fkuZzg",
+                                                      "duration_sec":  256,
+                                                      "singers":  "Anirudh Ravichander, Yashwanth Nag",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Quit Karna",
+                                                     "id":  "pNLQTw7z",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Anirudh Ravichander, Yashwanth Nag",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Quit Maad Maga",
+                                                       "id":  "vBaxajc0",
+                                                       "duration_sec":  256,
+                                                       "singers":  "Anirudh Ravichander, Sri Krishna",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "beat_of_master_instrumental",
+                      "canonical_title":  "Beat of Master (Instrumental)",
+                      "approx_duration_sec":  75,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Beat of Master (Instrumental)",
+                                                     "id":  "2jdAZqki",
+                                                     "duration_sec":  75,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Beat of Master (Instrumental)",
+                                                      "id":  "9GcqkbsO",
+                                                      "duration_sec":  75,
+                                                      "singers":  "Anirudh Ravichander",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Beat of Master",
+                                                     "id":  "TYUy76BY",
+                                                     "duration_sec":  75,
+                                                     "singers":  "Anirudh Ravichander",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Beat of Master (Instrumental)",
+                                                       "id":  "teyBD4MQ",
+                                                       "duration_sec":  75,
+                                                       "singers":  "Anirudh Ravichander",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "polakattum_para_para",
+                      "canonical_title":  "Polakattum Para Para",
+                      "approx_duration_sec":  214,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Polakattum Para Para",
+                                                     "id":  "jCfp_2zt",
+                                                     "duration_sec":  214,
+                                                     "singers":  "Anirudh Ravichander, Santhosh Narayanan, Vishnu Edavan",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Modhalettu",
+                                                      "id":  "LzoBBeUp",
+                                                      "duration_sec":  214,
+                                                      "singers":  "Anirudh Ravichander, Saketh Komanduri",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Dhool Tash Baja Baja",
+                                                     "id":  "Ax01Mi8J",
+                                                     "duration_sec":  209,
+                                                     "singers":  "Anirudh Ravichander, Saketh Komanduri",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Dolu Thattu Barabbara",
+                                                       "id":  "gZ9a-7PU",
+                                                       "duration_sec":  214,
+                                                       "singers":  "Anirudh Ravichander, Saketh Komanduri",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "pona_pogattum",
+                      "canonical_title":  "Pona Pogattum",
+                      "approx_duration_sec":  97,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pona Pogattum",
+                                                     "id":  "AoIGPJrx",
+                                                     "duration_sec":  97,
+                                                     "singers":  "Anirudh Ravichander, CB Vinith",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Letha Letha Gundelu",
+                                                      "id":  "qXQM8qMR",
+                                                      "duration_sec":  97,
+                                                      "singers":  "Anirudh Ravichander, Mayukh Velagapudi",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Roshini Se Bhar Utah",
+                                                     "id":  "vyvi2axu",
+                                                     "duration_sec":  97,
+                                                     "singers":  "Anirudh Ravichander, Mayukh Velagapudi",
+                                                     "album":  "Vijay the Master"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Manase Karagada",
+                                                       "id":  "2eJBmWIV",
+                                                       "duration_sec":  97,
+                                                       "singers":  "Anirudh Ravichander, Mayukh Velagapudi",
+                                                       "album":  "Master (Kannada)"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "vaathi_raid",
+                      "canonical_title":  "Vaathi Raid",
+                      "approx_duration_sec":  209,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vaathi Raid",
+                                                     "id":  "IjNL79P7",
+                                                     "duration_sec":  209,
+                                                     "singers":  "Anirudh Ravichander, Arivu",
+                                                     "album":  "Master"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Master Raid",
+                                                      "id":  "FctkXQSx",
+                                                      "duration_sec":  209,
+                                                      "singers":  "Anirudh Ravichander, Arivu",
+                                                      "album":  "Master (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Master Raid",
+                                                     "id":  "B1yEE5Rj",
+                                                     "duration_sec":  209,
+                                                     "singers":  "Anirudh Ravichander, Akshay The One",
+                                                     "album":  "Vijay the Master"
+                                                 }
+                                   }
+                  }
+              ]
+}

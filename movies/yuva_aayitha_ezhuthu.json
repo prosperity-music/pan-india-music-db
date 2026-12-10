@@ -1,0 +1,216 @@
+﻿{
+    "movie":  "Yuva / Aayitha Ezhuthu",
+    "movie_slug":  "yuva_aayitha_ezhuthu",
+    "year":  2004,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "baadal",
+                      "canonical_title":  "Baadal",
+                      "approx_duration_sec":  327,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Baadal",
+                                                     "id":  "suZp7mRY",
+                                                     "duration_sec":  327,
+                                                     "singers":  "Adnan Sami, Alka Yagnik",
+                                                     "album":  "Yuva"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vachinda Megham",
+                                                      "id":  "iMWAfG1F",
+                                                      "duration_sec":  324,
+                                                      "singers":  "A.R. Rahman, Adnan Sami, Sujatha Mohan",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "dhakka_laga_bukka_yuva",
+                      "canonical_title":  "Dhakka Laga Bukka Yuva",
+                      "approx_duration_sec":  301,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Dhakka Laga Bukka Yuva",
+                                                     "id":  "GDJWkWOv",
+                                                     "duration_sec":  301,
+                                                     "singers":  "A.R. Rahman, Karthik, Mehboob",
+                                                     "album":  "Yuva"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Jana Gana Mana",
+                                                     "id":  "ZhgvGJVp",
+                                                     "duration_sec":  297,
+                                                     "singers":  "A.R. Rahman, Karthik",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Janaganamana",
+                                                      "id":  "Z9dH-N-h",
+                                                      "duration_sec":  299,
+                                                      "singers":  "A.R. Rahman, Karthik",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "dol_dol",
+                      "canonical_title":  "Dol Dol",
+                      "approx_duration_sec":  241,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Dol Dol",
+                                                     "id":  "z9oaWrD8",
+                                                     "duration_sec":  241,
+                                                     "singers":  "Shaheen",
+                                                     "album":  "Yuva"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Dol Dol",
+                                                     "id":  "BXQMq-ZX",
+                                                     "duration_sec":  238,
+                                                     "singers":  "A.R. Rahman, Shahin Badar, Blaaze",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Dol Dol Dol",
+                                                      "id":  "E3IGlAFJ",
+                                                      "duration_sec":  241,
+                                                      "singers":  "A.R. Rahman, Rap By Blazee, Shaheen",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "fanaa",
+                      "canonical_title":  "Fanaa",
+                      "approx_duration_sec":  281,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Fanaa",
+                                                     "id":  "rKizTXYA",
+                                                     "duration_sec":  281,
+                                                     "singers":  "A.R. Rahman, Sunitha, Tanvi Shah",
+                                                     "album":  "Yuva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kabhi_neem_neem",
+                      "canonical_title":  "Kabhi Neem Neem",
+                      "approx_duration_sec":  299,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Kabhi Neem Neem",
+                                                     "id":  "9_znvjc1",
+                                                     "duration_sec":  299,
+                                                     "singers":  "Madhushree, A.R. Rahman",
+                                                     "album":  "Yuva"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Hey Goodbye Nanba",
+                                                     "id":  "O8zwFtOy",
+                                                     "duration_sec":  298,
+                                                     "singers":  "A.R. Rahman, Sunitha Sarathy, Shankar Mahadevan, Lucky Ali, Karthik",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Hey Goodbye Priya",
+                                                      "id":  "RMPttkDL",
+                                                      "duration_sec":  301,
+                                                      "singers":  "A.R. Rahman, Sunitha Sarathy, Shankar Mahadevan, Lucky Ali, Karthik",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "khuda_hafiz_anjaani_anjaana",
+                      "canonical_title":  "Khuda Hafiz Anjaani Anjaana",
+                      "approx_duration_sec":  304,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Khuda Hafiz Anjaani Anjaana",
+                                                     "id":  "P2bRubKv",
+                                                     "duration_sec":  304,
+                                                     "singers":  "Sunitha Sarathy, Lucky Ali, Karthik",
+                                                     "album":  "Yuva"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sandai_kozhi",
+                      "canonical_title":  "Sandai Kozhi",
+                      "approx_duration_sec":  296,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sandai Kozhi",
+                                                     "id":  "e7L-Y_by",
+                                                     "duration_sec":  296,
+                                                     "singers":  "A.R. Rahman, Madhushree",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "nenjam_ellam",
+                      "canonical_title":  "Nenjam Ellam",
+                      "approx_duration_sec":  321,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Nenjam Ellam",
+                                                     "id":  "MHZPu_sU",
+                                                     "duration_sec":  321,
+                                                     "singers":  "A.R. Rahman, Adnan Sami, Sujatha Mohan, Vairamuthu",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "yaakkai_thiri",
+                      "canonical_title":  "Yaakkai Thiri",
+                      "approx_duration_sec":  273,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Yaakkai Thiri",
+                                                     "id":  "vm4plPD4",
+                                                     "duration_sec":  273,
+                                                     "singers":  "A.R. Rahman, Sunitha Sarathy, Pop Shalini, Vairamuthu",
+                                                     "album":  "Aayitha Ezhutu"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sankurathri_kodi",
+                      "canonical_title":  "Sankurathri Kodi",
+                      "approx_duration_sec":  295,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sankurathri Kodi",
+                                                      "id":  "dsscTpKf",
+                                                      "duration_sec":  295,
+                                                      "singers":  "A.R. Rahman, Madhusri",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "deham_thiri",
+                      "canonical_title":  "Deham Thiri",
+                      "approx_duration_sec":  275,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Deham Thiri",
+                                                      "id":  "2heYeyz_",
+                                                      "duration_sec":  275,
+                                                      "singers":  "A.R. Rahman, Sunitha Sarathy, Tanvi Shah",
+                                                      "album":  "Yuva"
+                                                  }
+                                   }
+                  }
+              ]
+}

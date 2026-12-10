@@ -1,0 +1,187 @@
+﻿{
+    "movie":  "Magadheera",
+    "movie_slug":  "magadheera",
+    "year":  2009,
+    "music_director":  "M. M. Keeravani",
+    "languages":  [
+                      "telugu",
+                      "tamil"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "dheera_dheera",
+                      "canonical_title":  "Dheera Dheera",
+                      "approx_duration_sec":  291,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Dheera Dheera",
+                                                      "id":  "X-Q58gQr",
+                                                      "duration_sec":  291,
+                                                      "singers":  "M. M. Keeravani, Nikita Nigam",
+                                                      "album":  "Magadheera"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Aasai Aasai",
+                                                     "id":  "Zm4gj2LP",
+                                                     "duration_sec":  289,
+                                                     "singers":  "M.M. Keeravani, R. Jayadev, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "panchadaara",
+                      "canonical_title":  "Panchadaara",
+                      "approx_duration_sec":  289,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Panchadaara",
+                                                      "id":  "clDYYBgo",
+                                                      "duration_sec":  289,
+                                                      "singers":  "M. M. Keeravani, Rita Thyagarajan, Anuj Gurwara",
+                                                      "album":  "Magadheera"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Ponnana Kozhi Ponnu",
+                                                     "id":  "2Pk1p5tv",
+                                                     "duration_sec":  287,
+                                                     "singers":  "M.M. Keeravani, K.G. Ranjith, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jorse_jorse",
+                      "canonical_title":  "Jorse Jorse",
+                      "approx_duration_sec":  281,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Jorse Jorse",
+                                                      "id":  "d95w0tj7",
+                                                      "duration_sec":  281,
+                                                      "singers":  "M. M. Keeravani, Daler Mehndi, Geetha Madhuri",
+                                                      "album":  "Magadheera"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Vandinathai Summa Summa",
+                                                     "id":  "84-fHHRH",
+                                                     "duration_sec":  285,
+                                                     "singers":  "M.M. Keeravani, R. Jayadev, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "naakosam",
+                      "canonical_title":  "Naakosam",
+                      "approx_duration_sec":  235,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Naakosam",
+                                                      "id":  "2Dm1hKYg",
+                                                      "duration_sec":  235,
+                                                      "singers":  "M. M. Keeravani, Deepu, Geetha Madhuri",
+                                                      "album":  "Magadheera"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "anaganaga",
+                      "canonical_title":  "Anaganaga",
+                      "approx_duration_sec":  181,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Anaganaga",
+                                                      "id":  "TcowY627",
+                                                      "duration_sec":  181,
+                                                      "singers":  "M. M. Keeravani, Jessi Gift",
+                                                      "album":  "Magadheera"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "pidichirukku",
+                      "canonical_title":  "Pidichirukku",
+                      "approx_duration_sec":  227,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pidichirukku",
+                                                     "id":  "D0b6lYXR",
+                                                     "duration_sec":  227,
+                                                     "singers":  "M.M. Keeravani, R. Jayadev, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "pesavey_pesatha",
+                      "canonical_title":  "Pesavey Pesatha",
+                      "approx_duration_sec":  344,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pesavey Pesatha",
+                                                     "id":  "ai9qvGE7",
+                                                     "duration_sec":  344,
+                                                     "singers":  "M.M. Keeravani, Manikka Vinayagam, R. Jayadev, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kadha_kadha_kadha_kadha",
+                      "canonical_title":  "Kadha Kadha Kadha Kadha",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kadha Kadha Kadha Kadha",
+                                                     "id":  "gcPCowe2",
+                                                     "duration_sec":  202,
+                                                     "singers":  "M.M. Keeravani, R. Jayadev, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "vandhaney",
+                      "canonical_title":  "Vandhaney",
+                      "approx_duration_sec":  50,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vandhaney",
+                                                     "id":  "YZB1llS8",
+                                                     "duration_sec":  50,
+                                                     "singers":  "M.M. Keeravani, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "veera",
+                      "canonical_title":  "Veera",
+                      "approx_duration_sec":  76,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Veera",
+                                                     "id":  "DaI-uV0m",
+                                                     "duration_sec":  76,
+                                                     "singers":  "M.M. Keeravani, Janaki Iyer",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "unai_serndhidavey",
+                      "canonical_title":  "Unai Serndhidavey",
+                      "approx_duration_sec":  67,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Unai Serndhidavey",
+                                                     "id":  "E7IngrLw",
+                                                     "duration_sec":  67,
+                                                     "singers":  "M.M. Keeravani, R. Jayadev",
+                                                     "album":  "Maaveeran"
+                                                 }
+                                   }
+                  }
+              ]
+}

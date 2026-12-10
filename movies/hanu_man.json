@@ -1,0 +1,316 @@
+﻿{
+    "movie":  "Hanu-Man",
+    "movie_slug":  "hanu_man",
+    "year":  2024,
+    "music_director":  "Gowra Hari / Anudeep Dev",
+    "languages":  [
+                      "telugu",
+                      "hindi",
+                      "tamil",
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "anjanadri_theme_song_telugu",
+                      "canonical_title":  "Anjanadri Theme Song (From \"HanuMan\") [Telugu]",
+                      "approx_duration_sec":  118,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Anjanadri Theme Song (From \"HanuMan\") [Telugu]",
+                                                      "id":  "S4ozGOTN",
+                                                      "duration_sec":  118,
+                                                      "singers":  "GowraHari, Sai Charan, Siva Sakthi Datta",
+                                                      "album":  "Anjanadri Theme Song (From \"HanuMan\") [Telugu]"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Anjanadri Theme Song (From \"HanuMan\") [Tamil]",
+                                                     "id":  "1NuE_J5W",
+                                                     "duration_sec":  120,
+                                                     "singers":  "GowraHari, Sai Charan, Siva Sakthi Datta",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Anjanadri Theme Song (From \"HanuMan\") [Kannada]",
+                                                       "id":  "c8EXJOiX",
+                                                       "duration_sec":  120,
+                                                       "singers":  "Siva Sakthi Datta, GowraHari, Sai Charan",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Anjanadri Theme Song (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "4VkrnxEd",
+                                                         "duration_sec":  120,
+                                                         "singers":  "GowraHari, Sai Charan, Siva Sakthi Datta",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "hanuman_chalisa",
+                      "canonical_title":  "Hanuman Chalisa",
+                      "approx_duration_sec":  261,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hanuman Chalisa",
+                                                     "id":  "eHgzYm7p",
+                                                     "duration_sec":  261,
+                                                     "singers":  "Medi Tuner",
+                                                     "album":  "Hanuman Chalisa"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "hanuman_chalisa_tamil",
+                      "canonical_title":  "Hanuman Chalisa (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Hanuman Chalisa (From \"HanuMan\") [Tamil]",
+                                                     "id":  "j2R28RKg",
+                                                     "duration_sec":  248,
+                                                     "singers":  "GowraHari, Saicharan Bhaskaruni",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "superhero_hanuman_tamil",
+                      "canonical_title":  "SuperHero HanuMan (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "SuperHero HanuMan (From \"HanuMan\") [Tamil]",
+                                                     "id":  "B2Hvd8Kx",
+                                                     "duration_sec":  228,
+                                                     "singers":  "R. P. Krishaang, Ahana Balaji, Sai Veda Vagdevi, Anudeep Dev",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "aalankaayaa_anjaneya_tamil",
+                      "canonical_title":  "Aalankaayaa Anjaneya (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Aalankaayaa Anjaneya (From \"HanuMan\") [Tamil]",
+                                                     "id":  "oDS7gRK5",
+                                                     "duration_sec":  259,
+                                                     "singers":  "Sahithi Galidevara, Anudeep Dev",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "pookkaari_pulla_tamil",
+                      "canonical_title":  "Pookkaari Pulla (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  267,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pookkaari Pulla (From \"HanuMan\") [Tamil]",
+                                                     "id":  "UG6OtBjo",
+                                                     "duration_sec":  267,
+                                                     "singers":  "GowraHari, Yogi Sekar, Mohan Rajan",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "raghunandana_tamil",
+                      "canonical_title":  "Raghunandana (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  151,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Raghunandana (From \"HanuMan\") [Tamil]",
+                                                     "id":  "W73IOlGO",
+                                                     "duration_sec":  151,
+                                                     "singers":  "GowraHari, Saicharan Bhaskaruni, Lokeshwar Edara, Harshavardhan Chavali",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kadavul_padaippu_puriyala_tamil",
+                      "canonical_title":  "Kadavul Padaippu Puriyala (From \"HanuMan\") [Tamil]",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kadavul Padaippu Puriyala (From \"HanuMan\") [Tamil]",
+                                                     "id":  "kFiRk-iy",
+                                                     "duration_sec":  268,
+                                                     "singers":  "Krishna Saurabh Surampalli, Anand Aravindakshan, Madhurakavi",
+                                                     "album":  "HanuMan  [Tamil]"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "hanuman_chalisa_kannada",
+                      "canonical_title":  "Hanuman Chalisa (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Hanuman Chalisa (From \"HanuMan\") [Kannada]",
+                                                       "id":  "1y8XHM3D",
+                                                       "duration_sec":  248,
+                                                       "singers":  "GowraHari, Saicharan Bhaskaruni",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "superhero_hanuman_kannada",
+                      "canonical_title":  "SuperHero HanuMan (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "SuperHero HanuMan (From \"HanuMan\") [Kannada]",
+                                                       "id":  "HS0hjK8O",
+                                                       "duration_sec":  228,
+                                                       "singers":  "Anudeep Dev, Sai Veda Vagdevi, Prakruthi Reddy",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "vajrakaaya_anjaneya_kannada",
+                      "canonical_title":  "Vajrakaaya Anjaneya (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Vajrakaaya Anjaneya (From \"HanuMan\") [Kannada]",
+                                                       "id":  "ZpcQRnW6",
+                                                       "duration_sec":  259,
+                                                       "singers":  "Anudeep Dev, Sahithi Galidevara",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "hoovamma_hoove_kannada",
+                      "canonical_title":  "Hoovamma Hoove (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  267,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Hoovamma Hoove (From \"HanuMan\") [Kannada]",
+                                                       "id":  "MrSpu_VM",
+                                                       "duration_sec":  267,
+                                                       "singers":  "Aniruddha Sastry, GowraHari, Yogi Sekar",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "raghunandana_kannada",
+                      "canonical_title":  "Raghunandana (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  151,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Raghunandana (From \"HanuMan\") [Kannada]",
+                                                       "id":  "gEMI5Thg",
+                                                       "duration_sec":  151,
+                                                       "singers":  "GowraHari, Saicharan Bhaskaruni, Lokeshwar Edara, Harshavardhan Chavali",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "yaav_kannu_chucchitho_yamanige_kannada",
+                      "canonical_title":  "Yaav Kannu Chucchitho Yamanige (From \"HanuMan\") [Kannada]",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Yaav Kannu Chucchitho Yamanige (From \"HanuMan\") [Kannada]",
+                                                       "id":  "MWYmoN1Y",
+                                                       "duration_sec":  268,
+                                                       "singers":  "Krishna Saurabh Surampalli, Kala Bhairava, K. Kalyan",
+                                                       "album":  "HanuMan  [Kannada]"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "hanuman_chalisa_malayalam",
+                      "canonical_title":  "Hanuman Chalisa (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  248,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Hanuman Chalisa (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "14m0Jc15",
+                                                         "duration_sec":  248,
+                                                         "singers":  "GowraHari, Saicharan Bhaskaruni",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "superhero_hanuman_malayalam",
+                      "canonical_title":  "SuperHero HanuMan (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "SuperHero HanuMan (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "oLrMSt7Y",
+                                                         "duration_sec":  228,
+                                                         "singers":  "Vaishnavy Panicker, Sai Veda Vagdevi, Ritu Raj",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "maangayachaar_anjaneya_malayalam",
+                      "canonical_title":  "Maangayachaar Anjaneya (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Maangayachaar Anjaneya (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "rSJB6eTr",
+                                                         "duration_sec":  259,
+                                                         "singers":  "Sithara Krishnakumar, Anudeep Dev",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "pookkari_penne_malayalam",
+                      "canonical_title":  "Pookkari Penne (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  267,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Pookkari Penne (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "XlQZPIOk",
+                                                         "duration_sec":  267,
+                                                         "singers":  "GowraHari, Yogi Sekar, Arun Alat",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "raghunandana_malayalam",
+                      "canonical_title":  "Raghunandana (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  151,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Raghunandana (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "fX9U80oq",
+                                                         "duration_sec":  151,
+                                                         "singers":  "GowraHari, Saicharan Bhaskaruni, Lokeshwar Edara, Harshavardhan Chavali",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "kaalathin_kai_theti_ezhuthiyo_malayalam",
+                      "canonical_title":  "Kaalathin Kai Theti Ezhuthiyo (From \"HanuMan\") [Malayalam]",
+                      "approx_duration_sec":  268,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Kaalathin Kai Theti Ezhuthiyo (From \"HanuMan\") [Malayalam]",
+                                                         "id":  "dL-SEYuH",
+                                                         "duration_sec":  268,
+                                                         "singers":  "Krishna Saurabh Surampalli, Anand Aravindakshan, Arun Alat",
+                                                         "album":  "HanuMan  [Malayalam]"
+                                                     }
+                                   }
+                  }
+              ]
+}

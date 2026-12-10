@@ -1,0 +1,237 @@
+﻿{
+    "movie":  "War 2",
+    "movie_slug":  "war_2",
+    "year":  2025,
+    "music_director":  "Pritam",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "janaab_e_aali",
+                      "canonical_title":  "Janaab-e-Aali",
+                      "approx_duration_sec":  215,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Janaab-e-Aali",
+                                                     "id":  "2NuhJ3b0",
+                                                     "duration_sec":  215,
+                                                     "singers":  "Pritam, Sachet Tandon, Saaj Bhatt, Amitabh Bhattacharya",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Kalaaba",
+                                                     "id":  "NWHafG3R",
+                                                     "duration_sec":  215,
+                                                     "singers":  "Pritam, Nakash Aziz, Yazin Nizar, Madhan Karky",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Salam Anali",
+                                                      "id":  "PbsmxhyZ",
+                                                      "duration_sec":  215,
+                                                      "singers":  "Pritam, Nakash Aziz, Yazin Nizar, Krishna Kanth",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aavan_jaavan",
+                      "canonical_title":  "Aavan Jaavan",
+                      "approx_duration_sec":  225,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aavan Jaavan",
+                                                     "id":  "lJVE3GKm",
+                                                     "duration_sec":  225,
+                                                     "singers":  "Pritam, Arijit Singh, Nikhita Gandhi, Amitabh Bhattacharya",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Ulagena Uruveduthaay",
+                                                     "id":  "INEhxm_B",
+                                                     "duration_sec":  226,
+                                                     "singers":  "Pritam, Shashwat Singh, Nikhita Gandhi, Madhan Karky",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Oopiri Ooyalaga",
+                                                      "id":  "yc7wh_iR",
+                                                      "duration_sec":  226,
+                                                      "singers":  "Pritam, Shashwat Singh, Nikhita Gandhi, Chandrabose",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jeete_jeete",
+                      "canonical_title":  "Jeete Jeete",
+                      "approx_duration_sec":  190,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jeete Jeete",
+                                                     "id":  "mdk1QgyZ",
+                                                     "duration_sec":  190,
+                                                     "singers":  "Pritam, Jubin Nautiyal, Amitabh Bhattacharya",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Hey Nanba Nanba",
+                                                     "id":  "31qremND",
+                                                     "duration_sec":  190,
+                                                     "singers":  "Pritam, Haricharan, Madhan Karky",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nuvvunte Naatho",
+                                                      "id":  "SAdi_9nr",
+                                                      "duration_sec":  190,
+                                                      "singers":  "Pritam, Haricharan, Chandrabose",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "shaitan",
+                      "canonical_title":  "Shaitan",
+                      "approx_duration_sec":  196,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Shaitan",
+                                                     "id":  "JsWjBqMu",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Roll Rida, Riya Duggal",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Shaitan",
+                                                     "id":  "BUEIrYxo",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara, Roll Rida, Riya Duggal",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Shaitan",
+                                                      "id":  "FitZiDsq",
+                                                      "duration_sec":  196,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara, Roll Rida, Riya Duggal",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kabir_theme_reloaded",
+                      "canonical_title":  "Kabir Theme Reloaded",
+                      "approx_duration_sec":  89,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Kabir Theme Reloaded",
+                                                     "id":  "TJVUorm2",
+                                                     "duration_sec":  89,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Kabir Theme Reloaded",
+                                                     "id":  "jscbHz2L",
+                                                     "duration_sec":  89,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kabir Theme Reloaded",
+                                                      "id":  "Yap6aeWJ",
+                                                      "duration_sec":  89,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "war_theme_2_0",
+                      "canonical_title":  "War Theme 2.0",
+                      "approx_duration_sec":  122,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "War Theme 2.0",
+                                                     "id":  "Lisi5Ny4",
+                                                     "duration_sec":  122,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "War Theme 2.0",
+                                                     "id":  "0RrgH7dY",
+                                                     "duration_sec":  122,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "War Theme 2.0",
+                                                      "id":  "djDJn8uh",
+                                                      "duration_sec":  122,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "raghu_kaboo_theme",
+                      "canonical_title":  "Raghu \u0026 Kaboo Theme",
+                      "approx_duration_sec":  116,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Raghu \u0026 Kaboo Theme",
+                                                     "id":  "e9zPuCcF",
+                                                     "duration_sec":  116,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Raghu \u0026 Kaboo Theme",
+                                                     "id":  "jOxRExMa",
+                                                     "duration_sec":  116,
+                                                     "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Raghu \u0026 Kaboo Theme",
+                                                      "id":  "SvT7H0rV",
+                                                      "duration_sec":  116,
+                                                      "singers":  "Sanchit Balhara, Ankit Balhara",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tripping_high",
+                      "canonical_title":  "Tripping High",
+                      "approx_duration_sec":  168,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tripping High",
+                                                     "id":  "onG7y4BB",
+                                                     "duration_sec":  168,
+                                                     "singers":  "Pritam, Tsumyoki, Raghav Chaitanya, Poorvi Koutish, Brianna Supriyo, Shreya Phukan, Ranj, Saaj Bhatt, Dev Arijit",
+                                                     "album":  "WAR 2"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tripping High - Tamil Version",
+                                                     "id":  "QgrMrlEy",
+                                                     "duration_sec":  168,
+                                                     "singers":  "Pritam, Tsumyoki, Raghav Chaitanya, Poorvi Koutish, Brianna Supriyo, Shreya Phukan, Ranj, Yazin Nizar, Dev Arijit",
+                                                     "album":  "WAR 2 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tripping High - Telugu Version",
+                                                      "id":  "foanz7D0",
+                                                      "duration_sec":  168,
+                                                      "singers":  "Pritam, Tsumyoki, Raghav Chaitanya, Poorvi Koutish, Brianna Supriyo, Shreya Phukan, Ranj, Yazin Nizar, Dev Arijit",
+                                                      "album":  "WAR 2 - Telugu"
+                                                  }
+                                   }
+                  }
+              ]
+}

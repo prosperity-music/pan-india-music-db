@@ -1,0 +1,322 @@
+﻿{
+    "movie":  "Mamangam",
+    "movie_slug":  "mamangam",
+    "year":  2019,
+    "music_director":  "M. Jayachandran",
+    "languages":  [
+                      "malayalam",
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "mukkuthi",
+                      "canonical_title":  "Mukkuthi",
+                      "approx_duration_sec":  253,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Mukkuthi",
+                                                         "id":  "FeXi5W-L",
+                                                         "duration_sec":  253,
+                                                         "singers":  "Shreya Ghoshal",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "hindi":  {
+                                                     "title":  "Boondon Si",
+                                                     "id":  "yhLppd-X",
+                                                     "duration_sec":  253,
+                                                     "singers":  "Shashaa Tirupati",
+                                                     "album":  "Mamangam (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Mukkuthi",
+                                                     "id":  "w4-3K5o1",
+                                                     "duration_sec":  255,
+                                                     "singers":  "Mridula Warrier",
+                                                     "album":  "Mamangam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "mukkuthi_2",
+                      "canonical_title":  "Mukkuthi",
+                      "approx_duration_sec":  253,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Mukkuthi",
+                                                         "id":  "Aey-jjZT",
+                                                         "duration_sec":  253,
+                                                         "singers":  "Shreya Ghoshal",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Mukkuthi",
+                                                     "id":  "uTSIVD2F",
+                                                     "duration_sec":  255,
+                                                     "singers":  "Mridula Warrier",
+                                                     "album":  "Mamangam"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "lullaby_thaaraattu_song",
+                      "canonical_title":  "Lullaby (Thaaraattu) Song",
+                      "approx_duration_sec":  223,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Lullaby (Thaaraattu) Song",
+                                                         "id":  "JzjnRfvB",
+                                                         "duration_sec":  223,
+                                                         "singers":  "Bombay Jayashri",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "hindi":  {
+                                                     "title":  "Lullaby( Thaalaatu) Song",
+                                                     "id":  "VRotSrGD",
+                                                     "duration_sec":  223,
+                                                     "singers":  "Bombay Jayashri",
+                                                     "album":  "Mamangam (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Lullaby (Thaalaattu) Song",
+                                                     "id":  "KUkpZol0",
+                                                     "duration_sec":  223,
+                                                     "singers":  "Bombay Jayashri",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Lullaby (Laali Paata) Song",
+                                                      "id":  "1aAB0-eK",
+                                                      "duration_sec":  223,
+                                                      "singers":  "Bombay Jayashri",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "boondon_si",
+                      "canonical_title":  "Boondon Si",
+                      "approx_duration_sec":  253,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Boondon Si",
+                                                         "id":  "j_xT8LqI",
+                                                         "duration_sec":  253,
+                                                         "singers":  "Shashaa Tirupati",
+                                                         "album":  "Mamangam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "lullaby_thaaraattu_song_2",
+                      "canonical_title":  "Lullaby (Thaaraattu) Song",
+                      "approx_duration_sec":  223,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Lullaby (Thaaraattu) Song",
+                                                         "id":  "LVigsUNh",
+                                                         "duration_sec":  223,
+                                                         "singers":  "Bombay Jayashri",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Lullaby (Thaalaattu) Song",
+                                                     "id":  "qv3FG2Ax",
+                                                     "duration_sec":  223,
+                                                     "singers":  "Bombay Jayashri",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Lullaby (Laali Paata) Song",
+                                                      "id":  "-yjhNTeC",
+                                                      "duration_sec":  223,
+                                                      "singers":  "Bombay Jayashri",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "promo_song",
+                      "canonical_title":  "Promo Song",
+                      "approx_duration_sec":  188,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Promo Song",
+                                                         "id":  "Wotr_byM",
+                                                         "duration_sec":  188,
+                                                         "singers":  "Yazin Nizar, Unni Elayaraja",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "hindi":  {
+                                                     "title":  "Promo Song",
+                                                     "id":  "5q5UMf0V",
+                                                     "duration_sec":  187,
+                                                     "singers":  "Unni Elayaraja, Yazin Nizar",
+                                                     "album":  "Mamangam (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Promo Song",
+                                                     "id":  "LzUFlOH2",
+                                                     "duration_sec":  188,
+                                                     "singers":  "Unni Elayaraja",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Promo Song",
+                                                      "id":  "w9RdjMH5",
+                                                      "duration_sec":  189,
+                                                      "singers":  "Unni Elayaraja",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "promo_song_2",
+                      "canonical_title":  "Promo Song",
+                      "approx_duration_sec":  188,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Promo Song",
+                                                         "id":  "dfkt6XEZ",
+                                                         "duration_sec":  188,
+                                                         "singers":  "Unni Elayaraja",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Promo Song",
+                                                     "id":  "0ntCHP7j",
+                                                     "duration_sec":  188,
+                                                     "singers":  "Deepak Blue, Unni Elayaraja",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Promo Song",
+                                                      "id":  "vGORaNNa",
+                                                      "duration_sec":  189,
+                                                      "singers":  "Deepak Blue, Unni Elayaraja",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "peelithirumudi",
+                      "canonical_title":  "Peelithirumudi",
+                      "approx_duration_sec":  171,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Peelithirumudi",
+                                                         "id":  "iXSnJr0K",
+                                                         "duration_sec":  171,
+                                                         "singers":  "K.J. Yesudas",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "hindi":  {
+                                                     "title":  "Peelithirumudi",
+                                                     "id":  "MwlGYDWD",
+                                                     "duration_sec":  173,
+                                                     "singers":  "Vijay Yesudas",
+                                                     "album":  "Mamangam (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Penne Thirumudi",
+                                                     "id":  "kdyegQnA",
+                                                     "duration_sec":  173,
+                                                     "singers":  "Madhu Balakrishnan",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kore Valapulu",
+                                                      "id":  "XG1A5tIt",
+                                                      "duration_sec":  173,
+                                                      "singers":  "Madhu Balakrishnan",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "peelithirumudi_2",
+                      "canonical_title":  "Peelithirumudi",
+                      "approx_duration_sec":  171,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Peelithirumudi",
+                                                         "id":  "W73Bzeel",
+                                                         "duration_sec":  171,
+                                                         "singers":  "K.J. Yesudas",
+                                                         "album":  "Mamangam"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Penne Thirumudi",
+                                                     "id":  "AhmpDRK5",
+                                                     "duration_sec":  173,
+                                                     "singers":  "Madhu Balakrishnan",
+                                                     "album":  "Mamangam"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kore Valapulu",
+                                                      "id":  "sQOd96mR",
+                                                      "duration_sec":  173,
+                                                      "singers":  "Madhu Balakrishnan",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "khanasangam",
+                      "canonical_title":  "Khanasangam",
+                      "approx_duration_sec":  141,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Khanasangam",
+                                                         "id":  "qGG9Dwbk",
+                                                         "duration_sec":  141,
+                                                         "singers":  "Sangeetha Sajith, Vidhyadharan Master",
+                                                         "album":  "Mamangam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "khanasangam_2",
+                      "canonical_title":  "Khanasangam",
+                      "approx_duration_sec":  141,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Khanasangam",
+                                                         "id":  "ZUnC6RJh",
+                                                         "duration_sec":  141,
+                                                         "singers":  "Vidhyadharan Master",
+                                                         "album":  "Mamangam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "mukkhera_mukkhera",
+                      "canonical_title":  "Mukkhera Mukkhera",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Mukkhera Mukkhera",
+                                                      "id":  "MrawJ_wt",
+                                                      "duration_sec":  259,
+                                                      "singers":  "Mridula Warrier",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "mukkhera_mukkhera_2",
+                      "canonical_title":  "Mukkhera Mukkhera",
+                      "approx_duration_sec":  259,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Mukkhera Mukkhera",
+                                                      "id":  "nGACuMy8",
+                                                      "duration_sec":  259,
+                                                      "singers":  "Mridula Warrier",
+                                                      "album":  "Mamangam"
+                                                  }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,153 @@
+﻿{
+    "movie":  "Vishwaroopam",
+    "movie_slug":  "vishwaroopam",
+    "year":  2013,
+    "music_director":  "Shankar–Ehsaan–Loy",
+    "languages":  [
+                      "tamil",
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "vishwaroopam",
+                      "canonical_title":  "Vishwaroopam",
+                      "approx_duration_sec":  264,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vishwaroopam",
+                                                     "id":  "lmeEl_2a",
+                                                     "duration_sec":  264,
+                                                     "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                     "album":  "Vishwaroopam (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Vishwaroop",
+                                                     "id":  "Ae-nj1FK",
+                                                     "duration_sec":  265,
+                                                     "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                     "album":  "Vishwaroop"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vishwaroopam",
+                                                      "id":  "5ohnDpzc",
+                                                      "duration_sec":  264,
+                                                      "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                      "album":  "Vishwaroopam (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "thuppaki_engal_tholile",
+                      "canonical_title":  "Thuppaki Engal Tholile",
+                      "approx_duration_sec":  283,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Thuppaki Engal Tholile",
+                                                     "id":  "SvfSbVO9",
+                                                     "duration_sec":  283,
+                                                     "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Benny Dayal",
+                                                     "album":  "Vishwaroopam (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Jung Hai",
+                                                     "id":  "doA0Kefw",
+                                                     "duration_sec":  286,
+                                                     "singers":  "Shankar-Ehsaan-Loy, Shankar Mahadevan, Benny Dayal",
+                                                     "album":  "Vishwaroop"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thupakee Thone Jeevitham",
+                                                      "id":  "gw5PV4tX",
+                                                      "duration_sec":  283,
+                                                      "singers":  "Shankar-Ehsaan-Loy, Shankar Mahadevan, Benny Dayal",
+                                                      "album":  "Vishwaroopam (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "unnai_kaanadhu_naan",
+                      "canonical_title":  "Unnai Kaanadhu Naan",
+                      "approx_duration_sec":  337,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Unnai Kaanadhu Naan",
+                                                     "id":  "JoQp--Ec",
+                                                     "duration_sec":  337,
+                                                     "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Shankar Mahadevan",
+                                                     "album":  "Vishwaroopam (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Main Radha Tu Shaam",
+                                                     "id":  "5zd2WfJA",
+                                                     "duration_sec":  339,
+                                                     "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Shankar Mahadevan",
+                                                     "album":  "Vishwaroop"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Undalaenandhi Naa Kannu",
+                                                      "id":  "jwLvmRi2",
+                                                      "duration_sec":  336,
+                                                      "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Shankar Mahadevan",
+                                                      "album":  "Vishwaroopam (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "anu_vidhaiththa_boomiyile",
+                      "canonical_title":  "Anu Vidhaiththa Boomiyile",
+                      "approx_duration_sec":  257,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Anu Vidhaiththa Boomiyile",
+                                                     "id":  "YJGux4XP",
+                                                     "duration_sec":  257,
+                                                     "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Nikhil D\u0027souza",
+                                                     "album":  "Vishwaroopam (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Koi Kahin",
+                                                     "id":  "Y0AhxyPq",
+                                                     "duration_sec":  259,
+                                                     "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Nikhil D\u0027souza",
+                                                     "album":  "Vishwaroop"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Anu Vinasa Varshamidhi",
+                                                      "id":  "RpTZtkRq",
+                                                      "duration_sec":  257,
+                                                      "singers":  "Kamal Haasan, Shankar-Ehsaan-Loy, Nikhil D\u0027souza",
+                                                      "album":  "Vishwaroopam (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "vishwaroopam_remix_by_shane_mendonsa",
+                      "canonical_title":  "Vishwaroopam (Remix by Shane Mendonsa)",
+                      "approx_duration_sec":  264,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Vishwaroopam (Remix by Shane Mendonsa)",
+                                                     "id":  "tfkz_5ov",
+                                                     "duration_sec":  264,
+                                                     "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                     "album":  "Vishwaroopam (Tamil)"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Vishwaroop (Shane Mendonsa Remix)",
+                                                     "id":  "5fvvfiUS",
+                                                     "duration_sec":  267,
+                                                     "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                     "album":  "Vishwaroop"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Vishwaroopam (Remix by Shane Mendonsa)",
+                                                      "id":  "W2Ns4fF1",
+                                                      "duration_sec":  265,
+                                                      "singers":  "Shankar-Ehsaan-Loy, Suraj Jagan",
+                                                      "album":  "Vishwaroopam (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  }
+              ]
+}

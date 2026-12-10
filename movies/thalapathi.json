@@ -1,0 +1,257 @@
+﻿{
+    "movie":  "Thalapathi (Dalapathi)",
+    "movie_slug":  "thalapathi",
+    "year":  1991,
+    "music_director":  "Ilaiyaraaja",
+    "languages":  [
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "theme_of_thalapathy",
+                      "canonical_title":  "Theme Of Thalapathy",
+                      "approx_duration_sec":  83,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Theme Of Thalapathy",
+                                                     "id":  "r_1Vt4KG",
+                                                     "duration_sec":  83,
+                                                     "singers":  "Ilaiyaraaja",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "yamunai_aatrile_1",
+                      "canonical_title":  "Yamunai Aatrile 1",
+                      "approx_duration_sec":  115,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Yamunai Aatrile 1",
+                                                     "id":  "VgNfxt_S",
+                                                     "duration_sec":  115,
+                                                     "singers":  "Mitali Banerjee Bhawmik, Chorus",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "rakkama_kaiya_thattu",
+                      "canonical_title":  "Rakkama Kaiya Thattu",
+                      "approx_duration_sec":  431,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Rakkama Kaiya Thattu",
+                                                     "id":  "AZebtXbI",
+                                                     "duration_sec":  431,
+                                                     "singers":  "S P Balasubrahmanyam, Swarnalatha, Chorus",
+                                                     "album":  "Thalapathi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chilakamma",
+                                                      "id":  "-4g8-Ry1",
+                                                      "duration_sec":  430,
+                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sundari_kannal_1",
+                      "canonical_title":  "Sundari Kannal 1",
+                      "approx_duration_sec":  432,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sundari Kannal 1",
+                                                     "id":  "n31oSp4s",
+                                                     "duration_sec":  432,
+                                                     "singers":  "S P Balasubrahmanyam, S. Janaki",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kaattukuyilu",
+                      "canonical_title":  "Kaattukuyilu",
+                      "approx_duration_sec":  329,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kaattukuyilu",
+                                                     "id":  "yNNJ2HlB",
+                                                     "duration_sec":  329,
+                                                     "singers":  "S P Balasubrahmanyam, K.J. Yesudas, Chorus",
+                                                     "album":  "Thalapathi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Singarala",
+                                                      "id":  "aUPAc-yk",
+                                                      "duration_sec":  329,
+                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, K.J. Yesudas",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "putham_pudhu",
+                      "canonical_title":  "Putham Pudhu",
+                      "approx_duration_sec":  299,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Putham Pudhu",
+                                                     "id":  "ecN3LXqI",
+                                                     "duration_sec":  299,
+                                                     "singers":  "K.J. Yesudas, S. Janaki",
+                                                     "album":  "Thalapathi"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Muddabanti",
+                                                      "id":  "RbN81sRN",
+                                                      "duration_sec":  297,
+                                                      "singers":  "Ilaiyaraaja, Mano, Swarnalatha",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sundari_kannal_2",
+                      "canonical_title":  "Sundari Kannal 2",
+                      "approx_duration_sec":  434,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Sundari Kannal 2",
+                                                     "id":  "Kuvomyhi",
+                                                     "duration_sec":  434,
+                                                     "singers":  "S P Balasubrahmanyam, S. Janaki",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "margazhithan",
+                      "canonical_title":  "Margazhithan",
+                      "approx_duration_sec":  159,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Margazhithan",
+                                                     "id":  "4hy64C5k",
+                                                     "duration_sec":  159,
+                                                     "singers":  "S P Balasubrahmanyam, Swarnalatha, Chorus",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "chinna_thayaval_1",
+                      "canonical_title":  "Chinna Thayaval 1",
+                      "approx_duration_sec":  201,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chinna Thayaval 1",
+                                                     "id":  "cahsDi_0",
+                                                     "duration_sec":  201,
+                                                     "singers":  "S. Janaki",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "yamunai_aatrile_2",
+                      "canonical_title":  "Yamunai Aatrile 2",
+                      "approx_duration_sec":  83,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Yamunai Aatrile 2",
+                                                     "id":  "BK7QieGT",
+                                                     "duration_sec":  83,
+                                                     "singers":  "Mitali Banerjee Bhawmik, Chorus",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "chinna_thayaval_2",
+                      "canonical_title":  "Chinna Thayaval 2",
+                      "approx_duration_sec":  188,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chinna Thayaval 2",
+                                                     "id":  "j4LzvEqP",
+                                                     "duration_sec":  188,
+                                                     "singers":  "S. Janaki",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "gamakam",
+                      "canonical_title":  "Gamakam",
+                      "approx_duration_sec":  48,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Gamakam",
+                                                     "id":  "vfLoJ7IR",
+                                                     "duration_sec":  48,
+                                                     "singers":  "Ilaiyaraaja",
+                                                     "album":  "Thalapathi"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sundari_neeve",
+                      "canonical_title":  "Sundari Neeve",
+                      "approx_duration_sec":  421,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sundari Neeve",
+                                                      "id":  "gY6JGABJ",
+                                                      "duration_sec":  421,
+                                                      "singers":  "Ilaiyaraaja, S.P. Balasubrahmanyam, K. S. Chithra",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ada_janmaku",
+                      "canonical_title":  "Ada Janmaku",
+                      "approx_duration_sec":  178,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ada Janmaku",
+                                                      "id":  "SaZiLXmP",
+                                                      "duration_sec":  178,
+                                                      "singers":  "Ilaiyaraaja, P. Susheela",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "yamunna_thatilo_sad",
+                      "canonical_title":  "Yamunna Thatilo - Sad",
+                      "approx_duration_sec":  78,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Yamunna Thatilo - Sad",
+                                                      "id":  "Kk2MxPOI",
+                                                      "duration_sec":  78,
+                                                      "singers":  "Swarnalatha",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "yamunna_thatilo",
+                      "canonical_title":  "Yamunna Thatilo",
+                      "approx_duration_sec":  108,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Yamunna Thatilo",
+                                                      "id":  "BIKaG50_",
+                                                      "duration_sec":  108,
+                                                      "singers":  "Swarnalatha, Ilaiyaraaja",
+                                                      "album":  "Dalapathi"
+                                                  }
+                                   }
+                  }
+              ]
+}

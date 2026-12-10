@@ -1,0 +1,154 @@
+﻿{
+    "movie":  "GOAT (The Greatest of All Time)",
+    "movie_slug":  "goat",
+    "year":  2024,
+    "music_director":  "Yuvan Shankar Raja",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi",
+                      "kannada"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "whistle_podu",
+                      "canonical_title":  "Whistle Podu",
+                      "approx_duration_sec":  281,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Whistle Podu",
+                                                     "id":  "f3Z9Vohz",
+                                                     "duration_sec":  281,
+                                                     "singers":  "Vijay, Yuvan Shankar Raja",
+                                                     "album":  "The Greatest Of All Time - (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Whistle Aesko",
+                                                      "id":  "iKT7Yft5",
+                                                      "duration_sec":  281,
+                                                      "singers":  "Yuvan Shankar Raja, Nakash Aziz",
+                                                      "album":  "The Greatest Of All Time - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Whistle Podu",
+                                                     "id":  "CqKWzZA6",
+                                                     "duration_sec":  281,
+                                                     "singers":  "Yuvan Shankar Raja, Nakash Aziz",
+                                                     "album":  "Thalapathy Is The G.O.A.T."
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Visil Podu",
+                                                       "id":  "dhXDp-QZ",
+                                                       "duration_sec":  280,
+                                                       "singers":  "Shibi Srinivasan, Devu Tresa",
+                                                       "album":  "The Greatest Of All Time"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "chinna_chinna_kangal",
+                      "canonical_title":  "Chinna Chinna Kangal",
+                      "approx_duration_sec":  269,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chinna Chinna Kangal",
+                                                     "id":  "aJ6qxPDa",
+                                                     "duration_sec":  269,
+                                                     "singers":  "Vijay, Yuvan Shankar Raja, Raja Bhavatharini",
+                                                     "album":  "The Greatest Of All Time - (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ninnu Kanna Kanulae",
+                                                      "id":  "nwQ3nYjg",
+                                                      "duration_sec":  270,
+                                                      "singers":  "Yuvan Shankar Raja, SP Charan, Chitra",
+                                                      "album":  "The Greatest Of All Time - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Chhoti Chhoti Aankhen",
+                                                     "id":  "3MSay_Sd",
+                                                     "duration_sec":  270,
+                                                     "singers":  "Yuvan Shankar Raja, Javed Ali, Chitra",
+                                                     "album":  "Thalapathy Is The G.O.A.T."
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Muddu Muddu",
+                                                       "id":  "tN-7P8uO",
+                                                       "duration_sec":  270,
+                                                       "singers":  "Devu Tresa, Sreekanth",
+                                                       "album":  "The Greatest Of All Time"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "spark",
+                      "canonical_title":  "Spark",
+                      "approx_duration_sec":  250,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Spark",
+                                                     "id":  "6qImZxC3",
+                                                     "duration_sec":  250,
+                                                     "singers":  "Yuvan Shankar Raja, Vrusha Balu",
+                                                     "album":  "The Greatest Of All Time - (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Spark",
+                                                      "id":  "aHBPq_e1",
+                                                      "duration_sec":  250,
+                                                      "singers":  "Yuvan Shankar Raja, Vrusha Balu",
+                                                      "album":  "The Greatest Of All Time - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Spark",
+                                                     "id":  "Eq9r0qaR",
+                                                     "duration_sec":  250,
+                                                     "singers":  "Yuvan Shankar Raja, Kunal Ganjawala, Vrusha Balu",
+                                                     "album":  "Thalapathy Is The G.O.A.T."
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Spark",
+                                                       "id":  "-7O7xRF6",
+                                                       "duration_sec":  250,
+                                                       "singers":  "Shibi Srinivasan, Reshma Shyam",
+                                                       "album":  "The Greatest Of All Time"
+                                                   }
+                                   }
+                  },
+                  {
+                      "slug":  "matta",
+                      "canonical_title":  "Matta",
+                      "approx_duration_sec":  212,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Matta",
+                                                     "id":  "d3rfMKEc",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Yuvan Shankar Raja, Shenbagaraj Ganesalingam, Velu, Sam, Narayanan Ravishankar",
+                                                     "album":  "The Greatest Of All Time - (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Masthie",
+                                                      "id":  "gosY2E3Z",
+                                                      "duration_sec":  212,
+                                                      "singers":  "Yuvan Shankar Raja, Shenbagaraj Ganesalingam, Velu, Sam, Narayanan Ravishankar",
+                                                      "album":  "The Greatest Of All Time - (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Aaya",
+                                                     "id":  "ow1o3uuf",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Yuvan Shankar Raja, Vrusha Balu",
+                                                     "album":  "Thalapathy Is The G.O.A.T."
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Makka",
+                                                       "id":  "zgHVHaK6",
+                                                       "duration_sec":  210,
+                                                       "singers":  "Shibi Srinivasan",
+                                                       "album":  "The Greatest Of All Time"
+                                                   }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,99 @@
+﻿{
+    "movie":  "Yashoda",
+    "movie_slug":  "yashoda",
+    "year":  2022,
+    "music_director":  "Mani Sharma",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "baby_shower",
+                      "canonical_title":  "Baby Shower",
+                      "approx_duration_sec":  238,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Baby Shower",
+                                                     "id":  "NlbvQxdB",
+                                                     "duration_sec":  238,
+                                                     "singers":  "Sahithi Chaganti",
+                                                     "album":  "Yashoda (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Baby Shower",
+                                                       "id":  "tNEJLd1j",
+                                                       "duration_sec":  238,
+                                                       "singers":  "Gopika Poornima",
+                                                       "album":  "Yashoda (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Baby Shower",
+                                                         "id":  "NsKbO57W",
+                                                         "duration_sec":  238,
+                                                         "singers":  "Gopika Poornima",
+                                                         "album":  "Yashoda (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Baby Shower",
+                                                     "id":  "WAVGI5t5",
+                                                     "duration_sec":  238,
+                                                     "singers":  "Gopika Poornima",
+                                                     "album":  "Yashoda (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Baby Shower",
+                                                      "id":  "3lSIegIq",
+                                                      "duration_sec":  238,
+                                                      "singers":  "Sahithi Chaganti",
+                                                      "album":  "Yashoda (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "motivational_song",
+                      "canonical_title":  "Motivational Song",
+                      "approx_duration_sec":  275,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Motivational Song",
+                                                     "id":  "z6O-BihJ",
+                                                     "duration_sec":  275,
+                                                     "singers":  "Ramya NSK",
+                                                     "album":  "Yashoda (Hindi)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Motivational Song",
+                                                       "id":  "v4MvD9Vo",
+                                                       "duration_sec":  275,
+                                                       "singers":  "Ramya NSK",
+                                                       "album":  "Yashoda (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Motivational Song",
+                                                         "id":  "FT2HagmN",
+                                                         "duration_sec":  275,
+                                                         "singers":  "Ramya NSK",
+                                                         "album":  "Yashoda (Malayalam)"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Motivational Song",
+                                                     "id":  "v0bDmdBo",
+                                                     "duration_sec":  275,
+                                                     "singers":  "Ramya NSK",
+                                                     "album":  "Yashoda (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Motivational Song",
+                                                      "id":  "48vQWHV0",
+                                                      "duration_sec":  275,
+                                                      "singers":  "Ramya NSK",
+                                                      "album":  "Yashoda (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

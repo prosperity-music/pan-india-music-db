@@ -1,0 +1,138 @@
+﻿{
+    "movie":  "Srimanthudu",
+    "movie_slug":  "srimanthudu",
+    "year":  2015,
+    "music_director":  "Devi Sri Prasad",
+    "languages":  [
+                      "telugu",
+                      "tamil"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "rama_rama",
+                      "canonical_title":  "Rama Rama",
+                      "approx_duration_sec":  261,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Rama Rama",
+                                                      "id":  "FOFtd2sH",
+                                                      "duration_sec":  261,
+                                                      "singers":  "Sooraj Santhosh, Ranina Reddy, M.L.R. Karthikeyan, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Rama Rama",
+                                                     "id":  "PTJlYWCD",
+                                                     "duration_sec":  262,
+                                                     "singers":  "Sooraj Santhosh, M.M. Manasi, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jatha_kalise",
+                      "canonical_title":  "Jatha Kalise",
+                      "approx_duration_sec":  224,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Jatha Kalise",
+                                                      "id":  "QUlRNq2J",
+                                                      "duration_sec":  224,
+                                                      "singers":  "Sagar, Suchitra, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Ila Manase",
+                                                     "id":  "d5srP2Be",
+                                                     "duration_sec":  225,
+                                                     "singers":  "Sagar, Suchitra, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "charuseela",
+                      "canonical_title":  "Charuseela",
+                      "approx_duration_sec":  256,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Charuseela",
+                                                      "id":  "vVJ92gv5",
+                                                      "duration_sec":  256,
+                                                      "singers":  "Yazin Nizar, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Charuseela",
+                                                     "id":  "0xOHm1s4",
+                                                     "duration_sec":  253,
+                                                     "singers":  "Yazin Nizar, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "srimanthuda",
+                      "canonical_title":  "Srimanthuda",
+                      "approx_duration_sec":  124,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Srimanthuda",
+                                                      "id":  "4WVhUpux",
+                                                      "duration_sec":  124,
+                                                      "singers":  "M.L.R. Karthikeyan, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Selvandhaney",
+                                                     "id":  "DE2w3L4o",
+                                                     "duration_sec":  126,
+                                                     "singers":  "V.V. Prassanna, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "jaago",
+                      "canonical_title":  "Jaago",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Jaago",
+                                                      "id":  "Cy_5yEUc",
+                                                      "duration_sec":  252,
+                                                      "singers":  "Raghu Dixit, Rita Thyagarajan, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Jaago",
+                                                     "id":  "sF8WqPfj",
+                                                     "duration_sec":  253,
+                                                     "singers":  "Raghu Dixit, Rita Thyagarajan, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "dhimmathirigae",
+                      "canonical_title":  "Dhimmathirigae",
+                      "approx_duration_sec":  281,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Dhimmathirigae",
+                                                      "id":  "aI4EvLBl",
+                                                      "duration_sec":  281,
+                                                      "singers":  "Simha, Geetha Madhuri, Priya Hemesh, Devi Sri Prasad",
+                                                      "album":  "Srimanthudu"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Dhammathundu",
+                                                     "id":  "PYDXtuN-",
+                                                     "duration_sec":  282,
+                                                     "singers":  "Mukesh, Priya Hemesh, Devi Sri Prasad",
+                                                     "album":  "Selvandhan"
+                                                 }
+                                   }
+                  }
+              ]
+}

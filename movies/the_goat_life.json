@@ -1,0 +1,211 @@
+﻿{
+    "movie":  "The Goat Life (Aadujeevitham)",
+    "movie_slug":  "the_goat_life",
+    "year":  2024,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "hindi",
+                      "kannada",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "meharbaan_o_rahmaan",
+                      "canonical_title":  "MEHARBAAN O RAHMAAN",
+                      "approx_duration_sec":  325,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "MEHARBAAN O RAHMAAN",
+                                                     "id":  "hybLH7G2",
+                                                     "duration_sec":  325,
+                                                     "singers":  "A.R. Rahman, Jithin Raj",
+                                                     "album":  "The Goat Life - Aadujeevitham"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "BELAKE NEE RAHMAANEY",
+                                                       "id":  "7i8QTkNs",
+                                                       "duration_sec":  325,
+                                                       "singers":  "A.R. Rahman, Jithin Raj",
+                                                       "album":  "The Goat Life - Aadujeevitham"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Periyone",
+                                                         "id":  "IjkMfl8y",
+                                                         "duration_sec":  325,
+                                                         "singers":  "A.R. Rahman, Jithin Raj",
+                                                         "album":  "The Goat Life - Aadujeevitham"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "PERIYONEY EN RAHMAANEY",
+                                                     "id":  "D33SMr1u",
+                                                     "duration_sec":  325,
+                                                     "singers":  "Jithin Raj",
+                                                     "album":  "The Goat life - Aadujeevitham"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "TEJAME RAHMAANEY",
+                                                      "id":  "VK4oSvYS",
+                                                      "duration_sec":  325,
+                                                      "singers":  "Jithin Raj",
+                                                      "album":  "The Goat Life - Aadujeevitham"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "khatti_si_woh_imli",
+                      "canonical_title":  "KHATTI SI WOH IMLI",
+                      "approx_duration_sec":  359,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "KHATTI SI WOH IMLI",
+                                                     "id":  "0D_d6P5I",
+                                                     "duration_sec":  359,
+                                                     "singers":  "A.R. Rahman, Armaan Malik, Chinmayi Sripada, Rakshita Suresh",
+                                                     "album":  "The Goat Life - Aadujeevitham"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "MANDADA TUMBA",
+                                                       "id":  "sZaoEtrv",
+                                                       "duration_sec":  359,
+                                                       "singers":  "A.R. Rahman, Vijay Yesudas, Chinmayi Sripada, Rakshitha Suresh",
+                                                       "album":  "The Goat Life - Aadujeevitham"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Omane",
+                                                         "id":  "FXcz8ceu",
+                                                         "duration_sec":  358,
+                                                         "singers":  "Vijay Yesudas, Chinmayi, Rakshita Suresh",
+                                                         "album":  "The Goat Life - Aadujeevitham"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "PATHIKATHA THEE",
+                                                     "id":  "T1wlqLEQ",
+                                                     "duration_sec":  359,
+                                                     "singers":  "Vijay Yesudas, Chinmayi Sripada, Rakshita Suresh",
+                                                     "album":  "The Goat life - Aadujeevitham"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "SARASA RAAGA KILIKINCHITA",
+                                                      "id":  "BHT11aEm",
+                                                      "duration_sec":  359,
+                                                      "singers":  "Vijay Yesudas, Chinmayi Sripada",
+                                                      "album":  "The Goat Life - Aadujeevitham"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "benevolent_breeze",
+                      "canonical_title":  "Benevolent Breeze",
+                      "approx_duration_sec":  320,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Benevolent Breeze",
+                                                     "id":  "09aEZJU0",
+                                                     "duration_sec":  320,
+                                                     "singers":  "A.R. Rahman, Navin Chander",
+                                                     "album":  "The Goat Life - Aadujeevitham"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Benevolent Breeze",
+                                                       "id":  "piYiiN50",
+                                                       "duration_sec":  320,
+                                                       "singers":  "A.R. Rahman, Navin Chander",
+                                                       "album":  "The Goat Life - Aadujeevitham"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Benevolent Breeze",
+                                                         "id":  "HHKgK-nN",
+                                                         "duration_sec":  320,
+                                                         "singers":  "A.R. Rahman, Navin Chander",
+                                                         "album":  "The Goat Life - Aadujeevitham"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Benevolent Breeze",
+                                                     "id":  "-ioNURTP",
+                                                     "duration_sec":  320,
+                                                     "singers":  "Navin Chander, A.R Rahman",
+                                                     "album":  "The Goat life - Aadujeevitham"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Benevolent Breeze",
+                                                      "id":  "VLEnWG3i",
+                                                      "duration_sec":  320,
+                                                      "singers":  "A.R. Rahman, Navin Chander",
+                                                      "album":  "The Goat Life - Aadujeevitham"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "badaweih_palestinian_folk_song",
+                      "canonical_title":  "Badaweih (Palestinian Folk Song)",
+                      "approx_duration_sec":  402,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Badaweih (Palestinian Folk Song)",
+                                                     "id":  "IAcRSJ_3",
+                                                     "duration_sec":  402,
+                                                     "singers":  "Sanaa Moussa",
+                                                     "album":  "The Goat Life - Aadujeevitham"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Badaweih (Palestinian Folk Song)",
+                                                       "id":  "cW0ZBl1f",
+                                                       "duration_sec":  402,
+                                                       "singers":  "Sanaa Moussa",
+                                                       "album":  "The Goat Life - Aadujeevitham"
+                                                   },
+                                       "tamil":  {
+                                                     "title":  "Badaweih (Palestinian Folk Song)",
+                                                     "id":  "ZKsHfdBY",
+                                                     "duration_sec":  402,
+                                                     "singers":  "Sanaa Moussa",
+                                                     "album":  "The Goat life - Aadujeevitham"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Badaweih (Palestinian Folk Song)",
+                                                      "id":  "L5-Hf3gW",
+                                                      "duration_sec":  402,
+                                                      "singers":  "Sanaa Moussa",
+                                                      "album":  "The Goat Life - Aadujeevitham"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "istigfar",
+                      "canonical_title":  "Istigfar",
+                      "approx_duration_sec":  319,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Istigfar",
+                                                     "id":  "KGgclP5p",
+                                                     "duration_sec":  319,
+                                                     "singers":  "Raja Hasan, Faiz Mustafa",
+                                                     "album":  "The Goat Life - Aadujeevitham"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Istigfar",
+                                                       "id":  "0PTZEhZs",
+                                                       "duration_sec":  319,
+                                                       "singers":  "Raja Hasan, Faiz Mustafa",
+                                                       "album":  "The Goat Life - Aadujeevitham"
+                                                   },
+                                       "tamil":  {
+                                                     "title":  "Istigfar",
+                                                     "id":  "R_ZFDUlO",
+                                                     "duration_sec":  319,
+                                                     "singers":  "Raja Hasan, Faiz Mustafa",
+                                                     "album":  "The Goat life - Aadujeevitham"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Istigfar",
+                                                      "id":  "Pm0oib6-",
+                                                      "duration_sec":  319,
+                                                      "singers":  "Raja Hasan, Faiz Mustafa",
+                                                      "album":  "The Goat Life - Aadujeevitham"
+                                                  }
+                                   }
+                  }
+              ]
+}

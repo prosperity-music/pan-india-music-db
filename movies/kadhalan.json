@@ -1,0 +1,314 @@
+﻿{
+    "movie":  "Kadhalan (Humse Hai Muqabla)",
+    "movie_slug":  "kadhalan",
+    "year":  1994,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "urvashi_uravashi_tamil",
+                      "canonical_title":  "Urvashi Uravashi (Tamil)",
+                      "approx_duration_sec":  340,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Urvashi Uravashi (Tamil)",
+                                                     "id":  "N3fvTcnY",
+                                                     "duration_sec":  340,
+                                                     "singers":  "A.R. Rahman, Suresh Peters, Shahul Hameed",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ooravasi Ooravasi",
+                                                      "id":  "LtNjh79g",
+                                                      "duration_sec":  340,
+                                                      "singers":  "A.R. Rahman, Suresh Peters, Shahul Hameed",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ennavale_adi_ennavale",
+                      "canonical_title":  "Ennavale Adi Ennavale",
+                      "approx_duration_sec":  312,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ennavale Adi Ennavale",
+                                                     "id":  "2ZqrGSVI",
+                                                     "duration_sec":  312,
+                                                     "singers":  "Unni Krishnan",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "O Cheliya",
+                                                      "id":  "mNVwUoB0",
+                                                      "duration_sec":  309,
+                                                      "singers":  "P. Unnikrishnan",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "errani_kurrathanni_koli_kunju",
+                      "canonical_title":  "Errani Kurrathanni (Koli Kunju)",
+                      "approx_duration_sec":  307,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Errani Kurrathanni (Koli Kunju)",
+                                                     "id":  "Gg4HcXuD",
+                                                     "duration_sec":  307,
+                                                     "singers":  "S.P. Balasubrahmanyam, S. Janaki",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Yerani Kurradani",
+                                                      "id":  "ENBjALpd",
+                                                      "duration_sec":  307,
+                                                      "singers":  "S.P. Balasubrahmanyam, S. Janaki",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "katru_kuthirayile",
+                      "canonical_title":  "Katru Kuthirayile",
+                      "approx_duration_sec":  92,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Katru Kuthirayile",
+                                                     "id":  "Php7OzH9",
+                                                     "duration_sec":  92,
+                                                     "singers":  "Sujatha Mohan",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Gaali Tarangalu",
+                                                      "id":  "vDg_Ed9u",
+                                                      "duration_sec":  91,
+                                                      "singers":  "K. S. Chithra",
+                                                      "album":  "Premikudu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Phoolon Jaise Pyari Pyari (With Jhankar Beats)",
+                                                     "id":  "DIRbQX0Y",
+                                                     "duration_sec":  90,
+                                                     "singers":  "S.P. Balasubramaniam",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "pettai_rap",
+                      "canonical_title":  "Pettai Rap",
+                      "approx_duration_sec":  262,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pettai Rap",
+                                                     "id":  "veZxaUw3",
+                                                     "duration_sec":  262,
+                                                     "singers":  "Suresh Peters, Shahul Hameed, Theanee Kunjaramma",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Mandapeta Malakpeta",
+                                                      "id":  "4gwfZuBn",
+                                                      "duration_sec":  262,
+                                                      "singers":  "Suresh Peters, Shahul Hameed",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "indiraiyo_ival_sundariyo",
+                      "canonical_title":  "Indiraiyo Ival Sundariyo",
+                      "approx_duration_sec":  63,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Indiraiyo Ival Sundariyo",
+                                                     "id":  "1iEfJ1Jv",
+                                                     "duration_sec":  63,
+                                                     "singers":  "Sunanda Minmini",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Alalavale",
+                                                      "id":  "k1oNOkCi",
+                                                      "duration_sec":  59,
+                                                      "singers":  "K. S. Chithra",
+                                                      "album":  "Premikudu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Maine Bheja Hai Sandesh (With Jhankar Beats)",
+                                                     "id":  "nprxBRcE",
+                                                     "duration_sec":  61,
+                                                     "singers":  "Sujata",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kathalikkum_penin_kaikal",
+                      "canonical_title":  "Kathalikkum Penin Kaikal",
+                      "approx_duration_sec":  289,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kathalikkum Penin Kaikal",
+                                                     "id":  "OsXFujal",
+                                                     "duration_sec":  289,
+                                                     "singers":  "S.P. Balasubrahmanyam, Udit Narayan, S.P. Pallavi",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Andamanani Premarani",
+                                                      "id":  "zghkWzxy",
+                                                      "duration_sec":  288,
+                                                      "singers":  "S.P. Balasubrahmanyam, Udit Narayan",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kollaiyele_thennai_vaithu",
+                      "canonical_title":  "Kollaiyele Thennai Vaithu",
+                      "approx_duration_sec":  106,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kollaiyele Thennai Vaithu",
+                                                     "id":  "cPNWAY1g",
+                                                     "duration_sec":  106,
+                                                     "singers":  "P. Jayachandran",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Muttukunte",
+                                                      "id":  "YMA7maLD",
+                                                      "duration_sec":  102,
+                                                      "singers":  "P. Unnikrishnan",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "mukkala_mukkabla_tamil",
+                      "canonical_title":  "Mukkala Mukkabla (Tamil)",
+                      "approx_duration_sec":  323,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Mukkala Mukkabla (Tamil)",
+                                                     "id":  "-Q6uY8yz",
+                                                     "duration_sec":  323,
+                                                     "singers":  "Mano, Swarnalatha",
+                                                     "album":  "Kaadhalan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Mukabala Mukabala",
+                                                      "id":  "CfcITUdK",
+                                                      "duration_sec":  323,
+                                                      "singers":  "Mano, Swarnalatha",
+                                                      "album":  "Premikudu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "muqabala_muqabala_with_jhankar_beats",
+                      "canonical_title":  "Muqabala Muqabala (With Jhankar Beats)",
+                      "approx_duration_sec":  143,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Muqabala Muqabala (With Jhankar Beats)",
+                                                     "id":  "OniVIAZn",
+                                                     "duration_sec":  143,
+                                                     "singers":  "Mano, Swarnalatha",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sun_ri_sakhi_with_jhankar_beats",
+                      "canonical_title":  "Sun Ri Sakhi (With Jhankar Beats)",
+                      "approx_duration_sec":  152,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sun Ri Sakhi (With Jhankar Beats)",
+                                                     "id":  "BSwoCpix",
+                                                     "duration_sec":  152,
+                                                     "singers":  "Hariharan",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "patti_rap_with_jhankar_beats",
+                      "canonical_title":  "Patti Rap (With Jhankar Beats)",
+                      "approx_duration_sec":  212,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Patti Rap (With Jhankar Beats)",
+                                                     "id":  "tko8Ptcf",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Suresh Peters, Noel James",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "gopala_gopala_with_jhankar_beats",
+                      "canonical_title":  "Gopala Gopala (With Jhankar Beats)",
+                      "approx_duration_sec":  166,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Gopala Gopala (With Jhankar Beats)",
+                                                     "id":  "1sZ2kR2m",
+                                                     "duration_sec":  166,
+                                                     "singers":  "S.P. Balasubramaniam, S. Janaki",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "sagar_se_milne_with_jhankar_beats",
+                      "canonical_title":  "Sagar Se Milne (With Jhankar Beats)",
+                      "approx_duration_sec":  55,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sagar Se Milne (With Jhankar Beats)",
+                                                     "id":  "zjA8EHS0",
+                                                     "duration_sec":  55,
+                                                     "singers":  "Sunanda, Minmini",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "premika_ne_pyar_se_with_jhankar_beats",
+                      "canonical_title":  "Premika Ne Pyar Se (With Jhankar Beats)",
+                      "approx_duration_sec":  162,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Premika Ne Pyar Se (With Jhankar Beats)",
+                                                     "id":  "kt8mKsXf",
+                                                     "duration_sec":  162,
+                                                     "singers":  "S.P. Balasubramaniam, Udit Narayan",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "urvashi_urvashi_with_jhankar_beats",
+                      "canonical_title":  "Urvashi Urvashi (With Jhankar Beats)",
+                      "approx_duration_sec":  197,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Urvashi Urvashi (With Jhankar Beats)",
+                                                     "id":  "MKRWgayR",
+                                                     "duration_sec":  197,
+                                                     "singers":  "A.R. Rahman, Noel James",
+                                                     "album":  "Hum Se Hai Muqabala - Kadalan (With Jhankar Beats)"
+                                                 }
+                                   }
+                  }
+              ]
+}

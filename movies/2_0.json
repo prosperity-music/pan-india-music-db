@@ -1,0 +1,97 @@
+﻿{
+    "movie":  "2.0",
+    "movie_slug":  "2_0",
+    "year":  2018,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "tamil",
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "endhira_logathu_sundariye",
+                      "canonical_title":  "Endhira Logathu Sundariye (From \"2. 0\")",
+                      "approx_duration_sec":  329,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Endhira Logathu Sundariye (From \"2. 0\")",
+                                                     "id":  "aFBP7LP_",
+                                                     "duration_sec":  329,
+                                                     "singers":  "A.R. Rahman, Sid Sriram, Shashaa Tirupati",
+                                                     "album":  "2.0 (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Mechanical Sundariye",
+                                                     "id":  "CL_UM-V6",
+                                                     "duration_sec":  330,
+                                                     "singers":  "Shashaa Tirupati, Armaan Malik, Abbas Tyrewala, A.R. Rahman",
+                                                     "album":  "2.0 (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Yanthara Lokapu Sundarive",
+                                                      "id":  "xz9ItcwQ",
+                                                      "duration_sec":  330,
+                                                      "singers":  "A.R. Rahman, Sid Sriram, Shashaa Tirupati, Ananth Sriram",
+                                                      "album":  "2.0 (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "raajali",
+                      "canonical_title":  "Raajali (From \"2. 0\")",
+                      "approx_duration_sec":  250,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Raajali (From \"2. 0\")",
+                                                     "id":  "ui3mj3j3",
+                                                     "duration_sec":  250,
+                                                     "singers":  "A.R. Rahman, Sid Sriram, Blaaze, Arjun Chandy",
+                                                     "album":  "2.0 (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Rakshassi",
+                                                     "id":  "sp4e-2Fg",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Blaaze, Kailash Kher, Nakash Aziz, Abbas Tyrewala, A.R. Rahman",
+                                                     "album":  "2.0 (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Randali",
+                                                      "id":  "ECs9kGJy",
+                                                      "duration_sec":  252,
+                                                      "singers":  "A.R. Rahman, Blaaze, Arjun Chandy, Nivas, Bhaskarabhatla",
+                                                      "album":  "2.0 (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "pullinangal",
+                      "canonical_title":  "Pullinangal (From \"2. 0\")",
+                      "approx_duration_sec":  293,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Pullinangal (From \"2. 0\")",
+                                                     "id":  "S1uFk2a5",
+                                                     "duration_sec":  293,
+                                                     "singers":  "A.R. Rahman, Bamba Bakya, Suzanne D\u0027Mello, A R Ameen",
+                                                     "album":  "2.0 (Tamil) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Nanhi Si Jaan",
+                                                     "id":  "x1Y4LEO2",
+                                                     "duration_sec":  292,
+                                                     "singers":  "Kailash Kher, A R Ameen, Suzanne D\u0027Mello, Abbas Tyrewala, A.R. Rahman",
+                                                     "album":  "2.0 (Hindi) [Original Motion Picture Soundtrack]"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Bulliguvaa",
+                                                      "id":  "9HX299Nu",
+                                                      "duration_sec":  292,
+                                                      "singers":  "A.R. Rahman, M. M. Keeravani, A R Ameen, Suzanne D\u0027Mello, Ananth Sriram",
+                                                      "album":  "2.0 (Telugu) [Original Motion Picture Soundtrack]"
+                                                  }
+                                   }
+                  }
+              ]
+}

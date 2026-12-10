@@ -1,0 +1,279 @@
+﻿{
+    "movie":  "Thug Life",
+    "movie_slug":  "thug_life",
+    "year":  2025,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "jinguchaa",
+                      "canonical_title":  "Jinguchaa",
+                      "approx_duration_sec":  260,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jinguchaa",
+                                                     "id":  "SksJOhjm",
+                                                     "duration_sec":  260,
+                                                     "singers":  "Mehboob, A.R. Rahman, Sukhwinder Singh, Ronkini Gupta, Aashima Mahajan, Vaishali Samant",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Jinguchaa",
+                                                     "id":  "CnTjxcNu",
+                                                     "duration_sec":  260,
+                                                     "singers":  "Kamal Haasan, A.R. Rahman, Vaishali Samant, Shakthisree Gopalan, Adithya RK",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Jinguchaa",
+                                                      "id":  "bsWS_i0C",
+                                                      "duration_sec":  260,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Mangli, Sri Krishna, Aashima Mahajan, Vaishali Samant",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sugar_baby",
+                      "canonical_title":  "Sugar Baby",
+                      "approx_duration_sec":  199,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sugar Baby",
+                                                     "id":  "ZXXR6-U0",
+                                                     "duration_sec":  199,
+                                                     "singers":  "Shuba, Mehboob, A.R. Rahman, Nikhita Gandhi, Shashwat Singh",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Sugar Baby",
+                                                     "id":  "wCBV26Oa",
+                                                     "duration_sec":  199,
+                                                     "singers":  "Shuba, Siva Ananth, A.R. Rahman, Alexandra Joy, Sarath Santosh",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Sugar Baby",
+                                                      "id":  "g9S_TRYL",
+                                                      "duration_sec":  199,
+                                                      "singers":  "Anantha Sriram, Shuba, A.R. Rahman, Alexandra Joy, Nakul Abhyankar",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ang_ang_morey",
+                      "canonical_title":  "Ang Ang Morey",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ang Ang Morey",
+                                                     "id":  "TLBC0P7o",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Mehboob, A.R. Rahman, Chinmayi",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Muththa Mazhai (Reprise)",
+                                                     "id":  "ymiqChkB",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Siva Ananth, A.R. Rahman, Chinmayi",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Muddu Vaana",
+                                                      "id":  "ksocbBM3",
+                                                      "duration_sec":  240,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Chinmayi",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "veer_e_kainaat",
+                      "canonical_title":  "Veer E Kainaat",
+                      "approx_duration_sec":  275,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Veer E Kainaat",
+                                                     "id":  "JWX-Osxe",
+                                                     "duration_sec":  275,
+                                                     "singers":  "Mehboob, Prashanth Venkat, A.R. Rahman, Nikhita Gandhi, A. R. Ameen",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vinveli Nayaga",
+                                                     "id":  "c4xIq_Wg",
+                                                     "duration_sec":  274,
+                                                     "singers":  "Karthik Netha, Prashanth Venkat, A.R. Rahman, Shruti Haasan, A. R. Ameen",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Visvada Naayakaa",
+                                                      "id":  "dN1jn16I",
+                                                      "duration_sec":  274,
+                                                      "singers":  "Anantha Sriram, Prashanth Venkat, A.R. Rahman, Alexandra Joy, A. R. Ameen",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "chand_ke_tukdey",
+                      "canonical_title":  "Chand Ke Tukdey",
+                      "approx_duration_sec":  277,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chand Ke Tukdey",
+                                                     "id":  "D3xa5sFg",
+                                                     "duration_sec":  277,
+                                                     "singers":  "Mehboob, A.R. Rahman, Sneha Shankar",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Anju Vanna Poove",
+                                                     "id":  "hYKfzsaN",
+                                                     "duration_sec":  277,
+                                                     "singers":  "Karthik Netha, A.R. Rahman, Charulatha Mani",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Achcha Vanne Poovvaa",
+                                                      "id":  "HAKiI7pz",
+                                                      "duration_sec":  277,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Charulatha Mani",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "o_maara",
+                      "canonical_title":  "O Maara",
+                      "approx_duration_sec":  180,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "O Maara",
+                                                     "id":  "j3CaTMLe",
+                                                     "duration_sec":  180,
+                                                     "singers":  "MC Heam, A.R. Rahman, Nitesh Aher",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "O Maara",
+                                                     "id":  "KDKgBdqz",
+                                                     "duration_sec":  180,
+                                                     "singers":  "Paal Dabba, A.R. Rahman",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "O Maara",
+                                                      "id":  "pyAVNwjL",
+                                                      "duration_sec":  180,
+                                                      "singers":  "Rakendu Mouli, A.R. Rahman, Adithya RK",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ek_chehra",
+                      "canonical_title":  "Ek Chehra",
+                      "approx_duration_sec":  180,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ek Chehra",
+                                                     "id":  "uPvANwqC",
+                                                     "duration_sec":  180,
+                                                     "singers":  "Mehboob, A.R. Rahman, Shifa Ruby",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Engeyo",
+                                                     "id":  "Z3DfEefl",
+                                                     "duration_sec":  176,
+                                                     "singers":  "Siva Ananth, A.R. Rahman, Rakshita Suresh",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Andaala Musuru",
+                                                      "id":  "RNu1u2u-",
+                                                      "duration_sec":  176,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Rakshita Suresh",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "let_s_play",
+                      "canonical_title":  "Let\u0027s Play",
+                      "approx_duration_sec":  159,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Let\u0027s Play",
+                                                     "id":  "gbnBbUn1",
+                                                     "duration_sec":  159,
+                                                     "singers":  "A.R. Rahman, thoughtsfornow",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Let\u0027s Play",
+                                                     "id":  "VVwtIbmw",
+                                                     "duration_sec":  159,
+                                                     "singers":  "thoughtsfornow, A.R. Rahman",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Let\u0027s Play",
+                                                      "id":  "PzisSank",
+                                                      "duration_sec":  159,
+                                                      "singers":  "A.R. Rahman, thoughtsfornow",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "chand_ke_tukdey_reprise",
+                      "canonical_title":  "Chand Ke Tukdey (Reprise)",
+                      "approx_duration_sec":  254,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chand Ke Tukdey (Reprise)",
+                                                     "id":  "UzqfA9cv",
+                                                     "duration_sec":  254,
+                                                     "singers":  "Mehboob, A.R. Rahman, Vijay Prakash",
+                                                     "album":  "Thug Life (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Anju Vanna Poove (Reprise)",
+                                                     "id":  "ghAupqah",
+                                                     "duration_sec":  254,
+                                                     "singers":  "Karthik Netha, A.R. Rahman",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Achcha Vanne Poovvaa (Reprise)",
+                                                      "id":  "7jo3qaPI",
+                                                      "duration_sec":  254,
+                                                      "singers":  "Anantha Sriram, A.R. Rahman, Vijay Yesudas",
+                                                      "album":  "Thug Life (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "muththa_mazhai",
+                      "canonical_title":  "Muththa Mazhai",
+                      "approx_duration_sec":  241,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Muththa Mazhai",
+                                                     "id":  "tzCson1z",
+                                                     "duration_sec":  241,
+                                                     "singers":  "Dhee, A.R. Rahman, Siva Ananth",
+                                                     "album":  "Thug Life (Tamil)"
+                                                 }
+                                   }
+                  }
+              ]
+}

@@ -1,0 +1,189 @@
+﻿{
+    "movie":  "Raayan",
+    "movie_slug":  "raayan",
+    "year":  2024,
+    "music_director":  "A. R. Rahman",
+    "languages":  [
+                      "hindi",
+                      "malayalam",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "koi_tod_na_iska",
+                      "canonical_title":  "Koi Tod Na Iska",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Koi Tod Na Iska",
+                                                     "id":  "mNL5oZyN",
+                                                     "duration_sec":  245,
+                                                     "singers":  "Sukhwinder Singh, Kumaar",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Adangatha Asuran",
+                                                         "id":  "8RsIOcIp",
+                                                         "duration_sec":  246,
+                                                         "singers":  "Sreekanth Hariharan, Shenbagaraj Ganesalingam, Deepak Ram",
+                                                         "album":  "Raayan"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Adangaatha Asuran",
+                                                     "id":  "U3toC5j0",
+                                                     "duration_sec":  249,
+                                                     "singers":  "A.R. Rahman, Dhanush",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thala Vanchi Eragade",
+                                                      "id":  "76fzcwHT",
+                                                      "duration_sec":  250,
+                                                      "singers":  "Hemachandra, Sarath Santosh, Chandrabose",
+                                                      "album":  "Raayan"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "mood_kirkira",
+                      "canonical_title":  "Mood Kirkira",
+                      "approx_duration_sec":  246,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Mood Kirkira",
+                                                     "id":  "Wwzpz5ou",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Nakash Aziz, Antara Nandy, Kumaar",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Water Packet",
+                                                         "id":  "ffckg_iF",
+                                                         "duration_sec":  246,
+                                                         "singers":  "Sivaangi Krishnakumar, Deepak Ram, Yadu Krishnan K",
+                                                         "album":  "Raayan"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Water Packet",
+                                                     "id":  "IxIEpU8N",
+                                                     "duration_sec":  246,
+                                                     "singers":  "Santhosh Narayanan, Shweta Mohan, Gana Kadhar",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Peechu Mithaay",
+                                                      "id":  "pU1mPrWv",
+                                                      "duration_sec":  246,
+                                                      "singers":  "Vijay Prakash, Haripriya, Ramajogayya Sastry",
+                                                      "album":  "Raayan"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "raayan_rumble",
+                      "canonical_title":  "Raayan Rumble",
+                      "approx_duration_sec":  212,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Raayan Rumble",
+                                                     "id":  "6I386RQD",
+                                                     "duration_sec":  212,
+                                                     "singers":  "Arivu, MC Heam",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Raayan Rumble",
+                                                         "id":  "HL4Tp8DC",
+                                                         "duration_sec":  210,
+                                                         "singers":  "Narayanan Ravishankar, Deepak Ram",
+                                                         "album":  "Raayan"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Raayan Rumble",
+                                                     "id":  "l6Djz-CI",
+                                                     "duration_sec":  210,
+                                                     "singers":  "Arivu",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Raayan Rumble",
+                                                      "id":  "TOqbSXRx",
+                                                      "duration_sec":  213,
+                                                      "singers":  "Arivu, Rakendu Mouli",
+                                                      "album":  "Raayan"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sarvsresth",
+                      "canonical_title":  "Sarvsresth",
+                      "approx_duration_sec":  167,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sarvsresth",
+                                                     "id":  "YZdkytyh",
+                                                     "duration_sec":  167,
+                                                     "singers":  "Nanku, MC Heam",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Odathada Odathada",
+                                                         "id":  "3vZxR_Yl",
+                                                         "duration_sec":  166,
+                                                         "singers":  "Barath K Rajesh, Deepak Ram",
+                                                         "album":  "Raayan"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Odatha da Odatha da",
+                                                     "id":  "K_CmCtV7",
+                                                     "duration_sec":  165,
+                                                     "singers":  "ADK",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Urakara Urakara",
+                                                      "id":  "rY8ga9K1",
+                                                      "duration_sec":  166,
+                                                      "singers":  "Rakendu Mouli",
+                                                      "album":  "Raayan"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "oh_raaya",
+                      "canonical_title":  "Oh Raaya",
+                      "approx_duration_sec":  207,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Oh Raaya",
+                                                     "id":  "NSXie51o",
+                                                     "duration_sec":  207,
+                                                     "singers":  "Runaa Rizvii Shivamani, Nirmika Singh",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Ohh Raaya",
+                                                         "id":  "YRgbR_Sg",
+                                                         "duration_sec":  207,
+                                                         "singers":  "Aparna Harikumar, Deepak Ram",
+                                                         "album":  "Raayan"
+                                                     },
+                                       "tamil":  {
+                                                     "title":  "Oh Raaya",
+                                                     "id":  "Ih18vjsj",
+                                                     "duration_sec":  207,
+                                                     "singers":  "A.R. Rahman, Ganavya, Dhanush",
+                                                     "album":  "Raayan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Oh Raaya",
+                                                      "id":  "m3rJJVSx",
+                                                      "duration_sec":  207,
+                                                      "singers":  "Ganavya Doraiswamy, Kalpradah",
+                                                      "album":  "Raayan"
+                                                  }
+                                   }
+                  }
+              ]
+}

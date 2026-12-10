@@ -1,0 +1,251 @@
+﻿{
+    "movie":  "Jana Nayagan",
+    "movie_slug":  "jana_nayagan",
+    "year":  2026,
+    "music_director":  "Anirudh Ravichander",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "thalapathy_kacheri",
+                      "canonical_title":  "Thalapathy Kacheri",
+                      "approx_duration_sec":  194,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Thalapathy Kacheri",
+                                                     "id":  "IR7Z4VvK",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Anirudh Ravichander, Nazeeruddin, Jayanth Maadhur, Arun Kaundinya, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Thalapathy Kacheri",
+                                                     "id":  "VVGMcJep",
+                                                     "duration_sec":  197,
+                                                     "singers":  "Anirudh Ravichander, Vijay, Arivu",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Thalapathy Kacheri",
+                                                      "id":  "yumvshMF",
+                                                      "duration_sec":  197,
+                                                      "singers":  "Anirudh Ravichander, Nazeeruddin, Jayanth Maadhur, Arun Kaundinya, Srinivasa Mouli",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jhilmil_gudiya",
+                      "canonical_title":  "Jhilmil Gudiya",
+                      "approx_duration_sec":  232,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jhilmil Gudiya",
+                                                     "id":  "ucIarc2a",
+                                                     "duration_sec":  232,
+                                                     "singers":  "Anirudh Ravichander, Krishna Chaitanya, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Chella Magale",
+                                                     "id":  "_f0mDHXf",
+                                                     "duration_sec":  232,
+                                                     "singers":  "Anirudh Ravichander, Vijay, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kanna Vinave",
+                                                      "id":  "OaSfUlZk",
+                                                      "duration_sec":  232,
+                                                      "singers":  "Anirudh Ravichander, Krishna Chaitanya, Krishna Kanth",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "khoon_ka_devata",
+                      "canonical_title":  "Khoon Ka Devata",
+                      "approx_duration_sec":  106,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Khoon Ka Devata",
+                                                     "id":  "ODP3whGE",
+                                                     "duration_sec":  106,
+                                                     "singers":  "Anirudh Ravichander, Saicharan Bhaskaruni, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Raavana Mavandaa",
+                                                     "id":  "Y7vfRRec",
+                                                     "duration_sec":  107,
+                                                     "singers":  "Anirudh Ravichander, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Raavana Suthudae",
+                                                      "id":  "I9U1KBNk",
+                                                      "duration_sec":  106,
+                                                      "singers":  "Anirudh Ravichander, Saicharan Bhaskaruni, Srinivasa Mouli",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sab_mera_tu",
+                      "canonical_title":  "Sab Mera Tu",
+                      "approx_duration_sec":  121,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sab Mera Tu",
+                                                     "id":  "csc-XdxC",
+                                                     "duration_sec":  121,
+                                                     "singers":  "Anirudh Ravichander, Yasaswi Kondepudi, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Adiye En Poonthene",
+                                                     "id":  "d0MtbwEE",
+                                                     "duration_sec":  121,
+                                                     "singers":  "Anirudh Ravichander, Ravi G, Karthik Netha",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Alige Velli Pomake",
+                                                      "id":  "Zu8CqUry",
+                                                      "duration_sec":  121,
+                                                      "singers":  "Anirudh Ravichander, Yasaswi Kondepudi, Krishna Kanth",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "the_true_leader",
+                      "canonical_title":  "The True Leader",
+                      "approx_duration_sec":  110,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "The True Leader",
+                                                     "id":  "XQYpcMcS",
+                                                     "duration_sec":  110,
+                                                     "singers":  "Anirudh Ravichander, Amogh Balaji",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "The True Leader",
+                                                     "id":  "UdQZPWjT",
+                                                     "duration_sec":  110,
+                                                     "singers":  "Anirudh Ravichander, Amogh Balaji",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "The True Leader",
+                                                      "id":  "uFkiupHf",
+                                                      "duration_sec":  110,
+                                                      "singers":  "Anirudh Ravichander, Amogh Balaji",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "sooni_aankhen",
+                      "canonical_title":  "Sooni Aankhen",
+                      "approx_duration_sec":  181,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Sooni Aankhen",
+                                                     "id":  "xoWLv2qs",
+                                                     "duration_sec":  181,
+                                                     "singers":  "Anirudh Ravichander, Nitya Santhoshini, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Uravu",
+                                                     "id":  "PfOVsJwJ",
+                                                     "duration_sec":  182,
+                                                     "singers":  "Anirudh Ravichander, Madhushree, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Amma Pilupuni",
+                                                      "id":  "a6wKZg6D",
+                                                      "duration_sec":  181,
+                                                      "singers":  "Anirudh Ravichander, Nitya Santhoshini, Srinivasa Mouli",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "jiye_tere_hi_sahaare",
+                      "canonical_title":  "Jiye Tere Hi Sahaare",
+                      "approx_duration_sec":  235,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Jiye Tere Hi Sahaare",
+                                                     "id":  "SPqMhEzq",
+                                                     "duration_sec":  235,
+                                                     "singers":  "Anirudh Ravichander, Sri Krishna, Vishal Mishra, Ritesh G Rao",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Oru Pere Varalaaru",
+                                                     "id":  "1rG3VNnw",
+                                                     "duration_sec":  235,
+                                                     "singers":  "Anirudh Ravichander, Vishal Mishra, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Oka Paerae Alaraaru",
+                                                      "id":  "8lTS9hUp",
+                                                      "duration_sec":  235,
+                                                      "singers":  "Anirudh Ravichander, Sri Krishna, Vishal Mishra, Srinivasa Mouli",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tvk_theme",
+                      "canonical_title":  "Tvk Theme",
+                      "approx_duration_sec":  99,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tvk Theme",
+                                                     "id":  "I1Ya6C28",
+                                                     "duration_sec":  99,
+                                                     "singers":  "Anirudh Ravichander, Saicharan Bhaskaruni, Srinivasa Mouli",
+                                                     "album":  "Jan Neta - Hindi"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Thalapathy Vetri Kondan",
+                                                     "id":  "mbQf1IFa",
+                                                     "duration_sec":  102,
+                                                     "singers":  "Anirudh Ravichander, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tvk Theme",
+                                                      "id":  "o2uALvwb",
+                                                      "duration_sec":  99,
+                                                      "singers":  "Anirudh Ravichander, Saicharan Bhaskaruni, Srinivasa Mouli",
+                                                      "album":  "Jana Nayakudu - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ulla_olicha_uyire",
+                      "canonical_title":  "Ulla Olicha Uyire",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Ulla Olicha Uyire",
+                                                     "id":  "5x2kZ0b9",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Anirudh Ravichander, Vivek",
+                                                     "album":  "Jana Nayagan - Tamil"
+                                                 }
+                                   }
+                  }
+              ]
+}

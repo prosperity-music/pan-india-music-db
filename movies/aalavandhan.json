@@ -1,0 +1,188 @@
+﻿{
+    "movie":  "Aalavandhan (Abhay)",
+    "movie_slug":  "aalavandhan",
+    "year":  2001,
+    "music_director":  "Shankar–Ehsaan–Loy",
+    "languages":  [
+                      "tamil",
+                      "hindi",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "africa_kattu_puli",
+                      "canonical_title":  "Africa Kattu Puli",
+                      "approx_duration_sec":  296,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Africa Kattu Puli",
+                                                     "id":  "0dYIf98w",
+                                                     "duration_sec":  296,
+                                                     "singers":  "Nandhini",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Zingoria (Abhay / Soundtrack Version)",
+                                                     "id":  "DWnBvqKT",
+                                                     "duration_sec":  298,
+                                                     "singers":  "Nandini",
+                                                     "album":  "Abhay"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Andhamaina Aadapuli",
+                                                      "id":  "TCl0penx",
+                                                      "duration_sec":  299,
+                                                      "singers":  "Shankar-Ehsaan-Loy, Swarnalatha",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aalavandan",
+                      "canonical_title":  "Aalavandan",
+                      "approx_duration_sec":  198,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Aalavandan",
+                                                     "id":  "UsMsWEB2",
+                                                     "duration_sec":  198,
+                                                     "singers":  "Shankar Mahadevan",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Kal Tak Mujhko Gaurav Tha (Abhay / Soundtrack Version)",
+                                                     "id":  "T1fyCRuC",
+                                                     "duration_sec":  196,
+                                                     "singers":  "Kamal Hassan",
+                                                     "album":  "Abhay"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Aggipidugai",
+                                                      "id":  "NQXGl7Gn",
+                                                      "duration_sec":  200,
+                                                      "singers":  "Shankar-Ehsaan-Loy, S.P. Balasubrahmanyam",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kadavaul_paadhi_1",
+                      "canonical_title":  "Kadavaul Paadhi (1)",
+                      "approx_duration_sec":  194,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kadavaul Paadhi (1)",
+                                                     "id":  "pddbL4vJ",
+                                                     "duration_sec":  194,
+                                                     "singers":  "Kamal Hassan, N, ini Srikar Srikar",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Dhaivam Sagamai",
+                                                      "id":  "iGNw4IeZ",
+                                                      "duration_sec":  196,
+                                                      "singers":  "Shankar-Ehsaan-Loy, S.P. Balasubrahmanyam",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "kadavaul_paadhi_2",
+                      "canonical_title":  "Kadavaul Paadhi (2)",
+                      "approx_duration_sec":  161,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kadavaul Paadhi (2)",
+                                                     "id":  "sfOqZfq3",
+                                                     "duration_sec":  161,
+                                                     "singers":  "Kamal Hassan",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Hey! Who Are You (Abhay / Soundtrack Version)",
+                                                     "id":  "3587kHJY",
+                                                     "duration_sec":  163,
+                                                     "singers":  "Kamal Hassan, Manisha Koirala",
+                                                     "album":  "Abhay"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nuvvu Evaro",
+                                                      "id":  "UV1zzIEL",
+                                                      "duration_sec":  162,
+                                                      "singers":  "Shankar-Ehsaan-Loy, S.P. Balasubrahmanyam, Harini",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "siri_siri",
+                      "canonical_title":  "Siri Siri",
+                      "approx_duration_sec":  382,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Siri Siri",
+                                                     "id":  "VFUU7T--",
+                                                     "duration_sec":  382,
+                                                     "singers":  "Kamal Hassan, Mahalakshmi Iyer",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Hasde Hasde (Abhay / Soundtrack Version)",
+                                                     "id":  "wPHO9mCx",
+                                                     "duration_sec":  383,
+                                                     "singers":  "Kamal Hassan, Mahalaxmi",
+                                                     "album":  "Abhay"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Navvu Navvu Navvu",
+                                                      "id":  "FKn3oreM",
+                                                      "duration_sec":  382,
+                                                      "singers":  "Shankar-Ehsaan-Loy, S.P. Balasubrahmanyam, Harini",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "un_azhagukku",
+                      "canonical_title":  "Un Azhagukku",
+                      "approx_duration_sec":  405,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Un Azhagukku",
+                                                     "id":  "VFdFZfRl",
+                                                     "duration_sec":  405,
+                                                     "singers":  "Shankar Mahadevan, Sujatha Mohan",
+                                                     "album":  "Aalavandhan"
+                                                 },
+                                       "hindi":  {
+                                                     "title":  "Koyal Se Mili (Abhay / Soundtrack Version)",
+                                                     "id":  "gOpQGist",
+                                                     "duration_sec":  407,
+                                                     "singers":  "Shankar Mahadevan, Sujatha Mohan",
+                                                     "album":  "Abhay"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kannulalo Merpu",
+                                                      "id":  "jzAI-14l",
+                                                      "duration_sec":  407,
+                                                      "singers":  "Shankar-Ehsaan-Loy, S.P. Balasubrahmanyam, Sujatha Mohan",
+                                                      "album":  "Abhay"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "dekho_abhay_abhay_soundtrack_version",
+                      "canonical_title":  "Dekho Abhay (Abhay / Soundtrack Version)",
+                      "approx_duration_sec":  201,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Dekho Abhay (Abhay / Soundtrack Version)",
+                                                     "id":  "Hx-Nyx-z",
+                                                     "duration_sec":  201,
+                                                     "singers":  "Shankar Mahadevan",
+                                                     "album":  "Abhay"
+                                                 }
+                                   }
+                  }
+              ]
+}

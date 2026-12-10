@@ -1,0 +1,223 @@
+﻿{
+    "movie":  "Thunivu",
+    "movie_slug":  "thunivu",
+    "year":  2023,
+    "music_director":  "Ghibran",
+    "languages":  [
+                      "tamil",
+                      "telugu",
+                      "hindi"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "chilla_chilla",
+                      "canonical_title":  "Chilla Chilla",
+                      "approx_duration_sec":  222,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Chilla Chilla",
+                                                     "id":  "605Po4CO",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Ghibran, Anirudh Ravichander, Vaisagh",
+                                                     "album":  "Thunivu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Chill Chill Chill",
+                                                      "id":  "M89CvhU6",
+                                                      "duration_sec":  222,
+                                                      "singers":  "Yazin Nizar",
+                                                      "album":  "Tegimpu"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Hotty Naughty",
+                                                     "id":  "WdlskBRe",
+                                                     "duration_sec":  218,
+                                                     "singers":  "Pritam, Sunidhi Chauhan, Neeraj Shreedhar",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "kasethan_kadavulada",
+                      "canonical_title":  "Kasethan Kadavulada",
+                      "approx_duration_sec":  188,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Kasethan Kadavulada",
+                                                     "id":  "6tIU-ixA",
+                                                     "duration_sec":  188,
+                                                     "singers":  "Ghibran, Manju Warrier, Vaisagh",
+                                                     "album":  "Thunivu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Cash Ante Daivam",
+                                                      "id":  "jrGP8v2M",
+                                                      "duration_sec":  189,
+                                                      "singers":  "Sindhuja Srinivasan, Anudeep Dev",
+                                                      "album":  "Tegimpu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "gangstaa",
+                      "canonical_title":  "Gangstaa",
+                      "approx_duration_sec":  200,
+                      "versions":  {
+                                       "tamil":  {
+                                                     "title":  "Gangstaa",
+                                                     "id":  "6b-UYeNr",
+                                                     "duration_sec":  200,
+                                                     "singers":  "Ghibran, Shabir Sulthan",
+                                                     "album":  "Thunivu"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Gangstaa",
+                                                      "id":  "Qf_fN6a1",
+                                                      "duration_sec":  200,
+                                                      "singers":  "Prudhvi Chandra",
+                                                      "album":  "Tegimpu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "paisa",
+                      "canonical_title":  "Paisa",
+                      "approx_duration_sec":  234,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Paisa",
+                                                     "id":  "JrIONT3W",
+                                                     "duration_sec":  234,
+                                                     "singers":  "R.D.B., Manak E., Selina",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "gale_lag_ja_version_1",
+                      "canonical_title":  "Gale Lag Ja (Version 1)",
+                      "approx_duration_sec":  252,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Gale Lag Ja (Version 1)",
+                                                     "id":  "tc_QX8gX",
+                                                     "duration_sec":  252,
+                                                     "singers":  "Pritam, Javed Ali, Banjyotsna, Ashish Pandit",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "baamulaiza",
+                      "canonical_title":  "Baamulaiza",
+                      "approx_duration_sec":  290,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Baamulaiza",
+                                                     "id":  "C2FQ3uJ3",
+                                                     "duration_sec":  290,
+                                                     "singers":  "Pritam, Mika Singh, Domnique Cerejo, Style Bhai, Irshad Kamil",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "rishte_naate_remix_version",
+                      "canonical_title":  "Rishte Naate (Remix Version)",
+                      "approx_duration_sec":  266,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Rishte Naate (Remix Version)",
+                                                     "id":  "QgxLEJl2",
+                                                     "duration_sec":  266,
+                                                     "singers":  "Pritam, Kunal Ganjawala, Suzanne Demello, Sayeed Quadri",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "de_dana_dan",
+                      "canonical_title":  "De Dana Dan",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "De Dana Dan",
+                                                     "id":  "S2hFhKzX",
+                                                     "duration_sec":  245,
+                                                     "singers":  "Ad Boyz, Sameer",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "paisa_club_mix_version",
+                      "canonical_title":  "Paisa (Club Mix Version)",
+                      "approx_duration_sec":  227,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Paisa (Club Mix Version)",
+                                                     "id":  "LiZk0eGU",
+                                                     "duration_sec":  227,
+                                                     "singers":  "R.D.B., Manak E., Selina",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "baamulaiza_ragga_mix_version",
+                      "canonical_title":  "Baamulaiza (Ragga Mix Version)",
+                      "approx_duration_sec":  312,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Baamulaiza (Ragga Mix Version)",
+                                                     "id":  "vSIk1LYo",
+                                                     "duration_sec":  312,
+                                                     "singers":  "Pritam, Domnique Cerejo, Style Bhai, Irshad Kamil",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "gale_lag_ja_version_2",
+                      "canonical_title":  "Gale Lag Ja (Version 2)",
+                      "approx_duration_sec":  261,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Gale Lag Ja (Version 2)",
+                                                     "id":  "9RicDFv0",
+                                                     "duration_sec":  261,
+                                                     "singers":  "Pritam, Javed Ali, Banjyotsna, Domnique Cerejo, Ashish Pandit",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "hotty_naughty_remix_version",
+                      "canonical_title":  "Hotty Naughty (Remix Version)",
+                      "approx_duration_sec":  228,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hotty Naughty (Remix Version)",
+                                                     "id":  "iB2ONHeF",
+                                                     "duration_sec":  228,
+                                                     "singers":  "Pritam, Kalpana Patowary, Neeraj Shreedhar",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "baamulaiza_remix_version",
+                      "canonical_title":  "Baamulaiza (Remix Version)",
+                      "approx_duration_sec":  265,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Baamulaiza (Remix Version)",
+                                                     "id":  "V2JWps53",
+                                                     "duration_sec":  265,
+                                                     "singers":  "Pritam, Mika Singh, Domnique Cerejo, Style Bhai, Irshad Kamil",
+                                                     "album":  "De Dana Dan (Original Motion Picture Soundtrack)"
+                                                 }
+                                   }
+                  }
+              ]
+}

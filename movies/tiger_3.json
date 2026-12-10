@@ -1,0 +1,181 @@
+﻿{
+    "movie":  "Tiger 3",
+    "movie_slug":  "tiger_3",
+    "year":  2023,
+    "music_director":  "Pritam",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "leke_prabhu_ka_naam",
+                      "canonical_title":  "Leke Prabhu Ka Naam",
+                      "approx_duration_sec":  215,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Leke Prabhu Ka Naam",
+                                                     "id":  "ViAZNB0w",
+                                                     "duration_sec":  215,
+                                                     "singers":  "Pritam, Arijit Singh, Nikhita Gandhi, Amitabh Bhattacharya",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tiger Partyla Naam",
+                                                     "id":  "ewNWJGMJ",
+                                                     "duration_sec":  215,
+                                                     "singers":  "Pritam, Benny Dayal, Anusha Mani, Madhan Karky",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Yegire Manasey",
+                                                      "id":  "oA7qfpIh",
+                                                      "duration_sec":  215,
+                                                      "singers":  "Pritam, Benny Dayal, Anusha Mani, Chandra Bose",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "ruaan",
+                      "canonical_title":  "Ruaan",
+                      "approx_duration_sec":  257,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Ruaan",
+                                                     "id":  "lnSEyGuS",
+                                                     "duration_sec":  257,
+                                                     "singers":  "Pritam, Arijit Singh, Irshad Kamil",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Uyirula Ula",
+                                                     "id":  "uqHAgbIn",
+                                                     "duration_sec":  257,
+                                                     "singers":  "Pritam, Abhay Jodhpurkar, Madhan Karky",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Prathi Kanam Kanam",
+                                                      "id":  "NWk0o_Kp",
+                                                      "duration_sec":  257,
+                                                      "singers":  "Pritam, Abhay Jodhpurkar, Chandra Bose",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tiger_3_theme",
+                      "canonical_title":  "Tiger 3 Theme",
+                      "approx_duration_sec":  222,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tiger 3 Theme",
+                                                     "id":  "VL0Xut3l",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Tanuj Tiku, Julius Packiam",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tiger 3 Theme",
+                                                     "id":  "Unz1W0LP",
+                                                     "duration_sec":  222,
+                                                     "singers":  "Tanuj Tiku, Julius Packiam",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tiger 3 Theme",
+                                                      "id":  "saXz9GHz",
+                                                      "duration_sec":  222,
+                                                      "singers":  "Tanuj Tiku, Julius Packiam",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tiger_x_zoya_theme",
+                      "canonical_title":  "Tiger x Zoya Theme",
+                      "approx_duration_sec":  172,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tiger x Zoya Theme",
+                                                     "id":  "VpBMTy3g",
+                                                     "duration_sec":  172,
+                                                     "singers":  "Tanuj Tiku, Pritam, Abhishek Nailwal, Irshad Kamil",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tiger x Zoya Theme",
+                                                     "id":  "gAFP6pB0",
+                                                     "duration_sec":  172,
+                                                     "singers":  "Tanuj Tiku, Pritam, Abhishek Nailwal, Irshad Kamil",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tiger x Zoya Theme",
+                                                      "id":  "SQGbDIUl",
+                                                      "duration_sec":  172,
+                                                      "singers":  "Tanuj Tiku, Pritam, Abhishek Nailwal, Irshad Kamil",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aatish_s_theme",
+                      "canonical_title":  "Aatish’s Theme",
+                      "approx_duration_sec":  147,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aatish’s Theme",
+                                                     "id":  "sCMK5xaq",
+                                                     "duration_sec":  147,
+                                                     "singers":  "Tanuj Tiku",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Aatish’s Theme",
+                                                     "id":  "flKyYPcI",
+                                                     "duration_sec":  147,
+                                                     "singers":  "Tanuj Tiku",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Aatish’s Theme",
+                                                      "id":  "rZNFwoPr",
+                                                      "duration_sec":  147,
+                                                      "singers":  "Tanuj Tiku",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tiger_x_pathaan_theme",
+                      "canonical_title":  "Tiger x Pathaan Theme",
+                      "approx_duration_sec":  256,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tiger x Pathaan Theme",
+                                                     "id":  "au1LdWat",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Tanuj Tiku, Julius Packiam, Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "Tiger 3"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tiger x Pathaan Theme",
+                                                     "id":  "rCEZXWrp",
+                                                     "duration_sec":  256,
+                                                     "singers":  "Tanuj Tiku, Julius Packiam, Sanchit Balhara, Ankit Balhara",
+                                                     "album":  "Tiger 3 - Tamil"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Tiger x Pathaan Theme",
+                                                      "id":  "DiFoSuiX",
+                                                      "duration_sec":  256,
+                                                      "singers":  "Tanuj Tiku, Julius Packiam, Sanchit Balhara, Ankit Balhara",
+                                                      "album":  "Tiger 3 - Telugu"
+                                                  }
+                                   }
+                  }
+              ]
+}

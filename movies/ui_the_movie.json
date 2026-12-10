@@ -1,0 +1,75 @@
+﻿{
+    "movie":  "UI: The Movie",
+    "movie_slug":  "ui_the_movie",
+    "year":  2025,
+    "music_director":  "B. Ajaneesh Loknath",
+    "languages":  [
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "troll_song",
+                      "canonical_title":  "Troll Song",
+                      "approx_duration_sec":  218,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Troll Song",
+                                                       "id":  "gFhFUvXQ",
+                                                       "duration_sec":  218,
+                                                       "singers":  "B Ajaneesh Loknath, Anup Bhandari, Aishwarya Rangarajan, Harshika Devanathan",
+                                                       "album":  "UI - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Troll Song - Malayalam",
+                                                         "id":  "6si_V91N",
+                                                         "duration_sec":  220,
+                                                         "singers":  "Roshan, Merin Gregory, Aavani Malhar",
+                                                         "album":  "UI - Malayalam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "cheap_song",
+                      "canonical_title":  "Cheap Song",
+                      "approx_duration_sec":  189,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Cheap Song",
+                                                       "id":  "DWn1om_k",
+                                                       "duration_sec":  189,
+                                                       "singers":  "Vijay Prakash, Nakash Aziz, Deepak Blue",
+                                                       "album":  "UI - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Cheap Song - Malayalam",
+                                                         "id":  "3pqwh2YI",
+                                                         "duration_sec":  191,
+                                                         "singers":  "Vijay Prakash, Nakash Aziz, Deepak Blue",
+                                                         "album":  "UI - Malayalam"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "fan_india_song",
+                      "canonical_title":  "Fan India Song",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "kannada":  {
+                                                       "title":  "Fan India Song",
+                                                       "id":  "GyQTixb0",
+                                                       "duration_sec":  202,
+                                                       "singers":  "Tippu, Nakash Aziz, Aishwarya Rangarajan",
+                                                       "album":  "UI - Kannada"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Fan India Song - Malayalam",
+                                                         "id":  "TBluu-gp",
+                                                         "duration_sec":  202,
+                                                         "singers":  "Santhosh Varma, Soorya Shyam Gopal, Aavani Malhar, Sony Mohan",
+                                                         "album":  "UI - Malayalam"
+                                                     }
+                                   }
+                  }
+              ]
+}

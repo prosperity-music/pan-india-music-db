@@ -1,0 +1,181 @@
+﻿{
+    "movie":  "Thalaivii",
+    "movie_slug":  "thalaivii",
+    "year":  2021,
+    "music_director":  "G. V. Prakash Kumar",
+    "languages":  [
+                      "hindi",
+                      "tamil",
+                      "telugu"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "chali_chali",
+                      "canonical_title":  "Chali Chali",
+                      "approx_duration_sec":  202,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Chali Chali",
+                                                     "id":  "39XgShxI",
+                                                     "duration_sec":  202,
+                                                     "singers":  "Saindhavi Prakash",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Mazhai Mazhai",
+                                                     "id":  "yqz7SmaQ",
+                                                     "duration_sec":  202,
+                                                     "singers":  "Saindhavi Prakash",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ilaa Ilaa",
+                                                      "id":  "CtqQuDMS",
+                                                      "duration_sec":  202,
+                                                      "singers":  "Saindhavi Prakash",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "nain_bandhe_naino_se",
+                      "canonical_title":  "Nain Bandhe Naino Se",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Nain Bandhe Naino Se",
+                                                     "id":  "H0xnKfd1",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Saindhavi Prakash",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Kannum Kannum Pesa Pesa",
+                                                     "id":  "8_gyyD9m",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Saindhavi Prakash",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nandhalala",
+                                                      "id":  "Wka1nd0e",
+                                                      "duration_sec":  240,
+                                                      "singers":  "Saindhavi Prakash",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "teri_aankhon_mein",
+                      "canonical_title":  "Teri Aankhon Mein",
+                      "approx_duration_sec":  208,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Teri Aankhon Mein",
+                                                     "id":  "9LVLSts0",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Armaan Malik, Prajakta Shukre",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Unthan Kangalil Ennadiyo",
+                                                     "id":  "c8LIhPNy",
+                                                     "duration_sec":  208,
+                                                     "singers":  "Nakul Abhyankar, Niranjana Ramanan",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Nee Kannullo Emunnado",
+                                                      "id":  "SJ6zsWAm",
+                                                      "duration_sec":  208,
+                                                      "singers":  "Nakul Abhyankar, Niranjana Ramanan",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "hai_kamaal",
+                      "canonical_title":  "Hai Kamaal",
+                      "approx_duration_sec":  303,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Hai Kamaal",
+                                                     "id":  "TI49cddQ",
+                                                     "duration_sec":  303,
+                                                     "singers":  "Shankar Mahadevan, Parul Mishra",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Unakaana Ulagam",
+                                                     "id":  "sdYG9U-v",
+                                                     "duration_sec":  303,
+                                                     "singers":  "Ananya Bhat, K.S. Hari Shankar",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Kumari Idhi Nee Daari",
+                                                      "id":  "CU2_MlGu",
+                                                      "duration_sec":  303,
+                                                      "singers":  "Ananya Bhat, Anurag Kulkarni",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "aa_thalaivii",
+                      "canonical_title":  "Aa Thalaivii",
+                      "approx_duration_sec":  348,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Aa Thalaivii",
+                                                     "id":  "7Vinv7hi",
+                                                     "duration_sec":  348,
+                                                     "singers":  "Amit Mishra",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Vaa Thalaivii",
+                                                     "id":  "prVVhVEp",
+                                                     "duration_sec":  348,
+                                                     "singers":  "Nakul Abhyankar",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Ra Thalaivii",
+                                                      "id":  "kT9RDPWj",
+                                                      "duration_sec":  348,
+                                                      "singers":  "Anurag Kulkarni",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "tukda_tukda",
+                      "canonical_title":  "Tukda Tukda",
+                      "approx_duration_sec":  234,
+                      "versions":  {
+                                       "hindi":  {
+                                                     "title":  "Tukda Tukda",
+                                                     "id":  "1vpxJLwB",
+                                                     "duration_sec":  234,
+                                                     "singers":  "G.V. Prakash Kumar",
+                                                     "album":  "Thalaivii"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Tugalai Tugalai",
+                                                     "id":  "TPxbWIj-",
+                                                     "duration_sec":  234,
+                                                     "singers":  "G.V. Prakash Kumar",
+                                                     "album":  "Thalaivii (Tamil)"
+                                                 },
+                                       "telugu":  {
+                                                      "title":  "Visirey Visirey",
+                                                      "id":  "uxZ0OV-1",
+                                                      "duration_sec":  234,
+                                                      "singers":  "Nakul Abhyankar",
+                                                      "album":  "Thalaivii (Telugu)"
+                                                  }
+                                   }
+                  }
+              ]
+}

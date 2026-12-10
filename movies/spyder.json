@@ -1,0 +1,174 @@
+﻿{
+    "movie":  "Spyder",
+    "movie_slug":  "spyder",
+    "year":  2017,
+    "music_director":  "Harris Jayaraj",
+    "languages":  [
+                      "telugu",
+                      "tamil",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "boom_boom",
+                      "canonical_title":  "Boom Boom",
+                      "approx_duration_sec":  254,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Boom Boom",
+                                                      "id":  "A6n-RhB1",
+                                                      "duration_sec":  254,
+                                                      "singers":  "Nikhita Gandhi",
+                                                      "album":  "Spyder (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Boom Boom",
+                                                     "id":  "zKG-LDez",
+                                                     "duration_sec":  254,
+                                                     "singers":  "Nikhita Gandhi",
+                                                     "album":  "Spyder (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Bhoom Bhoom",
+                                                         "id":  "AaChGx81",
+                                                         "duration_sec":  252,
+                                                         "singers":  "Nikitha Gandhi",
+                                                         "album":  "Spyder (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "haali_haali",
+                      "canonical_title":  "Haali Haali",
+                      "approx_duration_sec":  333,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Haali Haali",
+                                                      "id":  "mDHkqIA6",
+                                                      "duration_sec":  333,
+                                                      "singers":  "Brijesh Tripati Sandilya, Harini, Sunitha",
+                                                      "album":  "Spyder (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Aali Aali",
+                                                     "id":  "ZY1bjexO",
+                                                     "duration_sec":  333,
+                                                     "singers":  "Brijesh Tripati Sandilya, Harini, Sunitha",
+                                                     "album":  "Spyder (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Aali Aali",
+                                                         "id":  "LmapChUT",
+                                                         "duration_sec":  333,
+                                                         "singers":  "Tipu, Harini",
+                                                         "album":  "Spyder (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "ciciliya_ciciliya",
+                      "canonical_title":  "Ciciliya Ciciliya",
+                      "approx_duration_sec":  283,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Ciciliya Ciciliya",
+                                                      "id":  "wkYiSh2m",
+                                                      "duration_sec":  283,
+                                                      "singers":  "Hari Charan, Shakthisree Gopalan",
+                                                      "album":  "Spyder (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Ciciliya Ciciliya",
+                                                     "id":  "AUTBhENB",
+                                                     "duration_sec":  283,
+                                                     "singers":  "Hari Charan, Shakthisree Gopalan",
+                                                     "album":  "Spyder (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Sisiliya Sisiliya",
+                                                         "id":  "inNjdTW_",
+                                                         "duration_sec":  283,
+                                                         "singers":  "Rahul Nambiar, Sindhuri Vishal",
+                                                         "album":  "Spyder (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "achcham_telugandham",
+                      "canonical_title":  "Achcham Telugandham",
+                      "approx_duration_sec":  177,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Achcham Telugandham",
+                                                      "id":  "4J_INYGS",
+                                                      "duration_sec":  177,
+                                                      "singers":  "Pravin Saivi, Christopher Stanley, Sathyaprakash D",
+                                                      "album":  "Spyder (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Otrai Iravukkai",
+                                                     "id":  "0nd4GKCD",
+                                                     "duration_sec":  177,
+                                                     "singers":  "Pravin Saivi, Christopher Stanley, Sathyaprakash D",
+                                                     "album":  "Spyder (Tamil)"
+                                                 },
+                                       "malayalam":  {
+                                                         "title":  "Otrai Iravukkai",
+                                                         "id":  "Nu0WZYun",
+                                                         "duration_sec":  177,
+                                                         "singers":  "Pravin Saivi, Christopher Stanley, Koushik",
+                                                         "album":  "Spyder (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "spyder_on_mission",
+                      "canonical_title":  "Spyder On Mission",
+                      "approx_duration_sec":  74,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Spyder On Mission",
+                                                      "id":  "lNLkmVT2",
+                                                      "duration_sec":  74,
+                                                      "singers":  "Harris Jayaraj",
+                                                      "album":  "Spyder (Telugu)"
+                                                  },
+                                       "tamil":  {
+                                                     "title":  "Spyder On Mission",
+                                                     "id":  "YgqrmxvK",
+                                                     "duration_sec":  74,
+                                                     "singers":  "Harris Jayaraj",
+                                                     "album":  "Spyder (Tamil)"
+                                                 }
+                                   }
+                  },
+                  {
+                      "slug":  "akkada_vunnavadu",
+                      "canonical_title":  "Akkada Vunnavadu",
+                      "approx_duration_sec":  245,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Akkada Vunnavadu",
+                                                      "id":  "WWFTF46K",
+                                                      "duration_sec":  245,
+                                                      "singers":  "Geetha Madhuri",
+                                                      "album":  "Spyder (Telugu)"
+                                                  }
+                                   }
+                  },
+                  {
+                      "slug":  "avanthean",
+                      "canonical_title":  "Avanthean",
+                      "approx_duration_sec":  251,
+                      "versions":  {
+                                       "malayalam":  {
+                                                         "title":  "Avanthean",
+                                                         "id":  "a2EyKMps",
+                                                         "duration_sec":  251,
+                                                         "singers":  "Malathi",
+                                                         "album":  "Spyder (Malayalam)"
+                                                     }
+                                   }
+                  }
+              ]
+}

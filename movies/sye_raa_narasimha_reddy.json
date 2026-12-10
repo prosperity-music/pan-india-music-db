@@ -1,0 +1,183 @@
+﻿{
+    "movie":  "Sye Raa Narasimha Reddy",
+    "movie_slug":  "sye_raa_narasimha_reddy",
+    "year":  2019,
+    "music_director":  "Amit Trivedi",
+    "languages":  [
+                      "telugu",
+                      "hindi",
+                      "tamil",
+                      "kannada",
+                      "malayalam"
+                  ],
+    "songs":  [
+                  {
+                      "slug":  "sye_raa",
+                      "canonical_title":  "Sye Raa",
+                      "approx_duration_sec":  329,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Sye Raa",
+                                                      "id":  "eWdLQmFN",
+                                                      "duration_sec":  329,
+                                                      "singers":  "Sunidhi Chauhan, Shreya Ghoshal",
+                                                      "album":  "Syeraa Narasimha Reddy (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Sye Raa",
+                                                     "id":  "bBkCwPAQ",
+                                                     "duration_sec":  329,
+                                                     "singers":  "Sunidhi Chauhan, Shreya Ghoshal",
+                                                     "album":  "Syeraa Narasimha Reddy (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Sye Raa",
+                                                     "id":  "eOvqdtwi",
+                                                     "duration_sec":  329,
+                                                     "singers":  "Sunidhi Chauhan, Shreya Ghoshal",
+                                                     "album":  "Syeraa Narasimha Reddy (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Sye Raa",
+                                                       "id":  "zlsduqO0",
+                                                       "duration_sec":  329,
+                                                       "singers":  "Sunidhi Chauhan, Shreya Ghoshal",
+                                                       "album":  "Syeraa Narasimha Reddy (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Sye Raa",
+                                                         "id":  "RTRQMUdJ",
+                                                         "duration_sec":  329,
+                                                         "singers":  "Sunidhi Chauhan, Shreya Ghoshal",
+                                                         "album":  "Syeraa Narasimha Reddy (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "jaago_narasimhaa_jaagore",
+                      "canonical_title":  "Jaago Narasimhaa Jaagore",
+                      "approx_duration_sec":  296,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Jaago Narasimhaa Jaagore",
+                                                      "id":  "7i996RHz",
+                                                      "duration_sec":  296,
+                                                      "singers":  "Shankar Mahadevan, Haricharan, Anurag Kulkarni",
+                                                      "album":  "Syeraa Narasimha Reddy (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Jaago Narsimha Jaago Re",
+                                                     "id":  "tlD5b-JD",
+                                                     "duration_sec":  296,
+                                                     "singers":  "Udit Narayan, Shankar Mahadevan, Shaan",
+                                                     "album":  "Syeraa Narasimha Reddy (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Paaraai Narasimmaa Nee Paaraai",
+                                                     "id":  "D2YRSAMl",
+                                                     "duration_sec":  296,
+                                                     "singers":  "Shankar Mahadevan, Haricharan, Anurag Kulkarni",
+                                                     "album":  "Syeraa Narasimha Reddy (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Jaago Narasimha Jagore",
+                                                       "id":  "7GHTVFlR",
+                                                       "duration_sec":  296,
+                                                       "singers":  "Shankar Mahadevan, Haricharan, Anurag Kulkarni",
+                                                       "album":  "Syeraa Narasimha Reddy (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Unaroo Narasimhapperumaale",
+                                                         "id":  "dghYscOD",
+                                                         "duration_sec":  296,
+                                                         "singers":  "Shankar Mahadevan, Haricharan, Anurag Kulkarni",
+                                                         "album":  "Syeraa Narasimha Reddy (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "andam_ankitam",
+                      "canonical_title":  "Andam Ankitam",
+                      "approx_duration_sec":  240,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Andam Ankitam",
+                                                      "id":  "NXiQenb6",
+                                                      "duration_sec":  240,
+                                                      "singers":  "Vijay Prakash, Shashaa Tirupati",
+                                                      "album":  "Syeraa Narasimha Reddy (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Sandal Meraa Mann",
+                                                     "id":  "1mYbpC73",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Abhijeet Srivastava, Shreya Ghoshal",
+                                                     "album":  "Syeraa Narasimha Reddy (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Angam Unnidam",
+                                                     "id":  "BgQWgNPf",
+                                                     "duration_sec":  240,
+                                                     "singers":  "Vijay Prakash, Shashaa Tirupati",
+                                                     "album":  "Syeraa Narasimha Reddy (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Adharam Ankitham",
+                                                       "id":  "JDe1p8hB",
+                                                       "duration_sec":  240,
+                                                       "singers":  "Vijay Prakash, Shreya Ghoshal",
+                                                       "album":  "Syeraa Narasimha Reddy (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Neram Aagatham",
+                                                         "id":  "DKX5opdE",
+                                                         "duration_sec":  240,
+                                                         "singers":  "Vijay Prakash, Shreya Ghoshal",
+                                                         "album":  "Syeraa Narasimha Reddy (Malayalam)"
+                                                     }
+                                   }
+                  },
+                  {
+                      "slug":  "swaasalona_desame",
+                      "canonical_title":  "Swaasalona Desame",
+                      "approx_duration_sec":  243,
+                      "versions":  {
+                                       "telugu":  {
+                                                      "title":  "Swaasalona Desame",
+                                                      "id":  "57hR3uPQ",
+                                                      "duration_sec":  243,
+                                                      "singers":  "Haricharan",
+                                                      "album":  "Syeraa Narasimha Reddy (Telugu)"
+                                                  },
+                                       "hindi":  {
+                                                     "title":  "Saansein Teri Desh Hai",
+                                                     "id":  "12ARm_n6",
+                                                     "duration_sec":  243,
+                                                     "singers":  "K K",
+                                                     "album":  "Syeraa Narasimha Reddy (Hindi)"
+                                                 },
+                                       "tamil":  {
+                                                     "title":  "Suvaasamaagum Thaesame",
+                                                     "id":  "d2unM6xY",
+                                                     "duration_sec":  243,
+                                                     "singers":  "Haricharan",
+                                                     "album":  "Syeraa Narasimha Reddy (Tamil)"
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Shwaasadallu Deshave",
+                                                       "id":  "Z-UHPr4G",
+                                                       "duration_sec":  243,
+                                                       "singers":  "Haricharan",
+                                                       "album":  "Syeraa Narasimha Reddy (Kannada)"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Jeevanaaya Dheshame",
+                                                         "id":  "ojM_4-5d",
+                                                         "duration_sec":  243,
+                                                         "singers":  "Haricharan",
+                                                         "album":  "Syeraa Narasimha Reddy (Malayalam)"
+                                                     }
+                                   }
+                  }
+              ]
+}
