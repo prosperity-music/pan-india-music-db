@@ -87,7 +87,13 @@
                                                      "duration_sec":  217,
                                                      "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Ritesh G Rao",
                                                      "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "BRlF4LEc_f4"
+                                                     "yt_id":  "BRlF4LEc_f4",
+                                                     "alt_yt_ids":  [
+                                                                        "F4oJfL34EmQ"
+                                                                    ],
+                                                     "alt_ids":  [
+                                                                     "KJiREtDk"
+                                                                 ]
                                                  },
                                        "kannada":  {
                                                        "title":  "One Sun One Moon",
@@ -111,7 +117,13 @@
                                                      "duration_sec":  217,
                                                      "singers":  "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg",
                                                      "album":  "Jailer 2",
-                                                     "yt_id":  "kH0AWxsE7rI"
+                                                     "yt_id":  "kH0AWxsE7rI",
+                                                     "alt_yt_ids":  [
+                                                                        "Achx9QyD13E"
+                                                                    ],
+                                                     "alt_ids":  [
+                                                                     "GGqUD2RU"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "One Sun One Moon",
@@ -119,7 +131,13 @@
                                                       "duration_sec":  217,
                                                       "singers":  "Anirudh Ravichander, Inno Genga, M.S Krsna, Heisenberg, Bhaskara Bhatla",
                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "pZbikrLYelM"
+                                                      "yt_id":  "pZbikrLYelM",
+                                                      "alt_yt_ids":  [
+                                                                         "-xoVniQbg1Q"
+                                                                     ],
+                                                      "alt_ids":  [
+                                                                      "aZtaN2FJ"
+                                                                  ]
                                                   }
                                    }
                   },
