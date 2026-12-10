@@ -21,21 +21,24 @@
                                                       "id":  "ndNfpBrY",
                                                       "duration_sec":  222,
                                                       "singers":  "B. Ajaneesh Loknath, Karthik",
-                                                      "album":  "Virupaksha"
+                                                      "album":  "Virupaksha",
+                                                      "yt_id":  "TUGfWIO_fFI"
                                                   },
                                        "tamil":  {
                                                      "title":  "Sollamale Sollamale",
                                                      "id":  "qw42RWQs",
                                                      "duration_sec":  224,
                                                      "singers":  "B. Ajaneesh Loknath, Sai Vignesh",
-                                                     "album":  "Virupaksha (Tamil)"
+                                                     "album":  "Virupaksha (Tamil)",
+                                                     "yt_id":  "_JB5fNXmwtE"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Neelambale Neelambale",
                                                          "id":  "pKFjijJu",
                                                          "duration_sec":  225,
                                                          "singers":  "B. Ajaneesh Loknath, Sreekanth Hariharan",
-                                                         "album":  "Virupaksha (Malayalam)"
+                                                         "album":  "Virupaksha (Malayalam)",
+                                                         "yt_id":  "cU_ETswQLhQ"
                                                      },
                                        "hindi":  {
                                                      "title":  "Kamaal Se Kamaal Ye (From \"Virupaksha (Hindi)\")",
@@ -56,21 +59,24 @@
                                                       "id":  "yQXiJ1Sc",
                                                       "duration_sec":  224,
                                                       "singers":  "B. Ajaneesh Loknath, Anurag Kulkarni, Madhushree",
-                                                      "album":  "Virupaksha"
+                                                      "album":  "Virupaksha",
+                                                      "yt_id":  "nnXWe4-tp3M"
                                                   },
                                        "tamil":  {
                                                      "title":  "Nila Nila Nerupil",
                                                      "id":  "eloVtMvg",
                                                      "duration_sec":  229,
                                                      "singers":  "B. Ajaneesh Loknath, Kapil Kapilan, Harshika Devanathan",
-                                                     "album":  "Virupaksha (Tamil)"
+                                                     "album":  "Virupaksha (Tamil)",
+                                                     "yt_id":  "Qqt1NzyydEY"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Manassine Mayakkiyirukannil",
                                                          "id":  "oheI0v9d",
                                                          "duration_sec":  229,
                                                          "singers":  "B. Ajaneesh Loknath, Kapil Kapilan, Merin Gregory",
-                                                         "album":  "Virupaksha (Malayalam)"
+                                                         "album":  "Virupaksha (Malayalam)",
+                                                         "yt_id":  "PTVcFSOfVlo"
                                                      }
                                    }
                   },
@@ -84,28 +90,32 @@
                                                       "id":  "R-wLhhjW",
                                                       "duration_sec":  288,
                                                       "singers":  "B. Ajaneesh Loknath",
-                                                      "album":  "Virupaksha"
+                                                      "album":  "Virupaksha",
+                                                      "yt_id":  "EpQpPB1kG1g"
                                                   },
                                        "tamil":  {
                                                      "title":  "Eriyum Theeye",
                                                      "id":  "GZjBDl2I",
                                                      "duration_sec":  287,
                                                      "singers":  "B. Ajaneesh Loknath, Deepak Blue",
-                                                     "album":  "Virupaksha (Tamil)"
+                                                     "album":  "Virupaksha (Tamil)",
+                                                     "yt_id":  "Nl8mD9ArHGU"
                                                  },
                                        "kannada":  {
                                                        "title":  "Agni Jwaale",
                                                        "id":  "pPTyjHd0",
                                                        "duration_sec":  292,
                                                        "singers":  "B. Ajaneesh Loknath, Pancham Jeeva",
-                                                       "album":  "Virupaksha (Kannada)"
+                                                       "album":  "Virupaksha (Kannada)",
+                                                       "yt_id":  "ggDcQ-dcVdo"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Kanaka Jwaale",
                                                          "id":  "_atyk1iw",
                                                          "duration_sec":  292,
                                                          "singers":  "B. Ajaneesh Loknath, Deepak Blue",
-                                                         "album":  "Virupaksha (Malayalam)"
+                                                         "album":  "Virupaksha (Malayalam)",
+                                                         "yt_id":  "O5r3bytGHf0"
                                                      }
                                    }
                   },
@@ -119,7 +129,8 @@
                                                        "id":  "6-jrxtDU",
                                                        "duration_sec":  232,
                                                        "singers":  "B. Ajaneesh Loknath, Pancham Jeeva",
-                                                       "album":  "Virupaksha (Kannada)"
+                                                       "album":  "Virupaksha (Kannada)",
+                                                       "yt_id":  "Kb4uW06LzxI"
                                                    }
                                    }
                   },
@@ -133,7 +144,8 @@
                                                        "id":  "AG5hwIG-",
                                                        "duration_sec":  231,
                                                        "singers":  "B. Ajaneesh Loknath, Pancham Jeeva, Harshika Devanathan",
-                                                       "album":  "Virupaksha (Kannada)"
+                                                       "album":  "Virupaksha (Kannada)",
+                                                       "yt_id":  "6MV5cEahz7k"
                                                    }
                                    }
                   }

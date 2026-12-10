@@ -21,35 +21,40 @@
                                                      "id":  "Aja8JjV3",
                                                      "duration_sec":  243,
                                                      "singers":  "Devi Sri Prasad, Nakash Aziz",
-                                                     "album":  "Kuberaa - Hindi"
+                                                     "album":  "Kuberaa - Hindi",
+                                                     "yt_id":  "5WojeyN4BsY"
                                                  },
                                        "kannada":  {
                                                        "title":  "Hogi Baa Geleya",
                                                        "id":  "qycTG9Aq",
                                                        "duration_sec":  243,
                                                        "singers":  "Devi Sri Prasad, Santhosh",
-                                                       "album":  "Kuberaa - Kannada"
+                                                       "album":  "Kuberaa - Kannada",
+                                                       "yt_id":  "hIS2RWUrwt8"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Poyivaa Nanba - Malayalam",
                                                          "id":  "aqugvSmt",
                                                          "duration_sec":  243,
                                                          "singers":  "Pranavam Sasi",
-                                                         "album":  "Kuberaa - Malayalam"
+                                                         "album":  "Kuberaa - Malayalam",
+                                                         "yt_id":  "3w4-owms_LQ"
                                                      },
                                        "tamil":  {
                                                      "title":  "Poyivaa Nanba - Tamil",
                                                      "id":  "uhXVlwVm",
                                                      "duration_sec":  243,
                                                      "singers":  "Dhanush",
-                                                     "album":  "Kuberaa - Tamil"
+                                                     "album":  "Kuberaa - Tamil",
+                                                     "yt_id":  "TIAI36faO84"
                                                  },
                                        "telugu":  {
                                                       "title":  "Poyiraa Mama",
                                                       "id":  "Z8eHjqmt",
                                                       "duration_sec":  243,
                                                       "singers":  "Dhanush",
-                                                      "album":  "Kuberaa"
+                                                      "album":  "Kuberaa",
+                                                      "yt_id":  "TIAI36faO84"
                                                   }
                                    }
                   },

@@ -63,35 +63,40 @@
                                                       "id":  "O94kBTtw",
                                                       "duration_sec":  222,
                                                       "singers":  "Anirudh Ravichander, Shilpa Rao, Ramajogayya Sastry",
-                                                      "album":  "Devara Part 1 - Telugu"
+                                                      "album":  "Devara Part 1 - Telugu",
+                                                      "yt_id":  "5vsOv_bcnhs"
                                                   },
                                        "hindi":  {
                                                      "title":  "Dheere Dheere",
                                                      "id":  "01AW7X0p",
                                                      "duration_sec":  222,
                                                      "singers":  "Anirudh Ravichander, Shilpa Rao, Kausar Munir",
-                                                     "album":  "Devara Part 1 - Hindi"
+                                                     "album":  "Devara Part 1 - Hindi",
+                                                     "yt_id":  "GwE0ILPMpug"
                                                  },
                                        "tamil":  {
                                                      "title":  "Paththavaikkum",
                                                      "id":  "3EpFxAYh",
                                                      "duration_sec":  222,
                                                      "singers":  "Anirudh Ravichander, Deepthi Suresh, Vignesh Shivan",
-                                                     "album":  "Devara Part 1 - Tamil"
+                                                     "album":  "Devara Part 1 - Tamil",
+                                                     "yt_id":  "okCsCQPJPuc"
                                                  },
                                        "kannada":  {
                                                        "title":  "Swaathimutthe Sikkangaithe",
                                                        "id":  "GTfuVN0n",
                                                        "duration_sec":  222,
                                                        "singers":  "Anirudh Ravichander, Shilpa Rao, Varadaraj Chikkaballapura",
-                                                       "album":  "Devara Part 1 - Kannada"
+                                                       "album":  "Devara Part 1 - Kannada",
+                                                       "yt_id":  "Oz1KTYmUxdQ"
                                                    },
                                        "malayalam":  {
                                                          "title":  "Kanninathan Kamanottam",
                                                          "id":  "bivlt9hx",
                                                          "duration_sec":  222,
                                                          "singers":  "Anirudh Ravichander, Shilpa Rao, Mankombu Gopalakrishnan",
-                                                         "album":  "Devara Part 1 - Malayalam"
+                                                         "album":  "Devara Part 1 - Malayalam",
+                                                         "yt_id":  "Do1c7Eyrr38"
                                                      }
                                    }
                   },
