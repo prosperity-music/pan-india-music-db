@@ -28,15 +28,15 @@
                                                      "id":  "NfzuKBrb",
                                                      "duration_sec":  279,
                                                      "singers":  "Anirudh Ravichander, Jonita Gandhi",
-                                                     "album":  "Beast",
-                                                     "yt_id":  "Y51gxAH3P7g"
+                                                     "album":  "Beast"
                                                  },
                                        "telugu":  {
                                                       "title":  "Halamithi Habibo",
                                                       "id":  "klQtth9Y",
                                                       "duration_sec":  279,
                                                       "singers":  "Anirudh Ravichander, Jonita Gandhi",
-                                                      "album":  "Beast"
+                                                      "album":  "Beast",
+                                                      "yt_id":  "Y51gxAH3P7g"
                                                   },
                                        "kannada":  {
                                                        "title":  "Halamithi Habibo",
@@ -65,16 +65,23 @@
                                                      "id":  "ouTxBBZQ",
                                                      "duration_sec":  208,
                                                      "singers":  "Nakash Aziz, Anirudh Ravichander",
-                                                     "album":  "Beast",
-                                                     "yt_id":  "X8mdc-XTrkA"
+                                                     "album":  "Beast"
                                                  },
                                        "telugu":  {
                                                       "title":  "Jollyo Gymkhana",
                                                       "id":  "NCcqmV3J",
                                                       "duration_sec":  208,
                                                       "singers":  "Nakash Aziz, Anirudh Ravichander",
-                                                      "album":  "Beast"
-                                                  }
+                                                      "album":  "Beast",
+                                                      "yt_id":  "X8mdc-XTrkA"
+                                                  },
+                                       "kannada":  {
+                                                       "title":  "Jollyo Gymkhana",
+                                                       "id":  "jizqWKPH",
+                                                       "duration_sec":  194,
+                                                       "singers":  "Nakash Aziz, Varadaraj Chikkaballapura",
+                                                       "album":  "Beast"
+                                                   }
                                    }
                   },
                   {
@@ -95,15 +102,15 @@
                                                      "id":  "E8RH_SgE",
                                                      "duration_sec":  220,
                                                      "singers":  "Anirudh Ravichander, Sreerama Chandra",
-                                                     "album":  "Beast",
-                                                     "yt_id":  "_T2QBX8Mz6g"
+                                                     "album":  "Beast"
                                                  },
                                        "telugu":  {
                                                       "title":  "Beast Mode",
                                                       "id":  "DdaVkFDX",
                                                       "duration_sec":  220,
                                                       "singers":  "Anirudh Ravichander, Sreerama Chandra",
-                                                      "album":  "Beast"
+                                                      "album":  "Beast",
+                                                      "yt_id":  "_T2QBX8Mz6g"
                                                   }
                                    }
                   },
@@ -135,20 +142,6 @@
                                                      "album":  "Beast",
                                                      "yt_id":  "lQ2jK08ClM4"
                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "jollyo_gymkhana",
-                      "canonical_title":  "Jollyo Gymkhana",
-                      "approx_duration_sec":  194,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Jollyo Gymkhana",
-                                                       "id":  "jizqWKPH",
-                                                       "duration_sec":  194,
-                                                       "singers":  "Nakash Aziz, Varadaraj Chikkaballapura",
-                                                       "album":  "Beast"
-                                                   }
                                    }
                   }
               ]

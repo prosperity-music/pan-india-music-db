@@ -183,7 +183,13 @@
                                                       "duration_sec":  142,
                                                       "singers":  "Thaman S",
                                                       "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "9KCFT2N2wWE"
+                                                      "yt_id":  "9KCFT2N2wWE",
+                                                      "alt_ids":  [
+                                                                      "R6gSk53n"
+                                                                  ],
+                                                      "alt_yt_ids":  [
+                                                                         "lddZ_gUBbfQ"
+                                                                     ]
                                                   }
                                    }
                   },
@@ -695,21 +701,6 @@
                                                       "singers":  "Kasarla Shyam, Thaman S, Roshini JKV",
                                                       "album":  "Game Changer (Telugu)",
                                                       "yt_id":  "49S9fEaoSyc"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "konda_devara",
-                      "canonical_title":  "Konda Devara",
-                      "approx_duration_sec":  175,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Konda Devara",
-                                                      "id":  "R6gSk53n",
-                                                      "duration_sec":  175,
-                                                      "singers":  "Kasarla Shyam, Thaman S, Sravana Bhargavi",
-                                                      "album":  "Game Changer (Telugu)",
-                                                      "yt_id":  "lddZ_gUBbfQ"
                                                   }
                                    }
                   },

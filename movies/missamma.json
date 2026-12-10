@@ -157,7 +157,11 @@
                                                       "id":  "ZG9L7l5h",
                                                       "duration_sec":  139,
                                                       "singers":  "P. Leela",
-                                                      "album":  "Missiamma"
+                                                      "album":  "Missiamma",
+                                                      "alt_ids":  [
+                                                                      "MZGr-bib"
+                                                                  ],
+                                                      "yt_id":  "CT-0P3X0c_g"
                                                   }
                                    }
                   },
@@ -312,21 +316,6 @@
                                                       "singers":  "P. Leela",
                                                       "album":  "Missiamma",
                                                       "yt_id":  "MPHeRnsM9y4"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "therindhu_kollanum",
-                      "canonical_title":  "Therindhu Kollanum",
-                      "approx_duration_sec":  153,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Therindhu Kollanum",
-                                                      "id":  "MZGr-bib",
-                                                      "duration_sec":  153,
-                                                      "singers":  "P. Leela",
-                                                      "album":  "Missiamma",
-                                                      "yt_id":  "CT-0P3X0c_g"
                                                   }
                                    }
                   },

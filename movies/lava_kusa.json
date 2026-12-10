@@ -431,7 +431,10 @@
                                                       "id":  "k2NUdzCc",
                                                       "duration_sec":  216,
                                                       "singers":  "Raghavulu, Vydehi Komala, Sowmitri",
-                                                      "album":  "Lava Kusa"
+                                                      "album":  "Lava Kusa",
+                                                      "alt_ids":  [
+                                                                      "liwiJb6e"
+                                                                  ]
                                                   }
                                    }
                   },
@@ -679,20 +682,6 @@
                                                       "id":  "-G5jYnCV",
                                                       "duration_sec":  369,
                                                       "singers":  "Ghantasala, P. Susheela, P. Leela",
-                                                      "album":  "Lava Kusa"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "sri_rama_paramdhama_2",
-                      "canonical_title":  "Sri Rama Paramdhama",
-                      "approx_duration_sec":  215,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Sri Rama Paramdhama",
-                                                      "id":  "liwiJb6e",
-                                                      "duration_sec":  215,
-                                                      "singers":  "P. Leela, P. Susheela, Ghantasala",
                                                       "album":  "Lava Kusa"
                                                   }
                                    }

@@ -27,14 +27,16 @@
                                                      "id":  "8ND6VwPn",
                                                      "duration_sec":  235,
                                                      "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                     "album":  "Martin (Kannada)"
+                                                     "album":  "Martin (Kannada)",
+                                                     "yt_id":  "l49Y_z8IDIo"
                                                  },
                                        "telugu":  {
                                                       "title":  "Jeeva Neene",
                                                       "id":  "8ND6VwPn",
                                                       "duration_sec":  235,
                                                       "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                      "album":  "Martin (Kannada)"
+                                                      "album":  "Martin (Kannada)",
+                                                      "yt_id":  "ByjTQzzKD6c"
                                                   }
                                    }
                   },
@@ -96,7 +98,10 @@
                                                       "duration_sec":  189,
                                                       "singers":  "Kasarla Shyam, Mani Sharma, Harika Narayan",
                                                       "album":  "Jasmine Song (From \"Martin\") (Telugu)",
-                                                      "yt_id":  "9o_kyj5omQ4"
+                                                      "yt_id":  "9o_kyj5omQ4",
+                                                      "alt_yt_ids":  [
+                                                                         "F9AzhZbtLAg"
+                                                                     ]
                                                   }
                                    }
                   },

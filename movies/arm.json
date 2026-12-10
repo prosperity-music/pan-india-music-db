@@ -119,7 +119,10 @@
                                                      "duration_sec":  281,
                                                      "singers":  "Dhibu Ninan Thomas",
                                                      "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "0So6hWlprZU"
+                                                     "yt_id":  "0So6hWlprZU",
+                                                     "alt_ids":  [
+                                                                     "R1ILV_ek"
+                                                                 ]
                                                  }
                                    }
                   },
@@ -163,20 +166,6 @@
                                                          "singers":  "KS Harisankar",
                                                          "album":  "ARM (Original Motion Picture Soundtrack)"
                                                      }
-                                   }
-                  },
-                  {
-                      "slug":  "bhairavan_pattu_2",
-                      "canonical_title":  " Bhairavan Pattu",
-                      "approx_duration_sec":  281,
-                      "versions":  {
-                                       "tamil":  {
-                                                     "title":  " Bhairavan Pattu",
-                                                     "id":  "R1ILV_ek",
-                                                     "duration_sec":  281,
-                                                     "singers":  "Adithya K N, Adarsh P A",
-                                                     "album":  "ARM (Tamil) (Original Motion Picture Soundtrack)"
-                                                 }
                                    }
                   }
               ]

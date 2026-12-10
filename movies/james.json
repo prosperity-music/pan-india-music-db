@@ -21,7 +21,8 @@
                                                        "id":  "ipA0VizH",
                                                        "duration_sec":  87,
                                                        "singers":  "Chethan Kumar, Sanjith Hegde, Charan Raj, Adithi Sagar",
-                                                       "album":  "James"
+                                                       "album":  "James",
+                                                       "yt_id":  "cTHeTN_2TU4"
                                                    },
                                        "telugu":  {
                                                       "title":  "James Theme",
@@ -42,7 +43,8 @@
                                                      "id":  "ipA0VizH",
                                                      "duration_sec":  87,
                                                      "singers":  "Chethan Kumar, Sanjith Hegde, Charan Raj, Adithi Sagar",
-                                                     "album":  "James"
+                                                     "album":  "James",
+                                                     "yt_id":  "cTHeTN_2TU4"
                                                  }
                                    }
                   },
@@ -57,7 +59,10 @@
                                                        "duration_sec":  196,
                                                        "singers":  "Chethan Kumar, Charan Raj, Sanjith Hegde",
                                                        "album":  "Salaam Soldier (From \"James - Kannada\")",
-                                                       "yt_id":  "hsICMan3ROI"
+                                                       "yt_id":  "hsICMan3ROI",
+                                                       "alt_yt_ids":  [
+                                                                          "KNSTVfiPcjY"
+                                                                      ]
                                                    },
                                        "telugu":  {
                                                       "title":  "Salaam Soldier (From \"James - Telugu\")",
@@ -101,7 +106,8 @@
                                                        "id":  "ipA0VizH",
                                                        "duration_sec":  87,
                                                        "singers":  "Chethan Kumar, Sanjith Hegde, Charan Raj, Adithi Sagar",
-                                                       "album":  "James"
+                                                       "album":  "James",
+                                                       "yt_id":  "DbL3SH0NV7c"
                                                    }
                                    }
                   },

@@ -315,21 +315,10 @@
                                                       "duration_sec":  259,
                                                       "singers":  "Mridula Warrier",
                                                       "album":  "Mamangam",
-                                                      "yt_id":  "kRHflKawF6g"
-                                                  }
-                                   }
-                  },
-                  {
-                      "slug":  "mukkhera_mukkhera_2",
-                      "canonical_title":  "Mukkhera Mukkhera",
-                      "approx_duration_sec":  259,
-                      "versions":  {
-                                       "telugu":  {
-                                                      "title":  "Mukkhera Mukkhera",
-                                                      "id":  "nGACuMy8",
-                                                      "duration_sec":  259,
-                                                      "singers":  "Mridula Warrier",
-                                                      "album":  "Mamangam"
+                                                      "yt_id":  "kRHflKawF6g",
+                                                      "alt_ids":  [
+                                                                      "nGACuMy8"
+                                                                  ]
                                                   }
                                    }
                   }

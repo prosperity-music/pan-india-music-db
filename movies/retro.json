@@ -44,7 +44,23 @@
                                                       "singers":  "Punya Selva, Aditya Ravindran",
                                                       "album":  "Retro - Telugu",
                                                       "yt_id":  "0UvJXcERRss"
-                                                  }
+                                                  },
+                                       "kannada":  {
+                                                       "title":  "Love Detox",
+                                                       "id":  "ZZl9Qb1Z",
+                                                       "duration_sec":  164,
+                                                       "singers":  "Santhosh Narayanan, Devu Mathew, Shibin Srinivas, Swathi Shankari",
+                                                       "album":  "Retro",
+                                                       "yt_id":  "lDGGMLP2skk"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Love Detox",
+                                                         "id":  "87LkBiV2",
+                                                         "duration_sec":  164,
+                                                         "singers":  "Santhosh Narayanan, Devu Mathew, Shibin Srinivas, Shibu Kallar",
+                                                         "album":  "Retro",
+                                                         "yt_id":  "NecEu7Gb87A"
+                                                     }
                                    }
                   },
                   {
@@ -57,7 +73,8 @@
                                                       "id":  "BWvtWCXf",
                                                       "duration_sec":  255,
                                                       "singers":  "Punya Selva",
-                                                      "album":  "Retro - Telugu"
+                                                      "album":  "Retro - Telugu",
+                                                      "yt_id":  "eWFTS4Y19xY"
                                                   }
                                    }
                   },
@@ -71,7 +88,8 @@
                                                       "id":  "2XWhwALp",
                                                       "duration_sec":  261,
                                                       "singers":  "Kapil Kapilan",
-                                                      "album":  "Retro - Telugu"
+                                                      "album":  "Retro - Telugu",
+                                                      "yt_id":  "eNX9VqUzBco"
                                                   }
                                    }
                   },
@@ -87,7 +105,23 @@
                                                       "singers":  "Santhosh Narayanan, 808Krshna",
                                                       "album":  "Retro - Telugu",
                                                       "yt_id":  "bZ5wRHlUIy0"
-                                                  }
+                                                  },
+                                       "kannada":  {
+                                                       "title":  "Lose Your Fkin Mind",
+                                                       "id":  "fTWoHRWh",
+                                                       "duration_sec":  102,
+                                                       "singers":  "Santhosh Narayanan, 808Krshna",
+                                                       "album":  "Retro",
+                                                       "yt_id":  "JSFG7aU6AL0"
+                                                   },
+                                       "malayalam":  {
+                                                         "title":  "Lose Your Fkin Mind",
+                                                         "id":  "T-zk8kDn",
+                                                         "duration_sec":  102,
+                                                         "singers":  "Santhosh Narayanan, 808Krshna",
+                                                         "album":  "Retro",
+                                                         "yt_id":  "eIvPp9jvVqk"
+                                                     }
                                    }
                   },
                   {
@@ -100,23 +134,9 @@
                                                       "id":  "j42Ey-SI",
                                                       "duration_sec":  243,
                                                       "singers":  "Santhosh Narayanan, The Indian Choral Ensemble",
-                                                      "album":  "Retro - Telugu"
+                                                      "album":  "Retro - Telugu",
+                                                      "yt_id":  "yG2MoXdFB34"
                                                   }
-                                   }
-                  },
-                  {
-                      "slug":  "love_detox_2",
-                      "canonical_title":  "Love Detox",
-                      "approx_duration_sec":  164,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Love Detox",
-                                                       "id":  "ZZl9Qb1Z",
-                                                       "duration_sec":  164,
-                                                       "singers":  "Santhosh Narayanan, Devu Mathew, Shibin Srinivas, Swathi Shankari",
-                                                       "album":  "Retro",
-                                                       "yt_id":  "lDGGMLP2skk"
-                                                   }
                                    }
                   },
                   {
@@ -150,21 +170,6 @@
                                    }
                   },
                   {
-                      "slug":  "lose_your_fkin_mind_2",
-                      "canonical_title":  "Lose Your Fkin Mind",
-                      "approx_duration_sec":  102,
-                      "versions":  {
-                                       "kannada":  {
-                                                       "title":  "Lose Your Fkin Mind",
-                                                       "id":  "fTWoHRWh",
-                                                       "duration_sec":  102,
-                                                       "singers":  "Santhosh Narayanan, 808Krshna",
-                                                       "album":  "Retro",
-                                                       "yt_id":  "JSFG7aU6AL0"
-                                                   }
-                                   }
-                  },
-                  {
                       "slug":  "aase_pattayittu",
                       "canonical_title":  "Aase Pattayittu",
                       "approx_duration_sec":  261,
@@ -177,21 +182,6 @@
                                                        "album":  "Retro",
                                                        "yt_id":  "Nu51BeVS5j0"
                                                    }
-                                   }
-                  },
-                  {
-                      "slug":  "love_detox_3",
-                      "canonical_title":  "Love Detox",
-                      "approx_duration_sec":  164,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Love Detox",
-                                                         "id":  "87LkBiV2",
-                                                         "duration_sec":  164,
-                                                         "singers":  "Santhosh Narayanan, Devu Mathew, Shibin Srinivas, Shibu Kallar",
-                                                         "album":  "Retro",
-                                                         "yt_id":  "NecEu7Gb87A"
-                                                     }
                                    }
                   },
                   {
@@ -221,21 +211,6 @@
                                                          "singers":  "Santhosh Narayanan, Sarath Santosh, Shibu Kallar",
                                                          "album":  "Retro",
                                                          "yt_id":  "NaBUKYp9WPs"
-                                                     }
-                                   }
-                  },
-                  {
-                      "slug":  "lose_your_fkin_mind_3",
-                      "canonical_title":  "Lose Your Fkin Mind",
-                      "approx_duration_sec":  102,
-                      "versions":  {
-                                       "malayalam":  {
-                                                         "title":  "Lose Your Fkin Mind",
-                                                         "id":  "T-zk8kDn",
-                                                         "duration_sec":  102,
-                                                         "singers":  "Santhosh Narayanan, 808Krshna",
-                                                         "album":  "Retro",
-                                                         "yt_id":  "eIvPp9jvVqk"
                                                      }
                                    }
                   },

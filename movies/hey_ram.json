@@ -179,21 +179,10 @@
                                                      "id":  "SwVK4gXU",
                                                      "duration_sec":  1613,
                                                      "singers":  "",
-                                                     "album":  "Hey Ram (OST)"
-                                                 }
-                                   }
-                  },
-                  {
-                      "slug":  "side_2",
-                      "canonical_title":  "Side",
-                      "approx_duration_sec":  1578,
-                      "versions":  {
-                                       "hindi":  {
-                                                     "title":  "Side",
-                                                     "id":  "qiz0XZn1",
-                                                     "duration_sec":  1578,
-                                                     "singers":  "",
-                                                     "album":  "Hey Ram (OST)"
+                                                     "album":  "Hey Ram (OST)",
+                                                     "alt_ids":  [
+                                                                     "qiz0XZn1"
+                                                                 ]
                                                  }
                                    }
                   },
