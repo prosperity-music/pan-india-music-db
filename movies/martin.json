@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Martin",
     "movie_slug":  "martin",
     "year":  2024,
@@ -24,18 +24,18 @@
                                                    },
                                        "hindi":  {
                                                      "title":  "Jeeva Neene",
-                                                     "id":  "8ND6VwPn",
+                                                     "id":  "",
                                                      "duration_sec":  235,
                                                      "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                     "album":  "Martin (Kannada)",
+                                                     "album":  "Martin",
                                                      "yt_id":  "l49Y_z8IDIo"
                                                  },
                                        "telugu":  {
                                                       "title":  "Jeeva Neene",
-                                                      "id":  "8ND6VwPn",
+                                                      "id":  "",
                                                       "duration_sec":  235,
                                                       "singers":  "Mani Sharma, Sonu Nigam, Shruthika Samudhrala",
-                                                      "album":  "Martin (Kannada)",
+                                                      "album":  "Martin",
                                                       "yt_id":  "ByjTQzzKD6c"
                                                   }
                                    }

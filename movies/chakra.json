@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Chakra",
     "movie_slug":  "chakra",
     "year":  2021,
@@ -15,11 +15,14 @@
                       "versions":  {
                                        "tamil":  {
                                                      "title":  "Harla Farla",
-                                                     "id":  "2LEvfVkH",
+                                                     "id":  "J69acWW_",
                                                      "duration_sec":  206,
                                                      "singers":  "Ranjith, Sanjana Kalmanje",
                                                      "album":  "Chakra",
-                                                     "yt_id":  "J1WDeVqwZik"
+                                                     "yt_id":  "J1WDeVqwZik",
+                                                     "alt_ids":  [
+                                                                     "Qa2K-mB-"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Harla Farla",
@@ -27,7 +30,10 @@
                                                       "duration_sec":  206,
                                                       "singers":  "Ranjith, Sanjana Kalmanje",
                                                       "album":  "Chakra",
-                                                      "yt_id":  "PxPbZv7AuiY"
+                                                      "yt_id":  "PxPbZv7AuiY",
+                                                      "alt_ids":  [
+                                                                      "2wpJEmX-"
+                                                                  ]
                                                   }
                                    }
                   },
@@ -38,11 +44,14 @@
                       "versions":  {
                                        "tamil":  {
                                                      "title":  "Scream Of Darkness Theme",
-                                                     "id":  "kYCzoXzX",
+                                                     "id":  "W4oGJQ_S",
                                                      "duration_sec":  105,
                                                      "singers":  "Tanvishah",
                                                      "album":  "Chakra",
-                                                     "yt_id":  "ES1wB12YY6c"
+                                                     "yt_id":  "ES1wB12YY6c",
+                                                     "alt_ids":  [
+                                                                     "YbYkesK0"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Scream Of Darkness Theme",
@@ -50,7 +59,10 @@
                                                       "duration_sec":  105,
                                                       "singers":  "Tanvishah",
                                                       "album":  "Chakra",
-                                                      "yt_id":  "HKY19S05tWQ"
+                                                      "yt_id":  "HKY19S05tWQ",
+                                                      "alt_ids":  [
+                                                                      "BtdtJoZT"
+                                                                  ]
                                                   }
                                    }
                   },
@@ -60,11 +72,15 @@
                       "approx_duration_sec":  172,
                       "versions":  {
                                        "tamil":  {
-                                                     "title":  "Amma Nuvante Naaku Pranam",
-                                                     "id":  "gA1W1xiz",
+                                                     "title":  "Unnil Thodutha Muthucharam",
+                                                     "id":  "wSm52F-f",
                                                      "duration_sec":  172,
                                                      "singers":  "Chinmayi Sripada, Prarthana Indrajith",
-                                                     "album":  "Chakra"
+                                                     "album":  "Chakra",
+                                                     "alt_ids":  [
+                                                                     "SK3yDa39"
+                                                                 ],
+                                                     "yt_id":  "63myHw2zc_U"
                                                  },
                                        "telugu":  {
                                                       "title":  "Amma Nuvante Naaku Pranam",
@@ -72,7 +88,10 @@
                                                       "duration_sec":  172,
                                                       "singers":  "Chinmayi Sripada, Prarthana Indrajith",
                                                       "album":  "Chakra",
-                                                      "yt_id":  "gkRTHs5-iGA"
+                                                      "yt_id":  "gkRTHs5-iGA",
+                                                      "alt_ids":  [
+                                                                      "-oH6WZS5"
+                                                                  ]
                                                   }
                                    }
                   }
