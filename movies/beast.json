@@ -28,6 +28,7 @@
                                        "hindi":  {
                                                      "title":  "Halamithi Habibo",
                                                      "id":  "NfzuKBrb",
+                                                     "alt_ids":  ["zWdwGJ3Q"],
                                                      "duration_sec":  279,
                                                      "singers":  "Anirudh Ravichander, Jonita Gandhi",
                                                      "album":  "Beast",
@@ -36,6 +37,7 @@
                                        "telugu":  {
                                                       "title":  "Halamithi Habibo",
                                                       "id":  "klQtth9Y",
+                                                      "alt_ids":  ["EiPlWnEx"],
                                                       "duration_sec":  279,
                                                       "singers":  "Anirudh Ravichander, Jonita Gandhi",
                                                       "album":  "Beast",
@@ -68,6 +70,7 @@
                                        "tamil":  {
                                                      "title":  "Jolly O Gymkhana",
                                                      "id":  "ff4XynKo",
+                                                     "alt_ids":  ["c7UzuPi1"],
                                                      "duration_sec":  208,
                                                      "singers":  "Vijay, Anirudh Ravichander",
                                                      "album":  "Beast",
@@ -76,6 +79,7 @@
                                        "hindi":  {
                                                      "title":  "Jollyo Gymkhana",
                                                      "id":  "ouTxBBZQ",
+                                                     "alt_ids":  ["c830p0hs"],
                                                      "duration_sec":  208,
                                                      "singers":  "Nakash Aziz, Anirudh Ravichander",
                                                      "album":  "Beast",
@@ -84,6 +88,7 @@
                                        "telugu":  {
                                                       "title":  "Jollyo Gymkhana",
                                                       "id":  "NCcqmV3J",
+                                                      "alt_ids":  ["UVWvVhiN"],
                                                       "duration_sec":  208,
                                                       "singers":  "Nakash Aziz, Anirudh Ravichander",
                                                       "album":  "Beast",
