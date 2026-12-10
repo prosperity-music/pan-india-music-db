@@ -25,7 +25,10 @@
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Ritesh G Rao, Deepthi Suresh",
                                                      "album":  "Rajini The Jailer 2 (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "2u6hWYH1qmU"
+                                                     "yt_id":  "2u6hWYH1qmU",
+                                                     "alt_yt_ids":  [
+                                                                        "G0JLu2ziTLA"
+                                                                    ]
                                                  },
                                        "kannada":  {
                                                        "title":  "Ala Bolelo",
@@ -52,7 +55,10 @@
                                                      "duration_sec":  240,
                                                      "singers":  "Anirudh Ravichander, Arunraja Kamaraj",
                                                      "album":  "Jailer 2",
-                                                     "yt_id":  "fJfLObwjno0"
+                                                     "yt_id":  "fJfLObwjno0",
+                                                     "alt_yt_ids":  [
+                                                                        "KCMCPsUpD3w"
+                                                                    ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Ala Bolelo",
@@ -63,7 +69,10 @@
                                                       "duration_sec":  240,
                                                       "singers":  "Anirudh Ravichander, Deepthi Suresh, Srinivasa Mouli",
                                                       "album":  "Jailer 2 (Original Motion Picture Soundtrack)",
-                                                      "yt_id":  "n5bs_B-BFsI"
+                                                      "yt_id":  "n5bs_B-BFsI",
+                                                      "alt_yt_ids":  [
+                                                                         "U9YLuVV61Qc"
+                                                                     ]
                                                   }
                                    }
                   },
