@@ -1,4 +1,4 @@
-﻿{
+{
     "movie":  "Thalaivii",
     "movie_slug":  "thalaivii",
     "year":  2021,
@@ -27,7 +27,8 @@
                                                      "id":  "yqz7SmaQ",
                                                      "duration_sec":  202,
                                                      "singers":  "Saindhavi Prakash",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "URAhYtXt7Jg"
                                                  },
                                        "telugu":  {
                                                       "title":  "Ilaa Ilaa",
@@ -35,7 +36,7 @@
                                                       "duration_sec":  202,
                                                       "singers":  "Saindhavi Prakash",
                                                       "album":  "Thalaivii (Telugu)",
-                                                      "yt_id":  "fbWkDQw8oL4"
+                                                      "yt_id":  "Or1A2Zd6JWk"
                                                   }
                                    }
                   },
@@ -50,14 +51,18 @@
                                                      "duration_sec":  240,
                                                      "singers":  "Saindhavi Prakash",
                                                      "album":  "Thalaivii",
-                                                     "yt_id":  "iYz1avS0mYY"
+                                                     "yt_id":  "iYz1avS0mYY",
+                                                     "alt_ids":  [
+                                                                     "zJhOpVmI"
+                                                                 ]
                                                  },
                                        "tamil":  {
                                                      "title":  "Kannum Kannum Pesa Pesa",
                                                      "id":  "8_gyyD9m",
                                                      "duration_sec":  240,
                                                      "singers":  "Saindhavi Prakash",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "AJFlrPl9tUI"
                                                  },
                                        "telugu":  {
                                                       "title":  "Nandhalala",
@@ -80,14 +85,18 @@
                                                      "duration_sec":  208,
                                                      "singers":  "Armaan Malik, Prajakta Shukre",
                                                      "album":  "Thalaivii",
-                                                     "yt_id":  "xECDXsyXzHM"
+                                                     "yt_id":  "xECDXsyXzHM",
+                                                     "alt_ids":  [
+                                                                     "DnCqUocU"
+                                                                 ]
                                                  },
                                        "tamil":  {
                                                      "title":  "Unthan Kangalil Ennadiyo",
                                                      "id":  "c8LIhPNy",
                                                      "duration_sec":  208,
                                                      "singers":  "Nakul Abhyankar, Niranjana Ramanan",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "Sn8ec2e7JRg"
                                                  },
                                        "telugu":  {
                                                       "title":  "Nee Kannullo Emunnado",
@@ -117,7 +126,8 @@
                                                      "id":  "sdYG9U-v",
                                                      "duration_sec":  303,
                                                      "singers":  "Ananya Bhat, K.S. Hari Shankar",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "OzFiIfRYsnI"
                                                  },
                                        "telugu":  {
                                                       "title":  "Kumari Idhi Nee Daari",
@@ -147,7 +157,8 @@
                                                      "id":  "prVVhVEp",
                                                      "duration_sec":  348,
                                                      "singers":  "Nakul Abhyankar",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "NdvRh814yoM"
                                                  },
                                        "telugu":  {
                                                       "title":  "Ra Thalaivii",
@@ -177,7 +188,8 @@
                                                      "id":  "TPxbWIj-",
                                                      "duration_sec":  234,
                                                      "singers":  "G.V. Prakash Kumar",
-                                                     "album":  "Thalaivii (Tamil)"
+                                                     "album":  "Thalaivii (Tamil)",
+                                                     "yt_id":  "y4rCkiFOy-s"
                                                  },
                                        "telugu":  {
                                                       "title":  "Visirey Visirey",
