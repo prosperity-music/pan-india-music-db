@@ -6,7 +6,6 @@
     "languages":  [
                       "telugu",
                       "hindi",
-                      "kannada",
                       "malayalam",
                       "tamil"
                   ],
@@ -32,13 +31,6 @@
                                                      "album":  "Makkhi",
                                                      "yt_id":  "Xry7b2yX2kM"
                                                  },
-                                       "kannada":  {
-                                                       "title":  "Nene Naani Ne",
-                                                       "id":  "xqEYinRJ",
-                                                       "duration_sec":  61,
-                                                       "singers":  "Madhesh",
-                                                       "album":  "Eega"
-                                                   },
                                        "malayalam":  {
                                                          "title":  "Ada Adadadadaa",
                                                          "id":  "EOggH1Es",
@@ -81,13 +73,6 @@
                                                                         "SQjASaMjBEc"
                                                                     ]
                                                  },
-                                       "kannada":  {
-                                                       "title":  "My Name Is Nani",
-                                                       "id":  "OBvTMe32",
-                                                       "duration_sec":  306,
-                                                       "singers":  "Kalyan",
-                                                       "album":  "Eega"
-                                                   },
                                        "malayalam":  {
                                                          "title":  "Eecha Eecha",
                                                          "id":  "je6ctMYx",
@@ -133,13 +118,6 @@
                                                                         "KgUTvXcIngs"
                                                                     ]
                                                  },
-                                       "kannada":  {
-                                                       "title":  "Konchave Konchave",
-                                                       "id":  "P31XHTld",
-                                                       "duration_sec":  265,
-                                                       "singers":  "Sharan",
-                                                       "album":  "Eega"
-                                                   },
                                        "malayalam":  {
                                                          "title":  "Konjam",
                                                          "id":  "ET-P5d4T",
