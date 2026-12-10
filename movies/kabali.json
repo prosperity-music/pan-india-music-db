@@ -32,14 +32,18 @@
                                                      "duration_sec":  244,
                                                      "singers":  "Rabbit Mac, Waris",
                                                      "album":  "Kabali (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "K5uia0tV7G4"
+                                                     "yt_id":  "K5uia0tV7G4",
+                                                     "alt_yt_ids":  [
+                                                                        "XnONIUlzACc"
+                                                                    ]
                                                  },
                                        "tamil":  {
                                                      "title":  "Ulagam Oruvanukka",
                                                      "id":  "YjE8WNz8",
                                                      "duration_sec":  242,
                                                      "singers":  "Santhosh Narayanan, Roshan Jamrock, Ananthu, Gaana Bala",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "HmdwGjWWWQo"
                                                  },
                                        "telugu":  {
                                                       "title":  "Okadae Okadokkadae",
@@ -83,7 +87,8 @@
                                                      "id":  "yenltJ9H",
                                                      "duration_sec":  275,
                                                      "singers":  "Santhosh Narayanan, Ananthu, Pradeep Kumar, Swetha Mohan",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "9cHXA6l4e4Q"
                                                  },
                                        "telugu":  {
                                                       "title":  "Gunde Ninda Yenno",
@@ -125,6 +130,11 @@
                                                      "duration_sec":  197,
                                                      "singers":  "Santhosh Narayanan, Roshan Jamrock, Lawrence R, Gaana Bala, Pradeep Kumar",
                                                      "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "0hnzmzeQoNQ",
+                                                     "alt_yt_ids":  [
+                                                                        "vTpo2CLIXyM",
+                                                                        "ul8uxxcN4mE"
+                                                                    ],
                                                      "alt_ids":  [
                                                                      "xIYq6nOy"
                                                                  ]
@@ -160,7 +170,11 @@
                                                      "id":  "4fgozQhG",
                                                      "duration_sec":  292,
                                                      "singers":  "Santhosh Narayanan, Pradeep Kumar",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "RgMflHyQpzI",
+                                                     "alt_yt_ids":  [
+                                                                        "ZH21PM6XyHE"
+                                                                    ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Kalavani O Nadhi",
@@ -183,10 +197,7 @@
                                                      "duration_sec":  216,
                                                      "singers":  "Santhosh Narayanan, Suraj Jagan, Arunraja Kamaraj",
                                                      "album":  "Kabali (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "ZnEjD1nPir4",
-                                                     "alt_yt_ids":  [
-                                                                        "c1HuayLHqPQ"
-                                                                    ],
+                                                     "yt_id":  "c1HuayLHqPQ",
                                                      "alt_ids":  [
                                                                      "2aFuF4Ap"
                                                                  ]
@@ -197,14 +208,18 @@
                                                      "duration_sec":  216,
                                                      "singers":  "Bandi Amuk",
                                                      "album":  "Kabali (Original Motion Picture Soundtrack)",
-                                                     "yt_id":  "Cz4MKLFL3Ew"
+                                                     "yt_id":  "Cz4MKLFL3Ew",
+                                                     "alt_yt_ids":  [
+                                                                        "1-ZQrUOie7w"
+                                                                    ]
                                                  },
                                        "tamil":  {
                                                      "title":  "Neruppu Da",
                                                      "id":  "Cg2utgKW",
                                                      "duration_sec":  217,
                                                      "singers":  "Santhosh Narayanan, Arunraja Kamaraj",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "ZnEjD1nPir4"
                                                  },
                                        "telugu":  {
                                                       "title":  "Nippu Ra",
@@ -226,7 +241,11 @@
                                                      "id":  "KA7yGuAu",
                                                      "duration_sec":  296,
                                                      "singers":  "Pradeep Kumar, Kalyani, Dhee",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "s1N3px_J2Fg",
+                                                     "alt_yt_ids":  [
+                                                                        "28ZLQviIQZQ"
+                                                                    ]
                                                  }
                                    }
                   },
@@ -240,7 +259,8 @@
                                                      "id":  "iT8VvrEl",
                                                      "duration_sec":  253,
                                                      "singers":  "Jhanu",
-                                                     "album":  "Kabali (Original Motion Picture Soundtrack)"
+                                                     "album":  "Kabali (Original Motion Picture Soundtrack)",
+                                                     "yt_id":  "LMWVH5ELrJk"
                                                  }
                                    }
                   },
