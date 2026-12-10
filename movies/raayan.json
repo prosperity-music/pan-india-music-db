@@ -20,14 +20,19 @@
                                                      "id":  "mNL5oZyN",
                                                      "duration_sec":  245,
                                                      "singers":  "Sukhwinder Singh, Kumaar",
-                                                     "album":  "Raayan"
+                                                     "album":  "Raayan",
+                                                     "yt_id":  "uWE5SxohWD4",
+                                                     "alt_yt_ids":  [
+                                                                        "jtURueegfp0"
+                                                                    ]
                                                  },
                                        "malayalam":  {
                                                          "title":  "Adangatha Asuran",
                                                          "id":  "8RsIOcIp",
                                                          "duration_sec":  246,
                                                          "singers":  "Sreekanth Hariharan, Shenbagaraj Ganesalingam, Deepak Ram",
-                                                         "album":  "Raayan"
+                                                         "album":  "Raayan",
+                                                         "yt_id":  "lbyr-Gl8rbo"
                                                      },
                                        "tamil":  {
                                                      "title":  "Adangaatha Asuran",
@@ -35,7 +40,13 @@
                                                      "duration_sec":  249,
                                                      "singers":  "A.R. Rahman, Dhanush",
                                                      "album":  "Raayan",
-                                                     "yt_id":  "SUa7WB-AOS8"
+                                                     "yt_id":  "SUa7WB-AOS8",
+                                                     "alt_yt_ids":  [
+                                                                        "S5Gfs0beg3Q"
+                                                                    ],
+                                                     "alt_ids":  [
+                                                                     "IIZLzZCo"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Thala Vanchi Eragade",
@@ -43,7 +54,10 @@
                                                       "duration_sec":  250,
                                                       "singers":  "Hemachandra, Sarath Santosh, Chandrabose",
                                                       "album":  "Raayan",
-                                                      "yt_id":  "BGNdf4rvYKg"
+                                                      "yt_id":  "BGNdf4rvYKg",
+                                                      "alt_yt_ids":  [
+                                                                         "JHfST6k8OsY"
+                                                                     ]
                                                   }
                                    }
                   },
@@ -57,14 +71,16 @@
                                                      "id":  "Wwzpz5ou",
                                                      "duration_sec":  246,
                                                      "singers":  "Nakash Aziz, Antara Nandy, Kumaar",
-                                                     "album":  "Raayan"
+                                                     "album":  "Raayan",
+                                                     "yt_id":  "qyxkx6Yazsw"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Water Packet",
                                                          "id":  "ffckg_iF",
                                                          "duration_sec":  246,
                                                          "singers":  "Sivaangi Krishnakumar, Deepak Ram, Yadu Krishnan K",
-                                                         "album":  "Raayan"
+                                                         "album":  "Raayan",
+                                                         "yt_id":  "GO31to8g7A8"
                                                      },
                                        "tamil":  {
                                                      "title":  "Water Packet",
@@ -72,7 +88,13 @@
                                                      "duration_sec":  246,
                                                      "singers":  "Santhosh Narayanan, Shweta Mohan, Gana Kadhar",
                                                      "album":  "Raayan",
-                                                     "yt_id":  "zi9okQyFvIM"
+                                                     "yt_id":  "zi9okQyFvIM",
+                                                     "alt_yt_ids":  [
+                                                                        "JdJlUAW4xyc"
+                                                                    ],
+                                                     "alt_ids":  [
+                                                                     "dB6omwdm"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Peechu Mithaay",
@@ -94,14 +116,16 @@
                                                      "id":  "6I386RQD",
                                                      "duration_sec":  212,
                                                      "singers":  "Arivu, MC Heam",
-                                                     "album":  "Raayan"
+                                                     "album":  "Raayan",
+                                                     "yt_id":  "PHqCgpvFfxM"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Raayan Rumble",
                                                          "id":  "HL4Tp8DC",
                                                          "duration_sec":  210,
                                                          "singers":  "Narayanan Ravishankar, Deepak Ram",
-                                                         "album":  "Raayan"
+                                                         "album":  "Raayan",
+                                                         "yt_id":  "1vL5gvNRbiE"
                                                      },
                                        "tamil":  {
                                                      "title":  "Raayan Rumble",
@@ -109,7 +133,13 @@
                                                      "duration_sec":  210,
                                                      "singers":  "Arivu",
                                                      "album":  "Raayan",
-                                                     "yt_id":  "GiNw9SW-cvo"
+                                                     "yt_id":  "GiNw9SW-cvo",
+                                                     "alt_yt_ids":  [
+                                                                        "c_RKwpAuXYc"
+                                                                    ],
+                                                     "alt_ids":  [
+                                                                     "7AApnMhB"
+                                                                 ]
                                                  },
                                        "telugu":  {
                                                       "title":  "Raayan Rumble",
@@ -131,14 +161,16 @@
                                                      "id":  "YZdkytyh",
                                                      "duration_sec":  167,
                                                      "singers":  "Nanku, MC Heam",
-                                                     "album":  "Raayan"
+                                                     "album":  "Raayan",
+                                                     "yt_id":  "fEf6Jygyg6o"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Odathada Odathada",
                                                          "id":  "3vZxR_Yl",
                                                          "duration_sec":  166,
                                                          "singers":  "Barath K Rajesh, Deepak Ram",
-                                                         "album":  "Raayan"
+                                                         "album":  "Raayan",
+                                                         "yt_id":  "J4wniCGRUtE"
                                                      },
                                        "tamil":  {
                                                      "title":  "Odatha da Odatha da",
@@ -168,14 +200,16 @@
                                                      "id":  "NSXie51o",
                                                      "duration_sec":  207,
                                                      "singers":  "Runaa Rizvii Shivamani, Nirmika Singh",
-                                                     "album":  "Raayan"
+                                                     "album":  "Raayan",
+                                                     "yt_id":  "weqf23MSzDo"
                                                  },
                                        "malayalam":  {
                                                          "title":  "Ohh Raaya",
                                                          "id":  "YRgbR_Sg",
                                                          "duration_sec":  207,
                                                          "singers":  "Aparna Harikumar, Deepak Ram",
-                                                         "album":  "Raayan"
+                                                         "album":  "Raayan",
+                                                         "yt_id":  "bBVd1FTEVkc"
                                                      },
                                        "tamil":  {
                                                      "title":  "Oh Raaya",
