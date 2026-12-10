@@ -6,7 +6,8 @@
     "languages":  [
                       "telugu",
                       "malayalam",
-                      "tamil"
+                      "tamil",
+                      "kannada"
                   ],
     "songs":  [
                   {
@@ -37,7 +38,15 @@
                                                      "singers":  "Sathyaprakash D",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "STjfrROx2o4"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Samajavaragamana",
+                                                       "id":  "sFriQd4g",
+                                                       "duration_sec":  215,
+                                                       "singers":  "Sanjith Hegde",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "rKRrmDfViL4"
+                                                   }
                                    }
                   },
                   {
@@ -68,7 +77,15 @@
                                                      "singers":  "Karthik, M. M. Manasi",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "fqtQQgohSYw"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Ramulo Ramula",
+                                                       "id":  "dz5y74qS",
+                                                       "duration_sec":  268,
+                                                       "singers":  "Dhanunjay, Sameera Bharadwaj",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "tLUyePvb1BU"
+                                                   }
                                    }
                   },
                   {
@@ -99,7 +116,15 @@
                                                      "singers":  "Rahul Nambiar, Rita",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "FumiMF-oLUM"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "OMG Daddy",
+                                                       "id":  "Sfgvka36",
+                                                       "duration_sec":  227,
+                                                       "singers":  "Prasad, Sai Charan, Harini Ivaturi",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "Lw4sUD3aQPg"
+                                                   }
                                    }
                   },
                   {
@@ -130,7 +155,15 @@
                                                      "singers":  "Karthik",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "lkaiZlefQng"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Putta Bombe",
+                                                       "id":  "sqWUh0ID",
+                                                       "duration_sec":  194,
+                                                       "singers":  "Deepak Subramaniam",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "yGSOwpX50FY"
+                                                   }
                                    }
                   },
                   {
@@ -176,7 +209,15 @@
                                                      "singers":  "M.L.R. Karthikeyan",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "DJoRhDhj9yY"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Haage Vaikunthapuradalli",
+                                                       "id":  "UVpxD5AT",
+                                                       "duration_sec":  160,
+                                                       "singers":  "Sri Krishna",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "Px4ttJOanoo"
+                                                   }
                                    }
                   },
                   {
@@ -199,7 +240,15 @@
                                                      "singers":  "V.M. Mahalingam, Karthik",
                                                      "album":  "Vaikundapuram",
                                                      "yt_id":  "mHeE5NDqgcE"
-                                                 }
+                                                 },
+                                       "kannada":  {
+                                                       "title":  "Sithrala Sirapadu",
+                                                       "id":  "aUUgwOtS",
+                                                       "duration_sec":  302,
+                                                       "singers":  "Sampath",
+                                                       "album":  "Haage Vaikunthapuradalli",
+                                                       "yt_id":  "PQiUfVTSZ_Y"
+                                                   }
                                    }
                   }
               ]
