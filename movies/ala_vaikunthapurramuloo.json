@@ -7,7 +7,8 @@
                       "telugu",
                       "malayalam",
                       "tamil",
-                      "kannada"
+                      "kannada",
+                      "hindi"
                   ],
     "songs":  [
                   {
@@ -46,7 +47,15 @@
                                                        "singers":  "Sanjith Hegde",
                                                        "album":  "Haage Vaikunthapuradalli",
                                                        "yt_id":  "rKRrmDfViL4"
-                                                   }
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Samajavaragamana (Hindi)",
+                                                     "id":  "",
+                                                     "duration_sec":  219,
+                                                     "singers":  "S. Thaman",
+                                                     "album":  "Ala Vaikunthapurramuloo (Hindi)",
+                                                     "yt_id":  "4ERjx9SgKwk"
+                                                 }
                                    }
                   },
                   {
@@ -85,7 +94,15 @@
                                                        "singers":  "Dhanunjay, Sameera Bharadwaj",
                                                        "album":  "Haage Vaikunthapuradalli",
                                                        "yt_id":  "tLUyePvb1BU"
-                                                   }
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Ramuloo Ramulaa (Hindi)",
+                                                     "id":  "",
+                                                     "duration_sec":  245,
+                                                     "singers":  "S. Thaman",
+                                                     "album":  "Ala Vaikunthapurramuloo (Hindi)",
+                                                     "yt_id":  "fMerzrZCjl4"
+                                                 }
                                    }
                   },
                   {
@@ -124,7 +141,15 @@
                                                        "singers":  "Prasad, Sai Charan, Harini Ivaturi",
                                                        "album":  "Haage Vaikunthapuradalli",
                                                        "yt_id":  "Lw4sUD3aQPg"
-                                                   }
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "OMG Daddy (Hindi)",
+                                                     "id":  "",
+                                                     "duration_sec":  228,
+                                                     "singers":  "S. Thaman",
+                                                     "album":  "Ala Vaikunthapurramuloo (Hindi)",
+                                                     "yt_id":  "TX8BHHYUC1Q"
+                                                 }
                                    }
                   },
                   {
@@ -163,7 +188,15 @@
                                                        "singers":  "Deepak Subramaniam",
                                                        "album":  "Haage Vaikunthapuradalli",
                                                        "yt_id":  "yGSOwpX50FY"
-                                                   }
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Butta Bomma (Hindi)",
+                                                     "id":  "",
+                                                     "duration_sec":  198,
+                                                     "singers":  "S. Thaman",
+                                                     "album":  "Ala Vaikunthapurramuloo (Hindi)",
+                                                     "yt_id":  "qPh9zl-JcqM"
+                                                 }
                                    }
                   },
                   {
@@ -248,7 +281,15 @@
                                                        "singers":  "Sampath",
                                                        "album":  "Haage Vaikunthapuradalli",
                                                        "yt_id":  "PQiUfVTSZ_Y"
-                                                   }
+                                                   },
+                                       "hindi":  {
+                                                     "title":  "Jigarwala (Sittharala Sirapadu Hindi)",
+                                                     "id":  "",
+                                                     "duration_sec":  186,
+                                                     "singers":  "S. Thaman",
+                                                     "album":  "Ala Vaikunthapurramuloo (Hindi)",
+                                                     "yt_id":  "3T6F9wXXi6I"
+                                                 }
                                    }
                   }
               ]
